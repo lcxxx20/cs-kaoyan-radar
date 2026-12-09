@@ -1,0 +1,36 @@
+[
+  {
+    "schoolId": "nju",
+    "year": 2026,
+    "majorCode": "0854",
+    "majorName": "电子信息[]",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 290,
+    "politics": null,
+    "foreign": null,
+    "subject1": null,
+    "subject2": null,
+    "examType": "unknown",
+    "sourceUrl": "https://yzb.nju.edu.cn/fd/3f/c48336a589119/page.htm",
+    "fetchedAt": "2026-12-09T10:16:18.843Z",
+    "confidence": "official-parsed"
+  },
+  {
+    "schoolId": "nju",
+    "year": 2021,
+    "majorCode": "0854",
+    "majorName": "电子信息[]",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 290,
+    "politics": null,
+    "foreign": null,
+    "subject1": null,
+    "subject2": null,
+    "examType": "unknown",
+    "sourceUrl": "https://yzb.nju.edu.cn/fd/3e/c48336a589118/page.htm",
+    "fetchedAt": "2026-12-09T10:16:18.843Z",
+    "confidence": "official-parsed"
+  }
+]

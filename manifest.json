@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026.12.09-1",
+  "generatedAt": "2026-12-09T10:19:23.966Z",
+  "files": {
+    "schools.json": {
+      "sha256": "75f87ee24e3432eea513cd21ad088e5021ef4d4e88f09abc8c956b890f6f2a39",
+      "size": 25371
+    },
+    "national-lines.json": {
+      "sha256": "30f399f7f1d72cc3ceb954ea814def01c8cf9b4cb66cbde5991ab4e5dc0ac5a5",
+      "size": 11654
+    },
+    "tiaoji.json": {
+      "sha256": "e09cc1e3f665d4fc7a3c099d1d3d72da22ea1545338db99a7aed81a3a122a8a9",
+      "size": 1761
+    },
+    "timeline.json": {
+      "sha256": "96885397ad5c0dfeaf24611e1c84236cea419f751ce62cf9feddbef48c96420e",
+      "size": 1465
+    },
+    "scores/tsinghua.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/pku.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/zju.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/nudt.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/buaa.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/hit.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/sjtu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/nju.json": {
+      "sha256": "0562bc4572d3c9a999454a813935ff8475f91fada04cad881802f21f732b5bd4",
+      "size": 912
+    },
+    "scores/hust.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/uestc.json": {
+      "sha256": "1ef30473f84a93b6e4cf2bbb307699849c4c06a9d22371c1ea930b5e624f6a74",
+      "size": 13870
+    },
+    "scores/bit.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/ruc.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/bnu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/cau.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/muc.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/nankai.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/tju.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/dlut.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/neu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/jlu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/fudan.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/tongji.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/ecnu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/seu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/ustc.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/xmu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/sdu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/ouc.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/whu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/hnu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/csu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/sysu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/scut.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/scu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/cqu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/xjtu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/nwpu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/nwafu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/lzu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/bupt.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/xidian.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/nuaa.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/njust.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/bjut.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/bjtu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/ustb.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/ncepu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/sustech.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/shanghaitech.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/ucas.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/suda.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/hhu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/jiangnan.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/njupt.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/nuist.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/whut.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/cug.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/hfut.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/ahu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/fzu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/jnu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/scnu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/zzu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/ncu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/swjtu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/swu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/nwu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/chd.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/hrbeu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/dhu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/shu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/tyut.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/hebut.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/ynu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/gzu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/gxu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/imu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/xju.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/nxu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    },
+    "scores/qhu.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2
+    }
+  },
+  "stats": {
+    "schoolCount": 80,
+    "scoreLineCount": 57,
+    "tiaojiCount": 7,
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "sourceHealth": [
+    {
+      "sourceId": "bit",
+      "schoolId": "bit",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:16:56.798Z",
+      "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "bnu",
+      "schoolId": "bnu",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:17:25.428Z",
+      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "buaa",
+      "schoolId": "buaa",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:17:03.444Z",
+      "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "cau",
+      "schoolId": "cau",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:17:17.741Z",
+      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "cqu",
+      "schoolId": "cqu",
+      "status": "failed",
+      "lastSuccessAt": null,
+      "message": "Max pages per domain (30) reached for yz.chsi.com.cn"
+    },
+    {
+      "sourceId": "csu",
+      "schoolId": "csu",
+      "status": "failed",
+      "lastSuccessAt": null,
+      "message": "Max pages per domain (30) reached for yz.chsi.com.cn"
+    },
+    {
+      "sourceId": "dlut",
+      "schoolId": "dlut",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:18:32.036Z",
+      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条"
+    },
+    {
+      "sourceId": "fudan",
+      "schoolId": "fudan",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:16:18.844Z",
+      "message": "公告链接 1 条，解析分数线 0 条，调剂公告 6 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "hit",
+      "schoolId": "hit",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:17:04.735Z",
+      "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "hnu",
+      "schoolId": "hnu",
+      "status": "failed",
+      "lastSuccessAt": null,
+      "message": "Max pages per domain (30) reached for yz.chsi.com.cn"
+    },
+    {
+      "sourceId": "hust",
+      "schoolId": "hust",
+      "status": "disabled",
+      "lastSuccessAt": null,
+      "message": "探测时华中科技大学研招网子路径 404，需更新栏目地址"
+    },
+    {
+      "sourceId": "jlu",
+      "schoolId": "jlu",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:18:46.427Z",
+      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条"
+    },
+    {
+      "sourceId": "lzu",
+      "schoolId": "lzu",
+      "status": "failed",
+      "lastSuccessAt": null,
+      "message": "Max pages per domain (30) reached for yz.chsi.com.cn"
+    },
+    {
+      "sourceId": "nankai",
+      "schoolId": "nankai",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:17:32.444Z",
+      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "national-chsi",
+      "schoolId": "national",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:16:27.706Z",
+      "message": "成功解析 24 条国家线（覆盖 6 年）"
+    },
+    {
+      "sourceId": "neu",
+      "schoolId": "neu",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:18:38.527Z",
+      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条"
+    },
+    {
+      "sourceId": "nju",
+      "schoolId": "nju",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:16:18.843Z",
+      "message": "公告链接 6 条，解析分数线 2 条，调剂公告 0 条，含纯图片公告 4 条(manual-needed)"
+    },
+    {
+      "sourceId": "nwpu",
+      "schoolId": "nwpu",
+      "status": "failed",
+      "lastSuccessAt": null,
+      "message": "Max pages per domain (30) reached for yz.chsi.com.cn"
+    },
+    {
+      "sourceId": "pku",
+      "schoolId": "pku",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:16:27.706Z",
+      "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "ruc",
+      "schoolId": "ruc",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:17:11.551Z",
+      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "scu",
+      "schoolId": "scu",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:16:24.721Z",
+      "message": "公告链接 0 条，解析分数线 0 条，调剂公告 0 条"
+    },
+    {
+      "sourceId": "scut",
+      "schoolId": "scut",
+      "status": "failed",
+      "lastSuccessAt": null,
+      "message": "Max pages per domain (30) reached for yz.chsi.com.cn"
+    },
+    {
+      "sourceId": "sdu",
+      "schoolId": "sdu",
+      "status": "failed",
+      "lastSuccessAt": null,
+      "message": "Max pages per domain (30) reached for yz.chsi.com.cn"
+    },
+    {
+      "sourceId": "seu",
+      "schoolId": "seu",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:16:56.488Z",
+      "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "sjtu",
+      "schoolId": "sjtu",
+      "status": "disabled",
+      "lastSuccessAt": null,
+      "message": "探测时上海交通大学研招网列表页返回 HTTP 500，研招网转载页为图片格式"
+    },
+    {
+      "sourceId": "sysu",
+      "schoolId": "sysu",
+      "status": "failed",
+      "lastSuccessAt": null,
+      "message": "Max pages per domain (30) reached for yz.chsi.com.cn"
+    },
+    {
+      "sourceId": "tju",
+      "schoolId": "tju",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:18:28.166Z",
+      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条"
+    },
+    {
+      "sourceId": "tongji",
+      "schoolId": "tongji",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:16:56.736Z",
+      "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "tsinghua",
+      "schoolId": "tsinghua",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:16:33.081Z",
+      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "uestc",
+      "schoolId": "uestc",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:16:18.841Z",
+      "message": "公告链接 11 条，解析分数线 141 条，调剂公告 0 条"
+    },
+    {
+      "sourceId": "ustc",
+      "schoolId": "ustc",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-09T10:16:26.882Z",
+      "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
+    },
+    {
+      "sourceId": "whu",
+      "schoolId": "whu",
+      "status": "failed",
+      "lastSuccessAt": null,
+      "message": "HTTP 403 for https://gs.whu.edu.cn/"
+    },
+    {
+      "sourceId": "xjtu",
+      "schoolId": "xjtu",
+      "status": "disabled",
+      "lastSuccessAt": null,
+      "message": "探测时西安交通大学研招网连接失败，需确认可访问栏目页"
+    },
+    {
+      "sourceId": "xmu",
+      "schoolId": "xmu",
+      "status": "failed",
+      "lastSuccessAt": null,
+      "message": "Max pages per domain (30) reached for yz.chsi.com.cn"
+    },
+    {
+      "sourceId": "zju",
+      "schoolId": "zju",
+      "status": "disabled",
+      "lastSuccessAt": null,
+      "message": "探测时浙江大学研究生院连接失败（境外/TLS 限制）"
+    }
+  ]
+}
