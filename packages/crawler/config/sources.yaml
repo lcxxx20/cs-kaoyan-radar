@@ -1,0 +1,233 @@
+sources:
+  - id: national-chsi
+    schoolId: national
+    type: national
+    listUrl: https://yz.chsi.com.cn/kyzx/zt/lnfsx2026.shtml
+    extraUrls:
+      - https://yz.chsi.com.cn/kyzx/zt/lnfsx2025.shtml
+    enabled: true
+
+  # 34 所自主划线高校
+  - id: uestc
+    schoolId: uestc
+    type: announcement-list
+    listUrl: https://yz.uestc.edu.cn/xxcx/sslnfsfsx.htm
+    enabled: true
+
+  - id: nju
+    schoolId: nju
+    type: announcement-list
+    listUrl: https://yzb.nju.edu.cn/48336/list.htm
+    enabled: true
+
+  - id: fudan
+    schoolId: fudan
+    type: announcement-list
+    listUrl: https://gsao.fudan.edu.cn/fsfsxwyxfsxzhdjxz/list.htm
+    enabled: true
+
+  - id: scu
+    schoolId: scu
+    type: announcement-list
+    listUrl: https://yz.scu.edu.cn/
+    enabled: true
+
+  - id: ustc
+    schoolId: ustc
+    type: announcement-list
+    listUrl: https://yz.ustc.edu.cn/list_1.htm
+    extraUrls:
+      - https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451669.html
+    enabled: true
+
+  - id: pku
+    schoolId: pku
+    type: announcement-list
+    listUrl: https://admission.pku.edu.cn/zsxx/sszs/index.htm
+    extraUrls:
+      - https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260313/2293450316.html
+    enabled: true
+
+  - id: tsinghua
+    schoolId: tsinghua
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260313/2293450320.html
+    enabled: true
+
+  - id: whu
+    schoolId: whu
+    type: announcement-list
+    listUrl: https://gs.whu.edu.cn/
+    extraUrls:
+      - https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451720.html
+    enabled: true
+
+  - id: seu
+    schoolId: seu
+    type: announcement-list
+    listUrl: https://yzb.seu.edu.cn/
+    extraUrls:
+      - https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451708.html
+    enabled: true
+
+  - id: tongji
+    schoolId: tongji
+    type: announcement-list
+    listUrl: https://yz.tongji.edu.cn/
+    extraUrls:
+      - https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293450397.html
+    enabled: true
+
+  - id: bit
+    schoolId: bit
+    type: announcement-list
+    listUrl: https://grd.bit.edu.cn/
+    extraUrls:
+      - https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293450427.html
+    enabled: true
+
+  - id: buaa
+    schoolId: buaa
+    type: announcement-list
+    listUrl: https://yzb.buaa.edu.cn/
+    extraUrls:
+      - https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451686.html
+    enabled: true
+
+  - id: hit
+    schoolId: hit
+    type: announcement-list
+    listUrl: https://yzb.hit.edu.cn/2025/list.htm
+    extraUrls:
+      - https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451664.html
+    enabled: true
+
+  - id: ruc
+    schoolId: ruc
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451658.html
+    enabled: true
+
+  - id: cau
+    schoolId: cau
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260318/2293452066.html
+    enabled: true
+
+  - id: bnu
+    schoolId: bnu
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260313/2293451575.html
+    enabled: true
+
+  - id: nankai
+    schoolId: nankai
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260313/2293451584.html
+    enabled: true
+
+  - id: tju
+    schoolId: tju
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451649.html
+    enabled: true
+
+  - id: dlut
+    schoolId: dlut
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451705.html
+    enabled: true
+
+  - id: neu
+    schoolId: neu
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451677.html
+    enabled: true
+
+  - id: jlu
+    schoolId: jlu
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260318/2293452070.html
+    enabled: true
+
+  - id: xmu
+    schoolId: xmu
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451690.html
+    enabled: true
+
+  - id: sdu
+    schoolId: sdu
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451694.html
+    enabled: true
+
+  - id: hnu
+    schoolId: hnu
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451672.html
+    enabled: true
+
+  - id: csu
+    schoolId: csu
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260317/2293450533.html
+    enabled: true
+
+  - id: sysu
+    schoolId: sysu
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451641.html
+    enabled: true
+
+  - id: scut
+    schoolId: scut
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451699.html
+    enabled: true
+
+  - id: cqu
+    schoolId: cqu
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451717.html
+    enabled: true
+
+  - id: nwpu
+    schoolId: nwpu
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260316/2293451662.html
+    enabled: true
+
+  - id: lzu
+    schoolId: lzu
+    type: announcement-list
+    listUrl: https://yz.chsi.com.cn/kyzx/fsfsx34/202603/20260317/2293450517.html
+    enabled: true
+
+  - id: sjtu
+    schoolId: sjtu
+    type: announcement-list
+    listUrl: https://yzb.sjtu.edu.cn/zsjz/sszs.htm
+    enabled: false
+    reason: 探测时上海交通大学研招网列表页返回 HTTP 500，研招网转载页为图片格式
+
+  - id: zju
+    schoolId: zju
+    type: announcement-list
+    listUrl: https://www.grs.zju.edu.cn/yjszs/list.htm
+    enabled: false
+    reason: 探测时浙江大学研究生院连接失败（境外/TLS 限制）
+
+  - id: hust
+    schoolId: hust
+    type: announcement-list
+    listUrl: https://gszs.hust.edu.cn/zsw/sszs.htm
+    enabled: false
+    reason: 探测时华中科技大学研招网子路径 404，需更新栏目地址
+
+  - id: xjtu
+    schoolId: xjtu
+    type: announcement-list
+    listUrl: https://yzb.xjtu.edu.cn/zsxx/sszs.htm
+    enabled: false
+    reason: 探测时西安交通大学研招网连接失败，需确认可访问栏目页

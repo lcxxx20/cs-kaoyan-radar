@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-data/
+.cache/
+*.jks
+*.keystore
+credentials.txt
+apps/mobile/android/app/build/
+apps/mobile/android/.gradle/
+apps/mobile/android/build/
+apps/mobile/android/local.properties
+apps/mobile/android/app/release/
+apps/mobile/android/app/src/main/assets/public/
+apps/mobile/public/data-snapshot/
+.DS_Store
+*.log

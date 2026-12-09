@@ -1,0 +1,105 @@
+name: Weekly Polite Crawl
+
+on:
+  schedule:
+    # 北京时间每周一 02:00 (UTC 周日 18:00)
+    - cron: '0 18 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build shared package
+        run: npm run build -w packages/shared
+
+      - name: Restore HTTP conditional cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/http
+          key: http-cache-${{ github.run_id }}
+          restore-keys: |
+            http-cache-
+
+      - name: Checkout previous data branch if exists
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data
+            git worktree add prev-data origin/data
+          else
+            mkdir -p prev-data
+          fi
+
+      - name: Run polite crawler
+        run: npm run crawl -- --out=dist-data --prev-dir=prev-data
+
+      - name: Publish to data branch and purge jsDelivr
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          HAS_CHANGES=$(node -e "const m=require('./dist-data/.crawl-meta.json'); console.log(m.hasDataChanges);")
+          if [ "$HAS_CHANGES" = "true" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+              cd prev-data
+              git checkout -B data origin/data
+            else
+              mkdir -p data-wt
+              git worktree add --orphan -b data data-wt
+              cd data-wt
+            fi
+            find . -maxdepth 1 ! -name '.git' ! -name '.' -exec rm -rf {} +
+            cp -r "${{ github.workspace }}/dist-data/." .
+            rm -f .crawl-meta.json
+            git add -A
+            if ! git diff --cached --quiet; then
+              git commit -m "chore(data): update dataset $(date -u +%Y-%m-%d)"
+              git push origin data
+            fi
+            cd "${{ github.workspace }}"
+            # Purge jsDelivr CDN
+            curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@data/manifest.json" || true
+            for f in $(node -e "const m=require('./dist-data/.crawl-meta.json'); console.log((m.changedFiles||[]).slice(0,25).join(' '));"); do
+              curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@data/${f}" || true
+            done
+          else
+            echo "No data changes detected, skipping data branch push."
+          fi
+
+      - name: Alert on high source failure rate
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const meta = JSON.parse(fs.readFileSync("./dist-data/.crawl-meta.json", "utf8"));
+            if (meta.enabledCount > 0 && meta.failedCount / meta.enabledCount > 0.5) {
+              console.log("ALERT_NEEDED=true");
+              fs.appendFileSync(process.env.GITHUB_ENV, "ALERT_NEEDED=true\n");
+            }
+          '
+          if [ "${ALERT_NEEDED:-false}" = "true" ]; then
+            BODY=$(cat dist-data/.crawl-meta.json)
+            EXISTING=$(gh issue list --repo "${{ github.repository }}" --state open --search "数据源健康告警 in:title" --json number --jq '.[0].number // empty')
+            if [ -n "$EXISTING" ]; then
+              gh issue comment "$EXISTING" --repo "${{ github.repository }}" --body "爬虫失败率超过 50%，最新状态：\n\`\`\`json\n${BODY}\n\`\`\`"
+            else
+              gh issue create --repo "${{ github.repository }}" --title "数据源健康告警" --body "爬虫失败率超过 50%，请检查：\n\`\`\`json\n${BODY}\n\`\`\`"
+            fi
+          fi

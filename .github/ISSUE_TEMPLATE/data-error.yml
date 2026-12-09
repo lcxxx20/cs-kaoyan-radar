@@ -1,0 +1,33 @@
+name: 数据纠错与补充
+description: 反馈院校分数线、录取统计、官网链接或调剂公告有误/缺失
+title: "[数据纠错] "
+labels: ["data-error"]
+body:
+  - type: input
+    id: school
+    attributes:
+      label: 学校名称 / ID
+      placeholder: 例如：清华大学 (tsinghua)
+    validations:
+      required: true
+  - type: input
+    id: year_major
+    attributes:
+      label: 年份与专业代码
+      placeholder: 例如：2026年 081200 计算机科学与技术
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 问题描述与正确数值
+      placeholder: 请说明哪项分数/信息有误，并给出正确数据
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: 官方来源链接（必选）
+      placeholder: 请附上高校研招网或学院官网公告 URL
+    validations:
+      required: true

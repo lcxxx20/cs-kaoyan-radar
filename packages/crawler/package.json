@@ -1,0 +1,24 @@
+{
+  "name": "@cs-kaoyan-radar/crawler",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "crawl": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@cs-kaoyan-radar/shared": "*",
+    "cheerio": "^1.0.0",
+    "iconv-lite": "^0.6.3",
+    "json5": "^2.2.3",
+    "pdf-parse": "^1.1.1",
+    "robots-parser": "^3.0.1",
+    "undici": "^7.1.0",
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/pdf-parse": "^1.1.4"
+  }
+}

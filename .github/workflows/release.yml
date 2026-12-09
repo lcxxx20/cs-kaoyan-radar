@@ -1,0 +1,99 @@
+name: Build & Release APK
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build shared package
+        run: npm run build -w packages/shared
+
+      - name: Prepare built-in data snapshot
+        run: |
+          mkdir -p apps/mobile/public/data-snapshot
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data
+            git archive origin/data | tar -x -C apps/mobile/public/data-snapshot
+          else
+            npm run crawl -- --offline --dry-run --out=apps/mobile/public/data-snapshot
+          fi
+
+      - name: Build mobile web assets
+        run: npm run build -w apps/mobile
+
+      - name: Sync Capacitor Android project
+        working-directory: apps/mobile
+        run: npx cap sync android
+
+      - name: Decode release keystore
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > "${{ runner.temp }}/release.jks"
+
+      - name: Build signed release APK
+        working-directory: apps/mobile/android
+        env:
+          KEYSTORE_PATH: ${{ runner.temp }}/release.jks
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleRelease
+
+      - name: Verify APK signature & generate checksum
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          SRC_APK="apps/mobile/android/app/build/outputs/apk/release/app-release.apk"
+          OUT_APK="cs-kaoyan-radar-${TAG}.apk"
+          cp "$SRC_APK" "$OUT_APK"
+          APKSIGNER=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -n 1)
+          if [ -n "$APKSIGNER" ]; then
+            "$APKSIGNER" verify --verbose "$OUT_APK"
+          fi
+          sha256sum "$OUT_APK" > "${OUT_APK}.sha256"
+          ls -lh "$OUT_APK" "${OUT_APK}.sha256"
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            cs-kaoyan-radar-${{ github.ref_name }}.apk
+            cs-kaoyan-radar-${{ github.ref_name }}.apk.sha256
+          body: |
+            ## 计研雷达 (cs-kaoyan-radar) ${{ github.ref_name }}
+
+            ### 核心功能
+            - 2021–2026 工学/电子信息国家线及近 80 所高校计算机类复试线档案
+            - 智能「冲 / 稳 / 保」分数推荐与单科门槛过滤
+            - 最多 4 所高校历年分数线叠加趋势图与维度对比（支持生成分享长图）
+            - 院校检索（支持中文/拼音首字母）与多维筛选、收藏备注、CSV 导出
+            - 考研倒计时、关键日程本地通知、公开调剂公告聚合
+            - 离线快照 + jsDelivr CDN 增量同步与 SHA-256 校验、深浅色主题切换、应用内检查更新
+
+            请核对 `.sha256` 校验文件以确保安装包完整。
