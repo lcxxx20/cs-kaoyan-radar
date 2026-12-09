@@ -13,7 +13,7 @@
     "subject2": null,
     "examType": "unknown",
     "sourceUrl": "https://yzb.nju.edu.cn/fd/3f/c48336a589119/page.htm",
-    "fetchedAt": "2026-12-09T10:16:18.843Z",
+    "fetchedAt": "2026-12-09T10:20:17.308Z",
     "confidence": "official-parsed"
   },
   {
@@ -30,7 +30,7 @@
     "subject2": null,
     "examType": "unknown",
     "sourceUrl": "https://yzb.nju.edu.cn/fd/3e/c48336a589118/page.htm",
-    "fetchedAt": "2026-12-09T10:16:18.843Z",
+    "fetchedAt": "2026-12-09T10:20:17.308Z",
     "confidence": "official-parsed"
   }
 ]
