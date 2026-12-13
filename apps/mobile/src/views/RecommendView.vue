@@ -1,22 +1,51 @@
 <script setup lang="ts">
-import { recommendSchools, type RecommendItem } from '@cs-kaoyan-radar/shared';
-import { computed, ref } from 'vue';
+import { recommendSchools, type RecommendItem, type School, type ScoreLine } from '@cs-kaoyan-radar/shared';
+import { computed, ref, watch } from 'vue';
 import { useRouter } from 'vue-router';
 import EmptyIllustration from '@/components/EmptyIllustration.vue';
+import GapRadarChart, { type RadarScoreTuple } from '@/components/GapRadarChart.vue';
 import { useRadarStore } from '@/stores/radar';
 
 const store = useRadarStore();
 const router = useRouter();
 
-const totalScore = ref(340);
-const politicsScore = ref<string>('');
-const foreignScore = ref<string>('');
-const subject1Score = ref<string>('');
-const subject2Score = ref<string>('');
+const totalScore = ref(store.myScores.total);
+const politicsScore = ref<string>(store.myScores.politics);
+const foreignScore = ref<string>(store.myScores.foreign);
+const subject1Score = ref<string>(store.myScores.subject1);
+const subject2Score = ref<string>(store.myScores.subject2);
 const region = ref<'ALL' | 'A' | 'B'>('ALL');
 const degreeType = ref<'ALL' | 'academic' | 'professional'>('ALL');
 const examType = ref<'ALL' | '408' | '自命题'>('ALL');
 const activeTier = ref<'rush' | 'steady' | 'safe'>('steady');
+
+const showTargetPicker = ref(false);
+const selectedTargetId = ref<string>('');
+
+watch(
+  () => store.loading,
+  (isLoading) => {
+    if (!isLoading) {
+      totalScore.value = store.myScores.total;
+      politicsScore.value = store.myScores.politics;
+      foreignScore.value = store.myScores.foreign;
+      subject1Score.value = store.myScores.subject1;
+      subject2Score.value = store.myScores.subject2;
+    }
+  },
+  { immediate: true }
+);
+
+watch([totalScore, politicsScore, foreignScore, subject1Score, subject2Score], () => {
+  if (store.loading) return;
+  store.updateMyScores({
+    total: Number(totalScore.value) || 0,
+    politics: politicsScore.value,
+    foreign: foreignScore.value,
+    subject1: subject1Score.value,
+    subject2: subject2Score.value,
+  });
+});
 
 const toNum = (v: string): number | null => {
   const n = Number(v.trim());
@@ -42,13 +71,149 @@ const result = computed(() =>
 );
 
 const currentList = computed<RecommendItem[]>(() => result.value[activeTier.value]);
+
+const targetCandidates = computed<School[]>(() => {
+  const seen = new Set<string>();
+  const list: School[] = [];
+  const pushId = (id: string) => {
+    if (seen.has(id)) return;
+    const s = store.schoolsMap.get(id);
+    if (s) {
+      seen.add(id);
+      list.push(s);
+    }
+  };
+
+  for (const f of store.favorites) pushId(f.schoolId);
+  for (const id of store.compareIds) pushId(id);
+  for (const item of [...result.value.steady, ...result.value.rush, ...result.value.safe]) {
+    pushId(item.school.id);
+  }
+  if (list.length === 0) {
+    for (const hs of store.hotSchools) pushId(hs.id);
+  }
+  return list;
+});
+
+watch(
+  targetCandidates,
+  (list) => {
+    if (list.length > 0 && (!selectedTargetId.value || !list.some((s) => s.id === selectedTargetId.value))) {
+      selectedTargetId.value = list[0].id;
+    }
+  },
+  { immediate: true }
+);
+
+const pickerColumns = computed(() =>
+  targetCandidates.value.map((s) => ({
+    text: `${s.name} (${s.province})`,
+    value: s.id,
+  }))
+);
+
+const targetSchool = computed<School | null>(
+  () => store.schoolsMap.get(selectedTargetId.value) ?? targetCandidates.value[0] ?? null
+);
+
+function findLatestNational(reg: 'A' | 'B', deg: 'ALL' | 'academic' | 'professional'): ScoreLine | null {
+  const matching = store.nationalLines
+    .filter(
+      (l) =>
+        (l.region === undefined || l.region === reg) &&
+        (deg === 'ALL' || l.degreeType === deg)
+    )
+    .sort((a, b) => b.year - a.year);
+  return matching[0] ?? null;
+}
+
+const targetLineInfo = computed(() => {
+  const sch = targetSchool.value;
+  if (!sch) return null;
+  const rawLines = (store.scoresBySchool[sch.id] ?? []).filter(
+    (l) => degreeType.value === 'ALL' || l.degreeType === degreeType.value
+  );
+  const nat = findLatestNational(sch.region, degreeType.value);
+
+  if (rawLines.length > 0) {
+    const sorted = [...rawLines].sort((a, b) => {
+      if (b.year !== a.year) return b.year - a.year;
+      return a.total - b.total;
+    });
+    const picked = sorted[0];
+    const natForYr =
+      store.nationalLines.find(
+        (n) =>
+          n.year === picked.year &&
+          n.degreeType === picked.degreeType &&
+          (n.region === undefined || n.region === sch.region)
+      ) ?? nat;
+
+    return {
+      isNationalFallback: false,
+      label: `${sch.name} (${picked.year} ${picked.degreeType === 'academic' ? '学硕' : '专硕'})`,
+      scores: {
+        total: picked.total,
+        politics: picked.politics ?? natForYr?.politics ?? 40,
+        foreign: picked.foreign ?? natForYr?.foreign ?? 40,
+        subject1: picked.subject1 ?? natForYr?.subject1 ?? 60,
+        subject2: picked.subject2 ?? natForYr?.subject2 ?? 60,
+      } satisfies RadarScoreTuple,
+    };
+  }
+
+  const fallback = nat;
+  return {
+    isNationalFallback: true,
+    label: `国家线 (${fallback?.year ?? 2026} ${sch.region}区)`,
+    scores: {
+      total: fallback?.total ?? 264,
+      politics: fallback?.politics ?? 38,
+      foreign: fallback?.foreign ?? 38,
+      subject1: fallback?.subject1 ?? 57,
+      subject2: fallback?.subject2 ?? 57,
+    } satisfies RadarScoreTuple,
+  };
+});
+
+const myRadarTuple = computed<RadarScoreTuple>(() => ({
+  total: Number(totalScore.value) || 0,
+  politics: toNum(politicsScore.value) ?? 0,
+  foreign: toNum(foreignScore.value) ?? 0,
+  subject1: toNum(subject1Score.value) ?? 0,
+  subject2: toNum(subject2Score.value) ?? 0,
+}));
+
+const gapRows = computed(() => {
+  if (!targetLineInfo.value) return [];
+  const t = targetLineInfo.value.scores;
+  const p = toNum(politicsScore.value);
+  const f = toNum(foreignScore.value);
+  const s1 = toNum(subject1Score.value);
+  const s2 = toNum(subject2Score.value);
+  const tot = Number(totalScore.value) || 0;
+
+  return [
+    { name: '总分', mine: tot, target: t.total, diff: Number((tot - t.total).toFixed(1)), filled: true },
+    { name: '政治', mine: p, target: t.politics, diff: p != null ? Number((p - t.politics).toFixed(1)) : null, filled: p != null },
+    { name: '外语', mine: f, target: t.foreign, diff: f != null ? Number((f - t.foreign).toFixed(1)) : null, filled: f != null },
+    { name: '业务课一', mine: s1, target: t.subject1, diff: s1 != null ? Number((s1 - t.subject1).toFixed(1)) : null, filled: s1 != null },
+    { name: '业务课二', mine: s2, target: t.subject2, diff: s2 != null ? Number((s2 - t.subject2).toFixed(1)) : null, filled: s2 != null },
+  ];
+});
+
+function onPickerConfirm(payload: { selectedValues?: Array<string | number> }) {
+  const val = payload.selectedValues?.[0];
+  if (val) selectedTargetId.value = String(val);
+  showTargetPicker.value = false;
+}
 </script>
 
 <template>
   <div class="page-container">
     <div class="vibrant-card form-hero">
       <div class="hero-title">按我的分数智能择校</div>
-      <div class="hero-sub">基于近 3 年复试线加权均值、波动率与趋势外推</div>
+      <div class="hero-sub">基于近 3 年复试线加权均值、波动率与趋势外推（自动本地保存）</div>
 
       <div class="score-slider-row">
         <span class="score-lbl">初试 / 预估总分</span>
@@ -138,6 +303,58 @@ const currentList = computed<RecommendItem[]>(() => result.value[activeTier.valu
         </div>
       </div>
     </div>
+
+    <!-- Gap Radar Section -->
+    <div v-if="targetSchool && targetLineInfo" class="surface-card radar-section">
+      <div class="radar-head">
+        <div>
+          <div class="radar-title">目标院校分差雷达</div>
+          <div class="radar-sub">
+            {{ targetSchool.name }}
+            <span v-if="targetLineInfo.isNationalFallback" class="nat-badge">国家线</span>
+          </div>
+        </div>
+        <button class="glass-chip active" @click="showTargetPicker = true">
+          切换目标 ▾
+        </button>
+      </div>
+
+      <GapRadarChart
+        :my-scores="myRadarTuple"
+        :target-scores="targetLineInfo.scores"
+        :target-label="targetLineInfo.label"
+        height="265px"
+      />
+
+      <div class="gap-grid">
+        <div v-for="row in gapRows" :key="row.name" class="gap-cell">
+          <div class="gap-name">{{ row.name }}</div>
+          <div class="gap-vals">
+            <span>{{ row.filled ? row.mine : '未填' }}</span>
+            <span class="gap-sep">/</span>
+            <span class="gap-tgt">{{ row.target }}</span>
+          </div>
+          <div
+            class="gap-diff"
+            :class="{
+              pos: row.diff != null && row.diff >= 0,
+              neg: row.diff != null && row.diff < 0,
+            }"
+          >
+            {{ row.diff == null ? '待填单科' : row.diff >= 0 ? `+${row.diff}` : row.diff }}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <van-popup v-model:show="showTargetPicker" position="bottom" round>
+      <van-picker
+        title="选择目标院校（收藏/对比/推荐）"
+        :columns="pickerColumns"
+        @confirm="onPickerConfirm"
+        @cancel="showTargetPicker = false"
+      />
+    </van-popup>
   </div>
 </template>
 
@@ -278,5 +495,75 @@ const currentList = computed<RecommendItem[]>(() => result.value[activeTier.valu
   font-size: 12px;
   color: var(--text-secondary);
   margin-top: 10px;
+}
+
+.radar-section {
+  margin-top: 16px;
+}
+.radar-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.radar-title {
+  font-size: 15px;
+  font-weight: 800;
+}
+.radar-sub {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.nat-badge {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(6, 182, 212, 0.16);
+  color: #0891b2;
+  font-size: 10px;
+  font-weight: 700;
+}
+.gap-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  margin-top: 8px;
+}
+.gap-cell {
+  background: var(--bg-glass-chip);
+  border-radius: 12px;
+  padding: 8px 4px;
+  text-align: center;
+}
+.gap-name {
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+.gap-vals {
+  font-size: 11px;
+  margin-top: 3px;
+  font-weight: 700;
+}
+.gap-sep,
+.gap-tgt {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+.gap-diff {
+  font-size: 12px;
+  font-weight: 800;
+  margin-top: 3px;
+  color: var(--text-muted);
+}
+.gap-diff.pos {
+  color: #10b981;
+}
+.gap-diff.neg {
+  color: #ef4444;
 }
 </style>

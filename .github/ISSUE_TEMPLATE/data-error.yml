@@ -31,3 +31,11 @@ body:
       placeholder: 请附上高校研招网或学院官网公告 URL
     validations:
       required: true
+  - type: textarea
+    id: yaml
+    attributes:
+      label: 建议的 YAML 数据片段（可选）
+      description: 由「计研雷达」App 贡献向导自动生成或手动填写
+      render: yaml
+    validations:
+      required: false

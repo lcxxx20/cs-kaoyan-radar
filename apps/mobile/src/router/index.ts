@@ -2,6 +2,7 @@ import { createRouter, createWebHashHistory } from 'vue-router';
 import CompareView from '@/views/CompareView.vue';
 import HomeView from '@/views/HomeView.vue';
 import MineView from '@/views/MineView.vue';
+import ProvinceGridView from '@/views/ProvinceGridView.vue';
 import RecommendView from '@/views/RecommendView.vue';
 import SchoolDetailView from '@/views/SchoolDetailView.vue';
 import SchoolsView from '@/views/SchoolsView.vue';
@@ -12,6 +13,7 @@ export const router = createRouter({
   routes: [
     { path: '/', name: 'home', component: HomeView, meta: { tab: true } },
     { path: '/schools', name: 'schools', component: SchoolsView, meta: { tab: true } },
+    { path: '/provinces', name: 'provinces', component: ProvinceGridView },
     { path: '/schools/:id', name: 'school-detail', component: SchoolDetailView },
     { path: '/recommend', name: 'recommend', component: RecommendView, meta: { tab: true } },
     { path: '/compare', name: 'compare', component: CompareView, meta: { tab: true } },

@@ -8,8 +8,10 @@ import type {
   ManifestFileEntrySchema,
   ManifestSchema,
   RegionSchema,
+  SchoolLabelSchema,
   SchoolSchema,
   SchoolTagSchema,
+  SchoolTypeSchema,
   ScoreLineSchema,
   SourceHealthSchema,
   SourceStatusSchema,
@@ -19,6 +21,8 @@ import type {
 
 export type Region = z.infer<typeof RegionSchema>;
 export type SchoolTag = z.infer<typeof SchoolTagSchema>;
+export type SchoolType = z.infer<typeof SchoolTypeSchema>;
+export type SchoolLabel = z.infer<typeof SchoolLabelSchema>;
 export type DegreeType = z.infer<typeof DegreeTypeSchema>;
 export type LineType = z.infer<typeof LineTypeSchema>;
 export type ExamType = z.infer<typeof ExamTypeSchema>;

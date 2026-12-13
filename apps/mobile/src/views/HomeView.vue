@@ -2,6 +2,7 @@
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { showToast } from 'vant';
+import ContributeSheet from '@/components/ContributeSheet.vue';
 import ScoreTrendChart from '@/components/ScoreTrendChart.vue';
 import { useRadarStore } from '@/stores/radar';
 
@@ -9,6 +10,7 @@ const store = useRadarStore();
 const router = useRouter();
 const regionTab = ref<'A' | 'B'>('A');
 const showTimelinePopup = ref(false);
+const showContribute = ref(false);
 
 const nextEvent = computed(() => {
   const today = new Date().toISOString().slice(0, 10);
@@ -92,10 +94,15 @@ async function onRefresh() {
           <div class="q-title">院校库</div>
           <div class="q-sub">{{ store.schools.length }} 所高校</div>
         </div>
+        <div class="vibrant-card quick-item g-prov" @click="router.push('/provinces')">
+          <van-icon name="location-o" size="22" />
+          <div class="q-title">省份地图</div>
+          <div class="q-sub">按 31 省市浏览</div>
+        </div>
         <div class="vibrant-card quick-item g-blue" @click="router.push('/recommend')">
           <van-icon name="aim" size="22" />
           <div class="q-title">冲稳保推荐</div>
-          <div class="q-sub">智能估分择校</div>
+          <div class="q-sub">智能估分 & 雷达</div>
         </div>
         <div class="vibrant-card quick-item g-green" @click="router.push('/compare')">
           <van-icon name="chart-trending-o" size="22" />
@@ -106,6 +113,11 @@ async function onRefresh() {
           <van-icon name="bullhorn-o" size="22" />
           <div class="q-title">调剂公告</div>
           <div class="q-sub">{{ store.tiaoji.length }} 条公开动态</div>
+        </div>
+        <div class="vibrant-card quick-item g-pink" @click="showContribute = true">
+          <van-icon name="edit" size="22" />
+          <div class="q-title">贡献数据</div>
+          <div class="q-sub">纠错 / 补充分数线</div>
         </div>
       </div>
 
@@ -168,6 +180,8 @@ async function onRefresh() {
         </div>
       </div>
     </van-popup>
+
+    <ContributeSheet v-model:show="showContribute" />
   </van-pull-refresh>
 </template>
 
@@ -292,6 +306,12 @@ async function onRefresh() {
 }
 .g-orange {
   background: var(--grad-double);
+}
+.g-prov {
+  background: var(--grad-provincial);
+}
+.g-pink {
+  background: var(--grad-tier1);
 }
 .q-title {
   font-size: 15px;

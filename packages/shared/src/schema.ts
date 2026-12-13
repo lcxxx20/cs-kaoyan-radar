@@ -2,6 +2,19 @@ import { z } from 'zod';
 
 export const RegionSchema = z.enum(['A', 'B']);
 export const SchoolTagSchema = z.enum(['985', '211', '双一流']);
+export const SchoolTypeSchema = z.enum([
+  '综合',
+  '理工',
+  '师范',
+  '财经',
+  '医药',
+  '农林',
+  '政法',
+  '语言',
+  '民族',
+  '其他',
+]);
+export const SchoolLabelSchema = z.enum(['省重点', '行业特色', '部属', '部省共建']);
 export const DegreeTypeSchema = z.enum(['academic', 'professional']);
 export const LineTypeSchema = z.enum(['national', 'retest']);
 export const ExamTypeSchema = z.enum(['408', '自命题', 'unknown']);
@@ -19,6 +32,11 @@ export const SchoolSchema = z.object({
   selfLine: z.boolean(),
   website: z.string().url(),
   gradSchoolUrl: z.string().url(),
+  schoolType: SchoolTypeSchema.optional(),
+  labels: z.array(SchoolLabelSchema).optional(),
+  exam408: z.boolean().nullable().optional(),
+  examNote: z.string().optional(),
+  examConfidence: ConfidenceSchema.optional(),
 });
 
 export const AdmissionStatsSchema = z.object({

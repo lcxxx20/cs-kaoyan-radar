@@ -7,16 +7,21 @@ import {
   loadCompareIds,
   loadFavorites,
   loadLastCheckAt,
+  loadMyScores,
   loadNotifyEnabled,
+  loadSearchHistory,
   loadSelectedMirror,
   loadThemeMode,
   saveCompareIds,
   saveFavorites,
   saveLastCheckAt,
+  saveMyScores,
   saveNotifyEnabled,
+  saveSearchHistory,
   saveSelectedMirror,
   saveThemeMode,
   type FavoriteEntry,
+  type MyScores,
   type ThemeMode,
 } from '@/services/storageService';
 
@@ -38,6 +43,39 @@ export const useRadarStore = defineStore('radar', () => {
   const themeMode = ref<ThemeMode>('system');
   const mirrorIndex = ref<number>(0);
   const notifyEnabled = ref<boolean>(false);
+  const searchHistory = ref<string[]>([]);
+  const myScores = ref<MyScores>({
+    total: 340,
+    politics: '',
+    foreign: '',
+    subject1: '',
+    subject2: '',
+  });
+
+  const RATING_ORDER: Record<string, number> = {
+    'A+': 9,
+    A: 8,
+    'A-': 7,
+    'B+': 6,
+    B: 5,
+    'B-': 4,
+    'C+': 3,
+    C: 2,
+    'C-': 1,
+  };
+
+  const hotSchools = computed(() => {
+    return [...schools.value]
+      .sort((a, b) => {
+        const ra = a.csRating ? (RATING_ORDER[a.csRating] ?? 0) : 0;
+        const rb = b.csRating ? (RATING_ORDER[b.csRating] ?? 0) : 0;
+        if (rb !== ra) return rb - ra;
+        const la = scoresBySchool.value[a.id]?.length ?? 0;
+        const lb = scoresBySchool.value[b.id]?.length ?? 0;
+        return lb - la;
+      })
+      .slice(0, 8);
+  });
 
   const schoolsMap = computed(() => {
     const m = new Map<string, School>();
@@ -67,7 +105,7 @@ export const useRadarStore = defineStore('radar', () => {
   async function init() {
     loading.value = true;
     try {
-      const [dataset, favs, cmp, theme, mirror, notify, lastCheck] = await Promise.all([
+      const [dataset, favs, cmp, theme, mirror, notify, lastCheck, history, savedScores] = await Promise.all([
         loadInitialDataset(),
         loadFavorites(),
         loadCompareIds(),
@@ -75,6 +113,8 @@ export const useRadarStore = defineStore('radar', () => {
         loadSelectedMirror(),
         loadNotifyEnabled(),
         loadLastCheckAt(),
+        loadSearchHistory(),
+        loadMyScores(),
       ]);
 
       manifest.value = dataset.manifest;
@@ -90,6 +130,10 @@ export const useRadarStore = defineStore('radar', () => {
       themeMode.value = theme;
       mirrorIndex.value = mirror;
       notifyEnabled.value = notify;
+      searchHistory.value = history;
+      if (savedScores) {
+        myScores.value = savedScores;
+      }
       applyTheme(theme);
 
       // Auto-check remote updates if >24 hours since last check
@@ -206,6 +250,24 @@ export const useRadarStore = defineStore('radar', () => {
     }
   }
 
+  async function addSearchHistory(term: string) {
+    const clean = term.trim();
+    if (!clean) return;
+    const next = [clean, ...searchHistory.value.filter((x) => x !== clean)].slice(0, 10);
+    searchHistory.value = next;
+    await saveSearchHistory(next);
+  }
+
+  async function clearSearchHistory() {
+    searchHistory.value = [];
+    await saveSearchHistory([]);
+  }
+
+  async function updateMyScores(next: MyScores) {
+    myScores.value = { ...next };
+    await saveMyScores(myScores.value);
+  }
+
   return {
     loading,
     syncing,
@@ -225,6 +287,9 @@ export const useRadarStore = defineStore('radar', () => {
     themeMode,
     mirrorIndex,
     notifyEnabled,
+    searchHistory,
+    hotSchools,
+    myScores,
     init,
     refreshRemote,
     setTheme,
@@ -236,5 +301,8 @@ export const useRadarStore = defineStore('radar', () => {
     isInCompare,
     toggleCompare,
     toggleNotifications,
+    addSearchHistory,
+    clearSearchHistory,
+    updateMyScores,
   };
 });

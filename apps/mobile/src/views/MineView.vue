@@ -2,6 +2,7 @@
 import { showConfirmDialog, showToast } from 'vant';
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
+import ContributeSheet from '@/components/ContributeSheet.vue';
 import EmptyIllustration from '@/components/EmptyIllustration.vue';
 import { DATA_MIRRORS } from '@/services/dataService';
 import { exportFavoritesCsv, shareElementAsImage } from '@/services/exportService';
@@ -15,6 +16,7 @@ const favCardRef = ref<HTMLElement | null>(null);
 const showHealthPopup = ref(false);
 const showMirrorSheet = ref(false);
 const showThemeSheet = ref(false);
+const showContributeSheet = ref(false);
 const checkingUpdate = ref(false);
 
 const favoriteSchools = computed(() =>
@@ -183,6 +185,12 @@ const healthList = computed(() => store.manifest?.sourceHealth ?? []);
         @click="onCheckUpdate"
       />
       <van-cell
+        title="贡献数据 / 纠错向导"
+        value="生成 YAML"
+        is-link
+        @click="showContributeSheet = true"
+      />
+      <van-cell
         title="开源仓库与数据纠错"
         value="GitHub"
         is-link
@@ -223,6 +231,8 @@ const healthList = computed(() => store.manifest?.sourceHealth ?? []);
         </div>
       </div>
     </van-popup>
+
+    <ContributeSheet v-model:show="showContributeSheet" />
   </div>
 </template>
 

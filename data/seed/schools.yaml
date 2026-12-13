@@ -803,3 +803,2654 @@
   selfLine: false
   website: https://www.qhu.edu.cn
   gradSchoolUrl: https://yjs.qhu.edu.cn
+
+# 公办一本及补充 211/双一流院校（含计算机类硕士点）
+
+# --- 北京 (14所) ---
+- id: bfu
+  name: 北京林业大学
+  province: 北京
+  city: 北京
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.bjfu.edu.cn
+  gradSchoolUrl: https://graduate.bjfu.edu.cn
+- id: buct
+  name: 北京化工大学
+  province: 北京
+  city: 北京
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: B-
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.buct.edu.cn
+  gradSchoolUrl: https://graduate.buct.edu.cn
+- id: cufe
+  name: 中央财经大学
+  province: 北京
+  city: 北京
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.cufe.edu.cn
+  gradSchoolUrl: https://gs.cufe.edu.cn
+- id: uibe
+  name: 对外经济贸易大学
+  province: 北京
+  city: 北京
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.uibe.edu.cn
+  gradSchoolUrl: https://www.uibe.edu.cn
+- id: cuc
+  name: 中国传媒大学
+  province: 北京
+  city: 北京
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 其他
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.cuc.edu.cn
+  gradSchoolUrl: https://yz.cuc.edu.cn
+- id: cupl
+  name: 中国政法大学
+  province: 北京
+  city: 北京
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 政法
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.cupl.edu.cn
+  gradSchoolUrl: https://yjsy.cupl.edu.cn
+- id: cup
+  name: 中国石油大学（北京）
+  province: 北京
+  city: 北京
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.cup.edu.cn
+  gradSchoolUrl: https://grs.cup.edu.cn
+- id: cugb
+  name: 中国地质大学（北京）
+  province: 北京
+  city: 北京
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.cugb.edu.cn
+  gradSchoolUrl: https://graduate.cugb.edu.cn
+- id: cumtb
+  name: 中国矿业大学（北京）
+  province: 北京
+  city: 北京
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.cumtb.edu.cn
+  gradSchoolUrl: https://yjs.cumtb.edu.cn
+- id: cnu
+  name: 首都师范大学
+  province: 北京
+  city: 北京
+  region: A
+  tags:
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.cnu.edu.cn
+  gradSchoolUrl: https://grad.cnu.edu.cn
+- id: ncut
+  name: 北方工业大学
+  province: 北京
+  city: 北京
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.ncut.edu.cn
+  gradSchoolUrl: https://yjsy.ncut.edu.cn
+- id: bucea
+  name: 北京建筑大学
+  province: 北京
+  city: 北京
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.bucea.edu.cn
+  gradSchoolUrl: https://yjsy.bucea.edu.cn
+- id: bistu
+  name: 北京信息科技大学
+  province: 北京
+  city: 北京
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 行业特色
+  website: https://www.bistu.edu.cn
+  gradSchoolUrl: https://yanjiusheng.bistu.edu.cn
+- id: btbu
+  name: 北京工商大学
+  province: 北京
+  city: 北京
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  labels:
+    - 省重点
+  website: https://www.btbu.edu.cn
+  gradSchoolUrl: https://yzb.btbu.edu.cn
+
+# --- 天津 (6所) ---
+- id: tiangong
+  name: 天津工业大学
+  province: 天津
+  city: 天津
+  region: A
+  tags:
+    - 双一流
+  csRating: B-
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.tiangong.edu.cn
+  gradSchoolUrl: https://yjsb.tiangong.edu.cn
+- id: tjut
+  name: 天津理工大学
+  province: 天津
+  city: 天津
+  region: A
+  tags: []
+  csRating: B-
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.tjut.edu.cn
+  gradSchoolUrl: https://yjs.tjut.edu.cn
+- id: tust
+  name: 天津科技大学
+  province: 天津
+  city: 天津
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.tust.edu.cn
+  gradSchoolUrl: https://www.tust.edu.cn
+- id: tjnu
+  name: 天津师范大学
+  province: 天津
+  city: 天津
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.tjnu.edu.cn
+  gradSchoolUrl: https://yjsy.tjnu.edu.cn
+- id: tjcu
+  name: 天津商业大学
+  province: 天津
+  city: 天津
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  website: https://www.tjcu.edu.cn
+  gradSchoolUrl: https://www.tjcu.edu.cn
+- id: cauc
+  name: 中国民航大学
+  province: 天津
+  city: 天津
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.cauc.edu.cn
+  gradSchoolUrl: https://www.cauc.edu.cn/yjsy
+
+# --- 河北 (7所) ---
+- id: ysu
+  name: 燕山大学
+  province: 河北
+  city: 秦皇岛
+  region: A
+  tags: []
+  csRating: B
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.ysu.edu.cn
+  gradSchoolUrl: https://zsjyc.ysu.edu.cn
+- id: hbu
+  name: 河北大学
+  province: 河北
+  city: 保定
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.hbu.edu.cn
+  gradSchoolUrl: https://yjsy.hbu.cn
+- id: hebtu
+  name: 河北师范大学
+  province: 河北
+  city: 石家庄
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.hebtu.edu.cn
+  gradSchoolUrl: https://yjsy.hebtu.edu.cn
+- id: sjztd
+  name: 石家庄铁道大学
+  province: 河北
+  city: 石家庄
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.stdu.edu.cn
+  gradSchoolUrl: https://yjs.stdu.edu.cn
+- id: hebust
+  name: 河北科技大学
+  province: 河北
+  city: 石家庄
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: http://www.hebust.edu.cn
+  gradSchoolUrl: http://www.hebust.edu.cn
+- id: hebeu
+  name: 河北工程大学
+  province: 河北
+  city: 邯郸
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.hebeu.edu.cn
+  gradSchoolUrl: https://www.hebeu.edu.cn
+- id: ncst
+  name: 华北理工大学
+  province: 河北
+  city: 唐山
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.ncst.edu.cn
+  gradSchoolUrl: https://www.ncst.edu.cn
+
+# --- 山西 (5所) ---
+- id: sxu
+  name: 山西大学
+  province: 山西
+  city: 太原
+  region: A
+  tags:
+    - 双一流
+  csRating: B-
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.sxu.edu.cn
+  gradSchoolUrl: https://gs.sxu.edu.cn
+- id: nuc
+  name: 中北大学
+  province: 山西
+  city: 太原
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.nuc.edu.cn
+  gradSchoolUrl: https://www.nuc.edu.cn
+- id: tyust
+  name: 太原科技大学
+  province: 山西
+  city: 太原
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.tyust.edu.cn
+  gradSchoolUrl: https://yjs.tyust.edu.cn
+- id: sxnu
+  name: 山西师范大学
+  province: 山西
+  city: 太原
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.sxnu.edu.cn
+  gradSchoolUrl: https://www.sxnu.edu.cn
+- id: sxufe
+  name: 山西财经大学
+  province: 山西
+  city: 太原
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  labels:
+    - 省重点
+  website: https://www.sxufe.edu.cn
+  gradSchoolUrl: https://www.sxufe.edu.cn
+
+# --- 内蒙古 (4所) ---
+- id: imut
+  name: 内蒙古工业大学
+  province: 内蒙古
+  city: 呼和浩特
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.imut.edu.cn
+  gradSchoolUrl: https://www.imut.edu.cn
+- id: imnu
+  name: 内蒙古师范大学
+  province: 内蒙古
+  city: 呼和浩特
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.imnu.edu.cn
+  gradSchoolUrl: https://www.imnu.edu.cn
+- id: imust
+  name: 内蒙古科技大学
+  province: 内蒙古
+  city: 包头
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.imust.edu.cn
+  gradSchoolUrl: https://www.imust.edu.cn
+- id: imau
+  name: 内蒙古农业大学
+  province: 内蒙古
+  city: 呼和浩特
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 省重点
+  website: https://www.imau.edu.cn
+  gradSchoolUrl: https://www.imau.edu.cn
+
+# --- 辽宁 (9所) ---
+- id: lnu
+  name: 辽宁大学
+  province: 辽宁
+  city: 沈阳
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.lnu.edu.cn
+  gradSchoolUrl: https://grs.lnu.edu.cn
+- id: dlmu
+  name: 大连海事大学
+  province: 辽宁
+  city: 大连
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: B-
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.dlmu.edu.cn
+  gradSchoolUrl: https://grs.dlmu.edu.cn
+- id: sut
+  name: 沈阳工业大学
+  province: 辽宁
+  city: 沈阳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.sut.edu.cn
+  gradSchoolUrl: https://www.sut.edu.cn
+- id: syuct
+  name: 沈阳化工大学
+  province: 辽宁
+  city: 沈阳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.syuct.edu.cn
+  gradSchoolUrl: https://www.syuct.edu.cn
+- id: sau
+  name: 沈阳航空航天大学
+  province: 辽宁
+  city: 沈阳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.sau.edu.cn
+  gradSchoolUrl: https://yjs.sau.edu.cn
+- id: lnpu
+  name: 辽宁石油化工大学
+  province: 辽宁
+  city: 抚顺
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 行业特色
+  website: https://www.lnpu.edu.cn
+  gradSchoolUrl: https://www.lnpu.edu.cn
+- id: djtu
+  name: 大连交通大学
+  province: 辽宁
+  city: 大连
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 行业特色
+  website: http://www.djtu.edu.cn
+  gradSchoolUrl: http://www.djtu.edu.cn
+- id: lntu
+  name: 辽宁工程技术大学
+  province: 辽宁
+  city: 阜新
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.lntu.edu.cn
+  gradSchoolUrl: https://yjsy.lntu.edu.cn
+- id: lnnu
+  name: 辽宁师范大学
+  province: 辽宁
+  city: 大连
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.lnnu.edu.cn
+  gradSchoolUrl: https://www.lnnu.edu.cn
+
+# --- 吉林 (5所) ---
+- id: nenu
+  name: 东北师范大学
+  province: 吉林
+  city: 长春
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: B-
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 部属
+  website: https://www.nenu.edu.cn
+  gradSchoolUrl: https://yjsy.nenu.edu.cn
+- id: ybu
+  name: 延边大学
+  province: 吉林
+  city: 延吉
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.ybu.edu.cn
+  gradSchoolUrl: https://grad.ybu.edu.cn
+- id: cust
+  name: 长春理工大学
+  province: 吉林
+  city: 长春
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.cust.edu.cn
+  gradSchoolUrl: https://www.cust.edu.cn
+- id: ccut
+  name: 长春工业大学
+  province: 吉林
+  city: 长春
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.ccut.edu.cn
+  gradSchoolUrl: https://yjsy.ccut.edu.cn
+- id: neepu
+  name: 东北电力大学
+  province: 吉林
+  city: 吉林
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.neepu.edu.cn
+  gradSchoolUrl: https://www.neepu.edu.cn
+
+# --- 黑龙江 (6所) ---
+- id: nefu
+  name: 东北林业大学
+  province: 黑龙江
+  city: 哈尔滨
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 部属
+  website: https://www.nefu.edu.cn
+  gradSchoolUrl: https://yz.nefu.edu.cn
+- id: neau
+  name: 东北农业大学
+  province: 黑龙江
+  city: 哈尔滨
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 省重点
+  website: https://www.neau.edu.cn
+  gradSchoolUrl: https://graduate.neau.edu.cn
+- id: hrbust
+  name: 哈尔滨理工大学
+  province: 黑龙江
+  city: 哈尔滨
+  region: A
+  tags: []
+  csRating: B-
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.hrbust.edu.cn
+  gradSchoolUrl: https://www.hrbust.edu.cn
+- id: hlju
+  name: 黑龙江大学
+  province: 黑龙江
+  city: 哈尔滨
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.hlju.edu.cn
+  gradSchoolUrl: https://www.hlju.edu.cn
+- id: hrbnu
+  name: 哈尔滨师范大学
+  province: 黑龙江
+  city: 哈尔滨
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: http://www.hrbnu.edu.cn
+  gradSchoolUrl: http://www.hrbnu.edu.cn
+- id: nepu
+  name: 东北石油大学
+  province: 黑龙江
+  city: 大庆
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.nepu.edu.cn
+  gradSchoolUrl: https://www.nepu.edu.cn
+
+# --- 上海 (9所) ---
+- id: ecust
+  name: 华东理工大学
+  province: 上海
+  city: 上海
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: B
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 部属
+  exam408: true
+  examConfidence: unverified
+  website: https://www.ecust.edu.cn
+  gradSchoolUrl: https://gschool.ecust.edu.cn
+- id: sufe
+  name: 上海财经大学
+  province: 上海
+  city: 上海
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.sufe.edu.cn
+  gradSchoolUrl: https://gs.sufe.edu.cn
+- id: usst
+  name: 上海理工大学
+  province: 上海
+  city: 上海
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.usst.edu.cn
+  gradSchoolUrl: https://yjs.usst.edu.cn
+- id: shnu
+  name: 上海师范大学
+  province: 上海
+  city: 上海
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.shnu.edu.cn
+  gradSchoolUrl: https://yjsc.shnu.edu.cn
+- id: shmtu
+  name: 上海海事大学
+  province: 上海
+  city: 上海
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 行业特色
+  website: https://www.shmtu.edu.cn
+  gradSchoolUrl: https://gs.shmtu.edu.cn
+- id: shou
+  name: 上海海洋大学
+  province: 上海
+  city: 上海
+  region: A
+  tags:
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 省重点
+  website: https://www.shou.edu.cn
+  gradSchoolUrl: https://yjs.shou.edu.cn
+- id: sues
+  name: 上海工程技术大学
+  province: 上海
+  city: 上海
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  website: https://www.sues.edu.cn
+  gradSchoolUrl: https://ge.sues.edu.cn
+- id: shiep
+  name: 上海电力大学
+  province: 上海
+  city: 上海
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 行业特色
+  website: https://www.shiep.edu.cn
+  gradSchoolUrl: https://yjsc.shiep.edu.cn
+- id: ecupl
+  name: 华东政法大学
+  province: 上海
+  city: 上海
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 政法
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.ecupl.edu.cn
+  gradSchoolUrl: https://www.ecupl.edu.cn
+
+# --- 江苏 (12所) ---
+- id: cumt
+  name: 中国矿业大学
+  province: 江苏
+  city: 徐州
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: B
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.cumt.edu.cn
+  gradSchoolUrl: https://yz.cumt.edu.cn
+- id: njnu
+  name: 南京师范大学
+  province: 江苏
+  city: 南京
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: B-
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.njnu.edu.cn
+  gradSchoolUrl: https://yz.njnu.edu.cn
+- id: njau
+  name: 南京农业大学
+  province: 江苏
+  city: 南京
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 部属
+  website: https://www.njau.edu.cn
+  gradSchoolUrl: https://www.njau.edu.cn
+- id: njfu
+  name: 南京林业大学
+  province: 江苏
+  city: 南京
+  region: A
+  tags:
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 省重点
+  website: https://www.njfu.edu.cn
+  gradSchoolUrl: https://www.njfu.edu.cn
+- id: njtech
+  name: 南京工业大学
+  province: 江苏
+  city: 南京
+  region: A
+  tags: []
+  csRating: B-
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.njtech.edu.cn
+  gradSchoolUrl: https://gra.njtech.edu.cn
+- id: ujs
+  name: 江苏大学
+  province: 江苏
+  city: 镇江
+  region: A
+  tags: []
+  csRating: B-
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.ujs.edu.cn
+  gradSchoolUrl: https://yz.ujs.edu.cn
+- id: just
+  name: 江苏科技大学
+  province: 江苏
+  city: 镇江
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.just.edu.cn
+  gradSchoolUrl: https://www.just.edu.cn
+- id: yzu
+  name: 扬州大学
+  province: 江苏
+  city: 扬州
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.yzu.edu.cn
+  gradSchoolUrl: https://www.yzu.edu.cn
+- id: jsnu
+  name: 江苏师范大学
+  province: 江苏
+  city: 徐州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: http://www.jsnu.edu.cn
+  gradSchoolUrl: http://www.jsnu.edu.cn
+- id: nufe
+  name: 南京财经大学
+  province: 江苏
+  city: 南京
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  labels:
+    - 省重点
+  website: https://www.nufe.edu.cn
+  gradSchoolUrl: https://yjs.nufe.edu.cn
+- id: cczu
+  name: 常州大学
+  province: 江苏
+  city: 常州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.cczu.edu.cn
+  gradSchoolUrl: https://gs.cczu.edu.cn
+- id: ntu
+  name: 南通大学
+  province: 江苏
+  city: 南通
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.ntu.edu.cn
+  gradSchoolUrl: https://yjs.ntu.edu.cn
+
+# --- 浙江 (10所) ---
+- id: hdu
+  name: 杭州电子科技大学
+  province: 浙江
+  city: 杭州
+  region: A
+  tags: []
+  csRating: B+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  exam408: true
+  examConfidence: unverified
+  website: https://www.hdu.edu.cn
+  gradSchoolUrl: https://grs.hdu.edu.cn
+- id: zjut
+  name: 浙江工业大学
+  province: 浙江
+  city: 杭州
+  region: A
+  tags: []
+  csRating: B
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.zjut.edu.cn
+  gradSchoolUrl: https://www.zjut.edu.cn
+- id: nbu
+  name: 宁波大学
+  province: 浙江
+  city: 宁波
+  region: A
+  tags:
+    - 双一流
+  csRating: C+
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  exam408: true
+  examConfidence: unverified
+  website: https://www.nbu.edu.cn
+  gradSchoolUrl: https://graduate.nbu.edu.cn
+- id: zstu
+  name: 浙江理工大学
+  province: 浙江
+  city: 杭州
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.zstu.edu.cn
+  gradSchoolUrl: https://gradadmission.zstu.edu.cn
+- id: zjgsu
+  name: 浙江工商大学
+  province: 浙江
+  city: 杭州
+  region: A
+  tags: []
+  csRating: B-
+  selfLine: false
+  schoolType: 财经
+  labels:
+    - 省重点
+  website: https://www.zjgsu.edu.cn
+  gradSchoolUrl: https://yjszs.zjgsu.edu.cn
+- id: hznu
+  name: 杭州师范大学
+  province: 浙江
+  city: 杭州
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  exam408: true
+  examConfidence: unverified
+  website: https://www.hznu.edu.cn
+  gradSchoolUrl: https://yjs.hznu.edu.cn
+- id: zjnu
+  name: 浙江师范大学
+  province: 浙江
+  city: 金华
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.zjnu.edu.cn
+  gradSchoolUrl: https://www.zjnu.edu.cn
+- id: cjlu
+  name: 中国计量大学
+  province: 浙江
+  city: 杭州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.cjlu.edu.cn
+  gradSchoolUrl: https://www.cjlu.edu.cn
+- id: wzu
+  name: 温州大学
+  province: 浙江
+  city: 温州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.wzu.edu.cn
+  gradSchoolUrl: https://yjsb.wzu.edu.cn
+- id: zust
+  name: 浙江科技大学
+  province: 浙江
+  city: 杭州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  website: https://www.zust.edu.cn
+  gradSchoolUrl: https://yjs.zust.edu.cn
+
+# --- 安徽 (6所) ---
+- id: ahut
+  name: 安徽工业大学
+  province: 安徽
+  city: 马鞍山
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.ahut.edu.cn
+  gradSchoolUrl: https://graduate.ahut.edu.cn
+- id: aust
+  name: 安徽理工大学
+  province: 安徽
+  city: 淮南
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.aust.edu.cn
+  gradSchoolUrl: https://www.aust.edu.cn
+- id: ahnu
+  name: 安徽师范大学
+  province: 安徽
+  city: 芜湖
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.ahnu.edu.cn
+  gradSchoolUrl: https://yz.ahnu.edu.cn
+- id: ahpu
+  name: 安徽工程大学
+  province: 安徽
+  city: 芜湖
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.ahpu.edu.cn
+  gradSchoolUrl: https://www.ahpu.edu.cn
+- id: ahau
+  name: 安徽农业大学
+  province: 安徽
+  city: 合肥
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 省重点
+  website: https://www.ahau.edu.cn
+  gradSchoolUrl: https://yjs.ahau.edu.cn
+- id: ahjzu
+  name: 安徽建筑大学
+  province: 安徽
+  city: 合肥
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.ahjzu.edu.cn
+  gradSchoolUrl: https://www.ahjzu.edu.cn/yjs
+
+# --- 福建 (5所) ---
+- id: fjnu
+  name: 福建师范大学
+  province: 福建
+  city: 福州
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.fjnu.edu.cn
+  gradSchoolUrl: https://yjsy.fjnu.edu.cn
+- id: hqu
+  name: 华侨大学
+  province: 福建
+  city: 泉州
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 部属
+  website: https://www.hqu.edu.cn
+  gradSchoolUrl: https://yjszs.hqu.edu.cn
+- id: fafu
+  name: 福建农林大学
+  province: 福建
+  city: 福州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 省重点
+  website: https://www.fafu.edu.cn
+  gradSchoolUrl: https://yjsy.fafu.edu.cn
+- id: fjut
+  name: 福建理工大学
+  province: 福建
+  city: 福州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.fjut.edu.cn
+  gradSchoolUrl: https://www.fjut.edu.cn
+- id: jmu
+  name: 集美大学
+  province: 福建
+  city: 厦门
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.jmu.edu.cn
+  gradSchoolUrl: https://zsb.jmu.edu.cn
+
+# --- 江西 (6所) ---
+- id: jxnu
+  name: 江西师范大学
+  province: 江西
+  city: 南昌
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.jxnu.edu.cn
+  gradSchoolUrl: https://yjs.jxnu.edu.cn
+- id: ecjtu
+  name: 华东交通大学
+  province: 江西
+  city: 南昌
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.ecjtu.edu.cn
+  gradSchoolUrl: https://yjsy.ecjtu.edu.cn
+- id: nchu
+  name: 南昌航空大学
+  province: 江西
+  city: 南昌
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.nchu.edu.cn
+  gradSchoolUrl: https://yjs.nchu.edu.cn
+- id: jxust
+  name: 江西理工大学
+  province: 江西
+  city: 赣州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.jxust.edu.cn
+  gradSchoolUrl: https://yjs.jxust.edu.cn
+- id: ecut
+  name: 东华理工大学
+  province: 江西
+  city: 南昌
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.ecut.edu.cn
+  gradSchoolUrl: https://yjsy.ecut.edu.cn
+- id: jxufe
+  name: 江西财经大学
+  province: 江西
+  city: 南昌
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.jxufe.edu.cn
+  gradSchoolUrl: https://grs.jxufe.edu.cn
+
+# --- 山东 (10所) ---
+- id: upc
+  name: 中国石油大学（华东）
+  province: 山东
+  city: 青岛
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: B
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.upc.edu.cn
+  gradSchoolUrl: https://www.upc.edu.cn
+- id: qdu
+  name: 青岛大学
+  province: 山东
+  city: 青岛
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.qdu.edu.cn
+  gradSchoolUrl: https://grad.qdu.edu.cn
+- id: sdust
+  name: 山东科技大学
+  province: 山东
+  city: 青岛
+  region: A
+  tags: []
+  csRating: B-
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.sdust.edu.cn
+  gradSchoolUrl: https://yjsy.sdust.edu.cn
+- id: sdnu
+  name: 山东师范大学
+  province: 山东
+  city: 济南
+  region: A
+  tags: []
+  csRating: B-
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.sdnu.edu.cn
+  gradSchoolUrl: https://www.sdnu.edu.cn
+- id: ujn
+  name: 济南大学
+  province: 山东
+  city: 济南
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.ujn.edu.cn
+  gradSchoolUrl: https://yz.ujn.edu.cn
+- id: qust
+  name: 青岛科技大学
+  province: 山东
+  city: 青岛
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.qust.edu.cn
+  gradSchoolUrl: https://grad.qust.edu.cn
+- id: qut
+  name: 青岛理工大学
+  province: 山东
+  city: 青岛
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.qut.edu.cn
+  gradSchoolUrl: https://www.qut.edu.cn
+- id: qlu
+  name: 齐鲁工业大学
+  province: 山东
+  city: 济南
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.qlu.edu.cn
+  gradSchoolUrl: https://www.qlu.edu.cn
+- id: sdut
+  name: 山东理工大学
+  province: 山东
+  city: 淄博
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.sdut.edu.cn
+  gradSchoolUrl: https://yjsh.sdut.edu.cn
+- id: ytu
+  name: 烟台大学
+  province: 山东
+  city: 烟台
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.ytu.edu.cn
+  gradSchoolUrl: https://yjs.ytu.edu.cn
+
+# --- 河南 (8所) ---
+- id: henu
+  name: 河南大学
+  province: 河南
+  city: 开封
+  region: A
+  tags:
+    - 双一流
+  csRating: C+
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.henu.edu.cn
+  gradSchoolUrl: https://grs.henu.edu.cn
+- id: hpu
+  name: 河南理工大学
+  province: 河南
+  city: 焦作
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.hpu.edu.cn
+  gradSchoolUrl: https://yjs.hpu.edu.cn
+- id: zzuli
+  name: 郑州轻工业大学
+  province: 河南
+  city: 郑州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.zzuli.edu.cn
+  gradSchoolUrl: https://www.zzuli.edu.cn
+- id: haust
+  name: 河南科技大学
+  province: 河南
+  city: 洛阳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.haust.edu.cn
+  gradSchoolUrl: https://yjsc.haust.edu.cn
+- id: haut
+  name: 河南工业大学
+  province: 河南
+  city: 郑州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.haut.edu.cn
+  gradSchoolUrl: https://www.haut.edu.cn
+- id: htu
+  name: 河南师范大学
+  province: 河南
+  city: 新乡
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.htu.edu.cn
+  gradSchoolUrl: https://www.htu.edu.cn/yjsy
+- id: ncwu
+  name: 华北水利水电大学
+  province: 河南
+  city: 郑州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.ncwu.edu.cn
+  gradSchoolUrl: https://www.ncwu.edu.cn
+- id: zut
+  name: 中原工学院
+  province: 河南
+  city: 郑州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  website: https://www.zut.edu.cn
+  gradSchoolUrl: https://www.zut.edu.cn
+
+# --- 湖北 (8所) ---
+- id: ccnu
+  name: 华中师范大学
+  province: 湖北
+  city: 武汉
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: B-
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 部属
+  website: https://www.ccnu.edu.cn
+  gradSchoolUrl: https://gs.ccnu.edu.cn
+- id: hzau
+  name: 华中农业大学
+  province: 湖北
+  city: 武汉
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 部属
+  website: https://www.hzau.edu.cn
+  gradSchoolUrl: https://yjs.hzau.edu.cn
+- id: zuel
+  name: 中南财经政法大学
+  province: 湖北
+  city: 武汉
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.zuel.edu.cn
+  gradSchoolUrl: https://yjsy.zuel.edu.cn
+- id: hubu
+  name: 湖北大学
+  province: 湖北
+  city: 武汉
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.hubu.edu.cn
+  gradSchoolUrl: https://yz.hubu.edu.cn
+- id: wust
+  name: 武汉科技大学
+  province: 湖北
+  city: 武汉
+  region: A
+  tags: []
+  csRating: B-
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.wust.edu.cn
+  gradSchoolUrl: https://ysxy.wust.edu.cn
+- id: wit
+  name: 武汉工程大学
+  province: 湖北
+  city: 武汉
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.wit.edu.cn
+  gradSchoolUrl: https://yjs.wit.edu.cn
+- id: hbut
+  name: 湖北工业大学
+  province: 湖北
+  city: 武汉
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.hbut.edu.cn
+  gradSchoolUrl: https://yjs.hbut.edu.cn
+- id: wtu
+  name: 武汉纺织大学
+  province: 湖北
+  city: 武汉
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.wtu.edu.cn
+  gradSchoolUrl: https://gs.wtu.edu.cn
+
+# --- 湖南 (7所) ---
+- id: hunnu
+  name: 湖南师范大学
+  province: 湖南
+  city: 长沙
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: C+
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.hunnu.edu.cn
+  gradSchoolUrl: https://yjsy.hunnu.edu.cn
+- id: xtu
+  name: 湘潭大学
+  province: 湖南
+  city: 湘潭
+  region: A
+  tags:
+    - 双一流
+  csRating: B-
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.xtu.edu.cn
+  gradSchoolUrl: https://yjsc.xtu.edu.cn
+- id: csust
+  name: 长沙理工大学
+  province: 湖南
+  city: 长沙
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.csust.edu.cn
+  gradSchoolUrl: https://www.csust.edu.cn/yjsy
+- id: hnust
+  name: 湖南科技大学
+  province: 湖南
+  city: 湘潭
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.hnust.edu.cn
+  gradSchoolUrl: https://graduate.hnust.edu.cn
+- id: csuft
+  name: 中南林业科技大学
+  province: 湖南
+  city: 长沙
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 省重点
+  website: https://www.csuft.edu.cn
+  gradSchoolUrl: https://yjsy.csuft.edu.cn
+- id: usc
+  name: 南华大学
+  province: 湖南
+  city: 衡阳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.usc.edu.cn
+  gradSchoolUrl: https://yjsy.usc.edu.cn
+- id: hutb
+  name: 湖南工商大学
+  province: 湖南
+  city: 长沙
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  website: https://www.hutb.edu.cn
+  gradSchoolUrl: https://gra.hutb.edu.cn
+
+# --- 广东 (9所) ---
+- id: gdut
+  name: 广东工业大学
+  province: 广东
+  city: 广州
+  region: A
+  tags: []
+  csRating: B-
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  exam408: true
+  examConfidence: unverified
+  website: https://www.gdut.edu.cn
+  gradSchoolUrl: https://yzw.gdut.edu.cn
+- id: szu
+  name: 深圳大学
+  province: 广东
+  city: 深圳
+  region: A
+  tags: []
+  csRating: B+
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  exam408: true
+  examConfidence: unverified
+  website: https://www.szu.edu.cn
+  gradSchoolUrl: https://yz.szu.edu.cn
+- id: gzhu
+  name: 广州大学
+  province: 广东
+  city: 广州
+  region: A
+  tags: []
+  csRating: B-
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.gzhu.edu.cn
+  gradSchoolUrl: https://www.gzhu.edu.cn
+- id: scau
+  name: 华南农业大学
+  province: 广东
+  city: 广州
+  region: A
+  tags:
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 省重点
+  website: https://www.scau.edu.cn
+  gradSchoolUrl: https://yzb.scau.edu.cn
+- id: stu
+  name: 汕头大学
+  province: 广东
+  city: 汕头
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.stu.edu.cn
+  gradSchoolUrl: https://www.gs.stu.edu.cn
+- id: gdufs
+  name: 广东外语外贸大学
+  province: 广东
+  city: 广州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 语言
+  labels:
+    - 省重点
+  website: https://www.gdufs.edu.cn
+  gradSchoolUrl: https://yz.gdufs.edu.cn
+- id: dgut
+  name: 东莞理工学院
+  province: 广东
+  city: 东莞
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  website: https://www.dgut.edu.cn
+  gradSchoolUrl: https://www.dgut.edu.cn
+- id: fosu
+  name: 佛山大学
+  province: 广东
+  city: 佛山
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  website: https://www.fosu.edu.cn
+  gradSchoolUrl: https://www.fosu.edu.cn/yjsc
+- id: gdou
+  name: 广东海洋大学
+  province: 广东
+  city: 湛江
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 省重点
+  website: https://www.gdou.edu.cn
+  gradSchoolUrl: https://www.gdou.edu.cn
+
+# --- 广西 (5所) ---
+- id: guet
+  name: 桂林电子科技大学
+  province: 广西
+  city: 桂林
+  region: B
+  tags: []
+  csRating: B-
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.guet.edu.cn
+  gradSchoolUrl: https://www.guet.edu.cn/yjszs
+- id: glut
+  name: 桂林理工大学
+  province: 广西
+  city: 桂林
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.glut.edu.cn
+  gradSchoolUrl: https://yjsy.glut.edu.cn
+- id: gxnu
+  name: 广西师范大学
+  province: 广西
+  city: 桂林
+  region: B
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.gxnu.edu.cn
+  gradSchoolUrl: https://www.gxnu.edu.cn
+- id: gxust
+  name: 广西科技大学
+  province: 广西
+  city: 柳州
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  website: https://www.gxust.edu.cn
+  gradSchoolUrl: https://www.gxust.edu.cn/yjs
+- id: nnnu
+  name: 南宁师范大学
+  province: 广西
+  city: 南宁
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  website: https://www.nnnu.edu.cn
+  gradSchoolUrl: https://www.nnnu.edu.cn
+
+# --- 海南 (2所) ---
+- id: hainanu
+  name: 海南大学
+  province: 海南
+  city: 海口
+  region: B
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.hainanu.edu.cn
+  gradSchoolUrl: https://ha.hainanu.edu.cn/gs
+- id: hainnu
+  name: 海南师范大学
+  province: 海南
+  city: 海口
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.hainnu.edu.cn
+  gradSchoolUrl: https://yjsc.hainnu.edu.cn
+
+# --- 重庆 (5所) ---
+- id: cqupt
+  name: 重庆邮电大学
+  province: 重庆
+  city: 重庆
+  region: A
+  tags: []
+  csRating: B+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.cqupt.edu.cn
+  gradSchoolUrl: https://yjs.cqupt.edu.cn
+- id: cqjtu
+  name: 重庆交通大学
+  province: 重庆
+  city: 重庆
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.cqjtu.edu.cn
+  gradSchoolUrl: https://www.cqjtu.edu.cn
+- id: cqut
+  name: 重庆理工大学
+  province: 重庆
+  city: 重庆
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.cqut.edu.cn
+  gradSchoolUrl: https://www.cqut.edu.cn
+- id: cqnu
+  name: 重庆师范大学
+  province: 重庆
+  city: 重庆
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.cqnu.edu.cn
+  gradSchoolUrl: https://www.cqnu.edu.cn
+- id: ctbu
+  name: 重庆工商大学
+  province: 重庆
+  city: 重庆
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  labels:
+    - 省重点
+  website: https://www.ctbu.edu.cn
+  gradSchoolUrl: https://grs.ctbu.edu.cn
+
+# --- 四川 (7所) ---
+- id: cdut
+  name: 成都理工大学
+  province: 四川
+  city: 成都
+  region: A
+  tags:
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.cdut.edu.cn
+  gradSchoolUrl: https://gra.cdut.edu.cn
+- id: swufe
+  name: 西南财经大学
+  province: 四川
+  city: 成都
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  labels:
+    - 部属
+    - 行业特色
+  website: https://www.swufe.edu.cn
+  gradSchoolUrl: https://yz.swufe.edu.cn
+- id: swpu
+  name: 西南石油大学
+  province: 四川
+  city: 成都
+  region: A
+  tags:
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.swpu.edu.cn
+  gradSchoolUrl: https://www.swpu.edu.cn/gs
+- id: cuit
+  name: 成都信息工程大学
+  province: 四川
+  city: 成都
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.cuit.edu.cn
+  gradSchoolUrl: https://www.cuit.edu.cn
+- id: xhu
+  name: 西华大学
+  province: 四川
+  city: 成都
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+  website: https://www.xhu.edu.cn
+  gradSchoolUrl: https://yjs.xhu.edu.cn
+- id: swust
+  name: 西南科技大学
+  province: 四川
+  city: 绵阳
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.swust.edu.cn
+  gradSchoolUrl: https://gs.swust.edu.cn
+- id: sicnu
+  name: 四川师范大学
+  province: 四川
+  city: 成都
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.sicnu.edu.cn
+  gradSchoolUrl: https://yjsc.sicnu.edu.cn
+
+# --- 贵州 (3所) ---
+- id: gznu
+  name: 贵州师范大学
+  province: 贵州
+  city: 贵阳
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.gznu.edu.cn
+  gradSchoolUrl: https://yjsc.gznu.edu.cn
+- id: gzmu
+  name: 贵州民族大学
+  province: 贵州
+  city: 贵阳
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 民族
+  labels:
+    - 省重点
+  website: https://www.gzmu.edu.cn
+  gradSchoolUrl: https://www.gzmu.edu.cn
+- id: gufe
+  name: 贵州财经大学
+  province: 贵州
+  city: 贵阳
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  website: https://www.gufe.edu.cn
+  gradSchoolUrl: https://www.gufe.edu.cn
+
+# --- 云南 (4所) ---
+- id: kmust
+  name: 昆明理工大学
+  province: 云南
+  city: 昆明
+  region: B
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.kmust.edu.cn
+  gradSchoolUrl: https://yjs.kmust.edu.cn
+- id: ynnu
+  name: 云南师范大学
+  province: 云南
+  city: 昆明
+  region: B
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.ynnu.edu.cn
+  gradSchoolUrl: https://zsb.ynnu.edu.cn
+- id: ynufe
+  name: 云南财经大学
+  province: 云南
+  city: 昆明
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 财经
+  labels:
+    - 省重点
+  website: https://www.ynufe.edu.cn
+  gradSchoolUrl: https://www.ynufe.edu.cn
+- id: ynmu
+  name: 云南民族大学
+  province: 云南
+  city: 昆明
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 民族
+  labels:
+    - 省重点
+  website: https://www.ynni.edu.cn
+  gradSchoolUrl: https://www.ynni.edu.cn
+
+# --- 西藏 (1所) ---
+- id: utibet
+  name: 西藏大学
+  province: 西藏
+  city: 拉萨
+  region: B
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.utibet.edu.cn
+  gradSchoolUrl: https://www.utibet.edu.cn
+
+# --- 陕西 (7所) ---
+- id: xzmu # 西藏自治区属，校址陕西咸阳
+  name: 西藏民族大学
+  province: 陕西
+  city: 咸阳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 民族
+  labels:
+    - 省重点
+  website: https://www.xzmu.edu.cn
+  gradSchoolUrl: https://www.xzmu.edu.cn
+- id: snnu
+  name: 陕西师范大学
+  province: 陕西
+  city: 西安
+  region: A
+  tags:
+    - "211"
+    - 双一流
+  csRating: B-
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 部属
+  website: https://www.snnu.edu.cn
+  gradSchoolUrl: https://yz.snnu.edu.cn
+- id: xaut
+  name: 西安理工大学
+  province: 陕西
+  city: 西安
+  region: A
+  tags: []
+  csRating: B-
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.xaut.edu.cn
+  gradSchoolUrl: https://yjsy.xaut.edu.cn
+- id: xauat
+  name: 西安建筑科技大学
+  province: 陕西
+  city: 西安
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.xauat.edu.cn
+  gradSchoolUrl: https://www.xauat.edu.cn
+- id: xupt
+  name: 西安邮电大学
+  province: 陕西
+  city: 西安
+  region: A
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.xupt.edu.cn
+  gradSchoolUrl: https://gr.xupt.edu.cn
+- id: sust
+  name: 陕西科技大学
+  province: 陕西
+  city: 西安
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.sust.edu.cn
+  gradSchoolUrl: https://yjs.sust.edu.cn
+- id: xust
+  name: 西安科技大学
+  province: 陕西
+  city: 西安
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.xust.edu.cn
+  gradSchoolUrl: https://yjs.xust.edu.cn
+
+# --- 甘肃 (4所) ---
+- id: lut
+  name: 兰州理工大学
+  province: 甘肃
+  city: 兰州
+  region: B
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+  website: https://www.lut.edu.cn
+  gradSchoolUrl: https://ge.lut.edu.cn
+- id: lzjtu
+  name: 兰州交通大学
+  province: 甘肃
+  city: 兰州
+  region: B
+  tags: []
+  csRating: C+
+  selfLine: false
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  website: https://www.lzjtu.edu.cn
+  gradSchoolUrl: https://www.lzjtu.edu.cn
+- id: nwnu
+  name: 西北师范大学
+  province: 甘肃
+  city: 兰州
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.nwnu.edu.cn
+  gradSchoolUrl: https://yjsy.nwnu.edu.cn
+- id: xbmu
+  name: 西北民族大学
+  province: 甘肃
+  city: 兰州
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 民族
+  labels:
+    - 部属
+  website: https://www.xbmu.edu.cn
+  gradSchoolUrl: https://www.xbmu.edu.cn
+
+# --- 青海 (2所) ---
+- id: qhnu
+  name: 青海师范大学
+  province: 青海
+  city: 西宁
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.qhnu.edu.cn
+  gradSchoolUrl: https://www.qhnu.edu.cn
+- id: qhmu
+  name: 青海民族大学
+  province: 青海
+  city: 西宁
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 民族
+  labels:
+    - 省重点
+  website: https://www.qhmu.edu.cn
+  gradSchoolUrl: https://www.qhmu.edu.cn
+
+# --- 宁夏 (1所) ---
+- id: nmu
+  name: 北方民族大学
+  province: 宁夏
+  city: 银川
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 民族
+  labels:
+    - 部属
+  website: https://www.nmu.edu.cn
+  gradSchoolUrl: https://www.nmu.edu.cn
+
+# --- 新疆 (3所) ---
+- id: shzu
+  name: 石河子大学
+  province: 新疆
+  city: 石河子
+  region: B
+  tags:
+    - "211"
+    - 双一流
+  csRating: null
+  selfLine: false
+  schoolType: 综合
+  labels:
+    - 省重点
+    - 部省共建
+  website: https://www.shzu.edu.cn
+  gradSchoolUrl: https://yz.shzu.edu.cn
+- id: xjnu
+  name: 新疆师范大学
+  province: 新疆
+  city: 乌鲁木齐
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 师范
+  labels:
+    - 省重点
+  website: https://www.xjnu.edu.cn
+  gradSchoolUrl: https://www.xjnu.edu.cn
+- id: xjau
+  name: 新疆农业大学
+  province: 新疆
+  city: 乌鲁木齐
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  schoolType: 农林
+  labels:
+    - 省重点
+  website: https://www.xjau.edu.cn
+  gradSchoolUrl: https://yjsc.xjau.edu.cn

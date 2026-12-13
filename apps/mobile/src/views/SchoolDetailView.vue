@@ -1,10 +1,17 @@
 <script setup lang="ts">
+import {
+  effectiveExamType,
+  pairDegreeLines,
+  schoolLevel,
+  type ScoreLine,
+} from '@cs-kaoyan-radar/shared';
 import { showToast } from 'vant';
 import { computed, ref } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
+import ContributeSheet from '@/components/ContributeSheet.vue';
 import EmptyIllustration from '@/components/EmptyIllustration.vue';
 import ScoreTrendChart from '@/components/ScoreTrendChart.vue';
-import { GITHUB_REPO, openExternalUrl } from '@/services/updateService';
+import { openExternalUrl } from '@/services/updateService';
 import { useRadarStore } from '@/stores/radar';
 
 const route = useRoute();
@@ -17,24 +24,66 @@ const lines = computed(() =>
   [...(store.scoresBySchool[schoolId.value] ?? [])].sort((a, b) => b.year - a.year)
 );
 
+const degreeTab = ref<'all' | 'academic' | 'professional'>('all');
 const showNoteDialog = ref(false);
 const noteDraft = ref('');
+const showContribute = ref(false);
+const contributeLine = ref<ScoreLine | null>(null);
 
 const headerGradient = computed(() => {
   if (!school.value) return { background: 'var(--grad-985)' };
-  if (school.value.tags.includes('985')) return { background: 'var(--grad-985)' };
+  const lv = schoolLevel(school.value);
+  if (lv === '985') return { background: 'var(--grad-985)' };
   if (school.value.selfLine) return { background: 'var(--grad-selfline)' };
-  if (school.value.tags.includes('211')) return { background: 'var(--grad-211)' };
-  return { background: 'var(--grad-double)' };
+  if (lv === '211') return { background: 'var(--grad-211)' };
+  if (lv === '双一流') return { background: 'var(--grad-double)' };
+  if (lv === '省重点') return { background: 'var(--grad-provincial)' };
+  return { background: 'var(--grad-tier1)' };
+});
+
+const examStatus = computed(() => {
+  if (!school.value) return { label: '未知', isUnverified: false };
+  const t = effectiveExamType(school.value, lines.value);
+  const label = t === '408' ? '统考 408' : t === '自命题' ? '学校自命题' : '科目待确认';
+  const fromLine = lines.value.some((l) => l.examType !== 'unknown');
+  const isUnverified = !fromLine && school.value.examConfidence === 'unverified';
+  return { label, isUnverified };
+});
+
+const pairedDegrees = computed(() => pairDegreeLines(lines.value));
+
+const hasAcademic = computed(() => lines.value.some((l) => l.degreeType === 'academic'));
+const hasProfessional = computed(() => lines.value.some((l) => l.degreeType === 'professional'));
+
+const filteredLines = computed(() => {
+  if (degreeTab.value === 'all') return lines.value;
+  return lines.value.filter((l) => l.degreeType === degreeTab.value);
 });
 
 const years = computed(() =>
-  Array.from(new Set(lines.value.map((l) => l.year))).sort((a, b) => a - b)
+  Array.from(new Set(filteredLines.value.map((l) => l.year))).sort((a, b) => a - b)
 );
 
 const chartSeries = computed(() => {
+  if (degreeTab.value === 'all' && hasAcademic.value && hasProfessional.value) {
+    const asc = [...pairedDegrees.value].sort((a, b) => a.year - b.year);
+    const yrMap = new Map(asc.map((p) => [p.year, p]));
+    return [
+      {
+        name: '学硕最低复试线',
+        data: years.value.map((y) => yrMap.get(y)?.academic?.total ?? null),
+        color: '#7c3aed',
+      },
+      {
+        name: '专硕最低复试线',
+        data: years.value.map((y) => yrMap.get(y)?.professional?.total ?? null),
+        color: '#06b6d4',
+      },
+    ];
+  }
+
   const byMajor = new Map<string, Map<number, number>>();
-  for (const l of lines.value) {
+  for (const l of filteredLines.value) {
     const key = `${l.majorCode} ${l.majorName}`;
     if (!byMajor.has(key)) byMajor.set(key, new Map());
     byMajor.get(key)!.set(l.year, l.total);
@@ -46,6 +95,12 @@ const chartSeries = computed(() => {
       data: years.value.map((y) => yrMap.get(y) ?? null),
     }));
 });
+
+function formatGap(acad?: ScoreLine, prof?: ScoreLine): string {
+  if (!acad || !prof) return '-';
+  const diff = acad.total - prof.total;
+  return diff > 0 ? `+${diff}` : String(diff);
+}
 
 function openNoteModal() {
   noteDraft.value = store.getFavoriteNote(schoolId.value);
@@ -64,14 +119,9 @@ async function onToggleCompare() {
   else showToast('已移出对比');
 }
 
-function openCorrectionIssue() {
-  if (!school.value) return;
-  const params = new URLSearchParams({
-    template: 'data-error.yml',
-    title: `[数据纠错] ${school.value.name}`,
-    school: `${school.value.name} (${school.value.id})`,
-  });
-  openExternalUrl(`https://github.com/${GITHUB_REPO}/issues/new?${params.toString()}`);
+function openContribute(line: ScoreLine | null = null) {
+  contributeLine.value = line;
+  showContribute.value = true;
 }
 
 const admissionRows = computed(() => lines.value.filter((l) => l.admission));
@@ -95,6 +145,9 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
         </div>
         <div class="chip-row">
           <span v-for="t in school.tags" :key="t" class="chip-on-grad">{{ t }}</span>
+          <span v-if="school.tags.length === 0" class="chip-on-grad">公办一本</span>
+          <span v-for="lbl in (school.labels ?? [])" :key="lbl" class="chip-on-grad">{{ lbl }}</span>
+          <span v-if="school.schoolType" class="chip-on-grad">{{ school.schoolType }}</span>
           <span v-if="school.selfLine" class="chip-on-grad">34所自划线</span>
           <span v-if="school.csRating" class="chip-on-grad">计算机学科评估 {{ school.csRating }}</span>
         </div>
@@ -111,6 +164,19 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
         </div>
       </div>
 
+      <!-- Exam Subject Card -->
+      <div class="surface-card section-card exam-card">
+        <div class="exam-top">
+          <div>
+            <div class="exam-lbl">专业课考试科目</div>
+            <div class="exam-val">{{ examStatus.label }}</div>
+          </div>
+          <span v-if="examStatus.isUnverified" class="badge-unverified">待核实</span>
+        </div>
+        <div v-if="school.examNote" class="exam-note">{{ school.examNote }}</div>
+        <div v-else class="exam-note muted">以该校最新硕士研究生招生专业目录为准</div>
+      </div>
+
       <div v-if="store.getFavoriteNote(school.id)" class="surface-card note-box">
         <div class="note-label">我的备考备注</div>
         <div class="note-text">{{ store.getFavoriteNote(school.id) }}</div>
@@ -121,16 +187,70 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
         <ScoreTrendChart :years="years" :series="chartSeries" height="230px" />
       </div>
 
+      <!-- Academic vs Professional Side-by-Side Comparison -->
+      <div v-if="pairedDegrees.length > 0" class="surface-card section-card">
+        <div class="card-title">学硕 vs 专硕复试线并排对比</div>
+        <table class="pair-table">
+          <thead>
+            <tr>
+              <th>年份</th>
+              <th>学硕最低线</th>
+              <th>专硕最低线</th>
+              <th>差值(学-专)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="p in pairedDegrees" :key="p.year">
+              <td class="yr-col">{{ p.year }}</td>
+              <td>{{ p.academic ? `${p.academic.total}分` : '-' }}</td>
+              <td>{{ p.professional ? `${p.professional.total}分` : '-' }}</td>
+              <td class="gap-col">{{ formatGap(p.academic, p.professional) }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
       <div class="surface-card section-card">
         <div class="card-title">历年各专业分数线明细</div>
+
+        <van-tabs
+          v-if="lines.length > 0"
+          v-model:active="degreeTab"
+          shrink
+          color="var(--accent-primary)"
+          style="margin-bottom: 10px"
+        >
+          <van-tab title="全部" name="all" />
+          <van-tab title="学硕" name="academic" />
+          <van-tab title="专硕" name="professional" />
+        </van-tabs>
+
         <EmptyIllustration
           v-if="lines.length === 0"
           type="box"
-          title="暂未收录该校分专业明细"
-          description="可点击下方「打开研招网核实」直达官方招生页面，或提交纠错补充数据。"
+          title="暂无数据，欢迎贡献"
+          description="该校历年分数线尚未收录。可访问官网核实，或通过贡献向导一键生成 YAML 与纠错 Issue。"
+        >
+          <van-button
+            round
+            type="primary"
+            size="small"
+            style="margin-top: 12px"
+            @click="openContribute(null)"
+          >
+            贡献该校分数线
+          </van-button>
+        </EmptyIllustration>
+
+        <EmptyIllustration
+          v-else-if="filteredLines.length === 0"
+          type="box"
+          title="该学位类型暂无明细"
+          description="可切换「全部」查看，或补充该校学硕/专硕分数线"
         />
+
         <div v-else class="line-list">
-          <div v-for="(l, idx) in lines" :key="idx" class="line-item">
+          <div v-for="(l, idx) in filteredLines" :key="idx" class="line-item">
             <div class="line-top">
               <div class="line-major">
                 <span class="yr-badge">{{ l.year }}</span>
@@ -148,7 +268,10 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
             <div class="line-foot">
               <span v-if="l.confidence === 'unverified'" class="badge-unverified">待核实</span>
               <span v-else class="verified-tag">{{ l.confidence === 'official-parsed' ? '官网自动解析' : '官网人工核录' }}</span>
-              <a class="src-link" @click="openExternalUrl(l.sourceUrl)">查看来源 ↗</a>
+              <div class="foot-links">
+                <a class="src-link" @click="openContribute(l)">纠错</a>
+                <a class="src-link" @click="openExternalUrl(l.sourceUrl)">查看来源 ↗</a>
+              </div>
             </div>
           </div>
         </div>
@@ -173,8 +296,8 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
         <van-button block round type="primary" @click="openExternalUrl(school.gradSchoolUrl)">
           打开官网核实 ({{ school.gradSchoolUrl.replace(/^https?:\/\//, '') }})
         </van-button>
-        <van-button block round plain type="warning" style="margin-top: 10px" @click="openCorrectionIssue">
-          数据有误？提交纠错反馈
+        <van-button block round plain type="warning" style="margin-top: 10px" @click="openContribute(null)">
+          数据有误或补充？打开贡献向导
         </van-button>
       </div>
     </div>
@@ -195,6 +318,12 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
         />
       </div>
     </van-dialog>
+
+    <ContributeSheet
+      v-model:show="showContribute"
+      :school="school ?? null"
+      :prefill-line="contributeLine"
+    />
   </div>
 </template>
 
@@ -243,6 +372,29 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
 .note-box {
   margin-bottom: 14px;
 }
+.exam-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.exam-lbl {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.exam-val {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--accent-primary);
+  margin-top: 2px;
+}
+.exam-note {
+  font-size: 12px;
+  color: var(--text-primary);
+  margin-top: 6px;
+}
+.exam-note.muted {
+  color: var(--text-muted);
+}
 .note-label {
   font-size: 12px;
   font-weight: 700;
@@ -257,6 +409,28 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
   font-size: 15px;
   font-weight: 800;
   margin-bottom: 10px;
+}
+.pair-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.pair-table th,
+.pair-table td {
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--border-glass);
+  text-align: center;
+}
+.pair-table th {
+  color: var(--text-secondary);
+  font-weight: 700;
+}
+.yr-col {
+  font-weight: 800;
+}
+.gap-col {
+  font-weight: 700;
+  color: var(--accent-primary);
 }
 .line-list,
 .adm-list {
@@ -308,6 +482,10 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
   justify-content: space-between;
   align-items: center;
   font-size: 11px;
+}
+.foot-links {
+  display: flex;
+  gap: 12px;
 }
 .verified-tag {
   color: #10b981;

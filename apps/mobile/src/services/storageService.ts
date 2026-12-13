@@ -8,6 +8,14 @@ export interface FavoriteEntry {
   createdAt: string;
 }
 
+export interface MyScores {
+  total: number;
+  politics: string;
+  foreign: string;
+  subject1: string;
+  subject2: string;
+}
+
 const KEYS = {
   THEME: 'radar_theme',
   MIRROR: 'radar_mirror',
@@ -15,6 +23,8 @@ const KEYS = {
   COMPARE: 'radar_compare',
   NOTIFY_ENABLED: 'radar_notify_enabled',
   LAST_CHECK: 'radar_last_check',
+  SEARCH_HISTORY: 'radar_search_history',
+  MY_SCORES: 'radar_my_scores',
 } as const;
 
 async function getPref(key: string): Promise<string | null> {
@@ -98,4 +108,41 @@ export async function loadLastCheckAt(): Promise<number> {
 
 export async function saveLastCheckAt(ts: number): Promise<void> {
   await setPref(KEYS.LAST_CHECK, String(ts));
+}
+
+export async function loadSearchHistory(): Promise<string[]> {
+  const v = await getPref(KEYS.SEARCH_HISTORY);
+  if (!v) return [];
+  try {
+    const parsed = JSON.parse(v);
+    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string').slice(0, 10) : [];
+  } catch {
+    return [];
+  }
+}
+
+export async function saveSearchHistory(history: string[]): Promise<void> {
+  await setPref(KEYS.SEARCH_HISTORY, JSON.stringify(history.slice(0, 10)));
+}
+
+export async function loadMyScores(): Promise<MyScores | null> {
+  const v = await getPref(KEYS.MY_SCORES);
+  if (!v) return null;
+  try {
+    const parsed = JSON.parse(v) as Partial<MyScores>;
+    if (typeof parsed.total !== 'number') return null;
+    return {
+      total: parsed.total,
+      politics: typeof parsed.politics === 'string' ? parsed.politics : '',
+      foreign: typeof parsed.foreign === 'string' ? parsed.foreign : '',
+      subject1: typeof parsed.subject1 === 'string' ? parsed.subject1 : '',
+      subject2: typeof parsed.subject2 === 'string' ? parsed.subject2 : '',
+    };
+  } catch {
+    return null;
+  }
+}
+
+export async function saveMyScores(scores: MyScores): Promise<void> {
+  await setPref(KEYS.MY_SCORES, JSON.stringify(scores));
 }

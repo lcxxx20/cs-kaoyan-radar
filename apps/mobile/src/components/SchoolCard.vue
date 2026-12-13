@@ -1,5 +1,10 @@
 <script setup lang="ts">
-import type { School, ScoreLine } from '@cs-kaoyan-radar/shared';
+import {
+  effectiveExamType,
+  schoolLevel,
+  type School,
+  type ScoreLine,
+} from '@cs-kaoyan-radar/shared';
 import { computed } from 'vue';
 
 const props = defineProps<{
@@ -15,11 +20,20 @@ const emit = defineEmits<{
   toggleCompare: [id: string];
 }>();
 
+const level = computed(() => schoolLevel(props.school));
+
 const gradientStyle = computed(() => {
-  if (props.school.tags.includes('985')) return { background: 'var(--grad-985)' };
+  if (level.value === '985') return { background: 'var(--grad-985)' };
   if (props.school.selfLine) return { background: 'var(--grad-selfline)' };
-  if (props.school.tags.includes('211')) return { background: 'var(--grad-211)' };
-  return { background: 'var(--grad-double)' };
+  if (level.value === '211') return { background: 'var(--grad-211)' };
+  if (level.value === '双一流') return { background: 'var(--grad-double)' };
+  if (level.value === '省重点') return { background: 'var(--grad-provincial)' };
+  return { background: 'var(--grad-tier1)' };
+});
+
+const examLabel = computed(() => {
+  const t = effectiveExamType(props.school, props.lines);
+  return t === 'unknown' ? null : t;
 });
 
 const latestLine = computed(() => {
@@ -49,8 +63,12 @@ const latestLine = computed(() => {
 
     <div class="chip-row">
       <span v-for="tag in school.tags" :key="tag" class="chip-on-grad">{{ tag }}</span>
+      <span v-if="school.tags.length === 0" class="chip-on-grad">公办一本</span>
+      <span v-for="lbl in (school.labels ?? [])" :key="lbl" class="chip-on-grad">{{ lbl }}</span>
+      <span v-if="school.schoolType" class="chip-on-grad">{{ school.schoolType }}</span>
       <span v-if="school.selfLine" class="chip-on-grad">自划线</span>
       <span v-if="school.csRating" class="chip-on-grad">学科评估 {{ school.csRating }}</span>
+      <span v-if="examLabel" class="chip-on-grad">{{ examLabel }}</span>
     </div>
 
     <div class="card-bottom">
@@ -62,7 +80,7 @@ const latestLine = computed(() => {
         </div>
       </template>
       <template v-else>
-        <div class="score-pill muted">暂无专业明细 · 点击查看官网</div>
+        <div class="score-pill muted">暂无数据，欢迎贡献 · 点击查看官网</div>
       </template>
       <span class="arrow-hint">详情 →</span>
     </div>

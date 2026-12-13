@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { effectiveExamType, schoolLevel, type School } from '@cs-kaoyan-radar/shared';
 import { showToast } from 'vant';
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
@@ -48,6 +49,19 @@ const series = computed(() =>
 function getLatestSummary(schoolId: string) {
   const lines = [...(store.scoresBySchool[schoolId] ?? [])].sort((a, b) => b.year - a.year);
   return lines[0] ?? null;
+}
+
+function formatSchoolLevel(s: School): string {
+  const base = s.tags.length > 0 ? s.tags.join('/') : schoolLevel(s);
+  if (s.labels && s.labels.length > 0) {
+    return `${base} · ${s.labels.join('/')}`;
+  }
+  return base;
+}
+
+function formatExamType(s: School): string {
+  const t = effectiveExamType(s, store.scoresBySchool[s.id] ?? []);
+  return t === 'unknown' ? '-' : t;
 }
 
 async function exportImage() {
@@ -121,7 +135,11 @@ async function exportImage() {
               </tr>
               <tr>
                 <td>院校层次</td>
-                <td v-for="s in selectedSchools" :key="s.id">{{ s.tags.join('/') }}</td>
+                <td v-for="s in selectedSchools" :key="s.id">{{ formatSchoolLevel(s) }}</td>
+              </tr>
+              <tr>
+                <td>考试科目</td>
+                <td v-for="s in selectedSchools" :key="s.id">{{ formatExamType(s) }}</td>
               </tr>
               <tr>
                 <td>学科评估</td>
