@@ -13,7 +13,10 @@
     "csRating": "A+",
     "selfLine": true,
     "website": "https://www.tsinghua.edu.cn",
-    "gradSchoolUrl": "https://yz.tsinghua.edu.cn"
+    "gradSchoolUrl": "https://yz.tsinghua.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 912 计算机专业基础综合（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "pku",
@@ -29,7 +32,10 @@
     "csRating": "A+",
     "selfLine": true,
     "website": "https://www.pku.edu.cn",
-    "gradSchoolUrl": "https://admission.pku.edu.cn"
+    "gradSchoolUrl": "https://admission.pku.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "zju",
@@ -45,7 +51,10 @@
     "csRating": "A+",
     "selfLine": true,
     "website": "https://www.zju.edu.cn",
-    "gradSchoolUrl": "https://www.grs.zju.edu.cn"
+    "gradSchoolUrl": "https://www.grs.zju.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nudt",
@@ -61,7 +70,10 @@
     "csRating": "A+",
     "selfLine": false,
     "website": "https://www.nudt.edu.cn",
-    "gradSchoolUrl": "https://yjszs.nudt.edu.cn"
+    "gradSchoolUrl": "https://yjszs.nudt.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 861 计算机专业基础 / 408（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "buaa",
@@ -77,7 +89,10 @@
     "csRating": "A",
     "selfLine": true,
     "website": "https://www.buaa.edu.cn",
-    "gradSchoolUrl": "https://yzb.buaa.edu.cn"
+    "gradSchoolUrl": "https://yzb.buaa.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 961 计算机基础综合（部分学院 408）（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hit",
@@ -93,7 +108,10 @@
     "csRating": "A",
     "selfLine": true,
     "website": "https://www.hit.edu.cn",
-    "gradSchoolUrl": "https://yzb.hit.edu.cn"
+    "gradSchoolUrl": "https://yzb.hit.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 854 计算机基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sjtu",
@@ -109,7 +127,10 @@
     "csRating": "A",
     "selfLine": true,
     "website": "https://www.sjtu.edu.cn",
-    "gradSchoolUrl": "https://yzb.sjtu.edu.cn"
+    "gradSchoolUrl": "https://yzb.sjtu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nju",
@@ -125,7 +146,10 @@
     "csRating": "A",
     "selfLine": true,
     "website": "https://www.nju.edu.cn",
-    "gradSchoolUrl": "https://yzb.nju.edu.cn"
+    "gradSchoolUrl": "https://yzb.nju.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hust",
@@ -141,7 +165,10 @@
     "csRating": "A",
     "selfLine": true,
     "website": "https://www.hust.edu.cn",
-    "gradSchoolUrl": "https://gszs.hust.edu.cn"
+    "gradSchoolUrl": "https://gszs.hust.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "uestc",
@@ -157,7 +184,10 @@
     "csRating": "A",
     "selfLine": true,
     "website": "https://www.uestc.edu.cn",
-    "gradSchoolUrl": "https://yz.uestc.edu.cn"
+    "gradSchoolUrl": "https://yz.uestc.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 820 计算机专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "bit",
@@ -173,7 +203,10 @@
     "csRating": "A-",
     "selfLine": true,
     "website": "https://www.bit.edu.cn",
-    "gradSchoolUrl": "https://grd.bit.edu.cn"
+    "gradSchoolUrl": "https://grd.bit.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 813 计算机专业基础 / 885 软件工程（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ruc",
@@ -189,7 +222,10 @@
     "csRating": "B+",
     "selfLine": true,
     "website": "https://www.ruc.edu.cn",
-    "gradSchoolUrl": "https://pgs.ruc.edu.cn"
+    "gradSchoolUrl": "https://pgs.ruc.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "bnu",
@@ -205,7 +241,10 @@
     "csRating": "B",
     "selfLine": true,
     "website": "https://www.bnu.edu.cn",
-    "gradSchoolUrl": "https://yz.bnu.edu.cn"
+    "gradSchoolUrl": "https://yz.bnu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cau",
@@ -221,7 +260,10 @@
     "csRating": "C+",
     "selfLine": true,
     "website": "https://www.cau.edu.cn",
-    "gradSchoolUrl": "https://yz.cau.edu.cn"
+    "gradSchoolUrl": "https://yz.cau.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "muc",
@@ -237,7 +279,10 @@
     "csRating": null,
     "selfLine": false,
     "website": "https://www.muc.edu.cn",
-    "gradSchoolUrl": "https://grs.muc.edu.cn"
+    "gradSchoolUrl": "https://grs.muc.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nankai",
@@ -253,7 +298,10 @@
     "csRating": "B+",
     "selfLine": true,
     "website": "https://www.nankai.edu.cn",
-    "gradSchoolUrl": "https://yzb.nankai.edu.cn"
+    "gradSchoolUrl": "https://yzb.nankai.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "tju",
@@ -269,7 +317,10 @@
     "csRating": "A-",
     "selfLine": true,
     "website": "https://www.tju.edu.cn",
-    "gradSchoolUrl": "https://yzb.tju.edu.cn"
+    "gradSchoolUrl": "https://yzb.tju.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "dlut",
@@ -285,7 +336,10 @@
     "csRating": "B+",
     "selfLine": true,
     "website": "https://www.dlut.edu.cn",
-    "gradSchoolUrl": "https://gs.dlut.edu.cn"
+    "gradSchoolUrl": "https://gs.dlut.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "neu",
@@ -301,7 +355,10 @@
     "csRating": "A-",
     "selfLine": true,
     "website": "https://www.neu.edu.cn",
-    "gradSchoolUrl": "https://yz.neu.edu.cn"
+    "gradSchoolUrl": "https://yz.neu.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 842 数据结构与操作系统（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "jlu",
@@ -317,7 +374,10 @@
     "csRating": "A-",
     "selfLine": true,
     "website": "https://www.jlu.edu.cn",
-    "gradSchoolUrl": "https://zsb.jlu.edu.cn"
+    "gradSchoolUrl": "https://zsb.jlu.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 966 / 967 数据结构与高级语言（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "fudan",
@@ -333,7 +393,10 @@
     "csRating": "B+",
     "selfLine": true,
     "website": "https://www.fudan.edu.cn",
-    "gradSchoolUrl": "https://gsao.fudan.edu.cn"
+    "gradSchoolUrl": "https://gsao.fudan.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "tongji",
@@ -349,7 +412,10 @@
     "csRating": "A-",
     "selfLine": true,
     "website": "https://www.tongji.edu.cn",
-    "gradSchoolUrl": "https://yz.tongji.edu.cn"
+    "gradSchoolUrl": "https://yz.tongji.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ecnu",
@@ -365,7 +431,10 @@
     "csRating": "B+",
     "selfLine": false,
     "website": "https://www.ecnu.edu.cn",
-    "gradSchoolUrl": "https://yjszs.ecnu.edu.cn"
+    "gradSchoolUrl": "https://yjszs.ecnu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "seu",
@@ -381,7 +450,10 @@
     "csRating": "B+",
     "selfLine": true,
     "website": "https://www.seu.edu.cn",
-    "gradSchoolUrl": "https://yzb.seu.edu.cn"
+    "gradSchoolUrl": "https://yzb.seu.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 935 计算机专业基础（部分 408）（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ustc",
@@ -397,7 +469,10 @@
     "csRating": "A-",
     "selfLine": true,
     "website": "https://www.ustc.edu.cn",
-    "gradSchoolUrl": "https://yz.ustc.edu.cn"
+    "gradSchoolUrl": "https://yz.ustc.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xmu",
@@ -413,7 +488,10 @@
     "csRating": "B+",
     "selfLine": true,
     "website": "https://www.xmu.edu.cn",
-    "gradSchoolUrl": "https://zs.xmu.edu.cn"
+    "gradSchoolUrl": "https://zs.xmu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sdu",
@@ -429,7 +507,10 @@
     "csRating": "B+",
     "selfLine": true,
     "website": "https://www.sdu.edu.cn",
-    "gradSchoolUrl": "https://www.yz.sdu.edu.cn"
+    "gradSchoolUrl": "https://www.yz.sdu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ouc",
@@ -445,7 +526,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.ouc.edu.cn",
-    "gradSchoolUrl": "https://yz.ouc.edu.cn"
+    "gradSchoolUrl": "https://yz.ouc.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "whu",
@@ -461,7 +545,10 @@
     "csRating": "A-",
     "selfLine": true,
     "website": "https://www.whu.edu.cn",
-    "gradSchoolUrl": "https://gs.whu.edu.cn"
+    "gradSchoolUrl": "https://gs.whu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hnu",
@@ -477,7 +564,10 @@
     "csRating": "B+",
     "selfLine": true,
     "website": "https://www.hnu.edu.cn",
-    "gradSchoolUrl": "https://gra.hnu.edu.cn"
+    "gradSchoolUrl": "https://gra.hnu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 / 自命题 866（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "csu",
@@ -493,7 +583,10 @@
     "csRating": "A-",
     "selfLine": true,
     "website": "https://www.csu.edu.cn",
-    "gradSchoolUrl": "https://gra.csu.edu.cn"
+    "gradSchoolUrl": "https://gra.csu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408（部分专硕 943）（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sysu",
@@ -509,7 +602,10 @@
     "csRating": "B+",
     "selfLine": true,
     "website": "https://www.sysu.edu.cn",
-    "gradSchoolUrl": "https://graduate.sysu.edu.cn"
+    "gradSchoolUrl": "https://graduate.sysu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "scut",
@@ -525,7 +621,10 @@
     "csRating": "B+",
     "selfLine": true,
     "website": "https://www.scut.edu.cn",
-    "gradSchoolUrl": "https://yz.scut.edu.cn"
+    "gradSchoolUrl": "https://yz.scut.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "scu",
@@ -541,7 +640,10 @@
     "csRating": "B+",
     "selfLine": true,
     "website": "https://www.scu.edu.cn",
-    "gradSchoolUrl": "https://yz.scu.edu.cn"
+    "gradSchoolUrl": "https://yz.scu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408（部分方向自命题 874）（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cqu",
@@ -557,7 +659,10 @@
     "csRating": "B+",
     "selfLine": true,
     "website": "https://www.cqu.edu.cn",
-    "gradSchoolUrl": "https://yz.cqu.edu.cn"
+    "gradSchoolUrl": "https://yz.cqu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xjtu",
@@ -573,7 +678,10 @@
     "csRating": "A-",
     "selfLine": true,
     "website": "https://www.xjtu.edu.cn",
-    "gradSchoolUrl": "https://yz.xjtu.edu.cn"
+    "gradSchoolUrl": "https://yz.xjtu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408（软件学院部分自命题）（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nwpu",
@@ -589,7 +697,10 @@
     "csRating": "A-",
     "selfLine": true,
     "website": "https://www.nwpu.edu.cn",
-    "gradSchoolUrl": "https://yzb.nwpu.edu.cn"
+    "gradSchoolUrl": "https://yzb.nwpu.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 801 计算机专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nwafu",
@@ -605,7 +716,10 @@
     "csRating": "C",
     "selfLine": false,
     "website": "https://www.nwafu.edu.cn",
-    "gradSchoolUrl": "https://yz.nwafu.edu.cn"
+    "gradSchoolUrl": "https://yz.nwafu.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 849 数据结构与操作系统（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "lzu",
@@ -621,7 +735,10 @@
     "csRating": "B",
     "selfLine": true,
     "website": "https://www.lzu.edu.cn",
-    "gradSchoolUrl": "https://yz.lzu.edu.cn"
+    "gradSchoolUrl": "https://yz.lzu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "bupt",
@@ -636,7 +753,10 @@
     "csRating": "A",
     "selfLine": false,
     "website": "https://www.bupt.edu.cn",
-    "gradSchoolUrl": "https://yzb.bupt.edu.cn"
+    "gradSchoolUrl": "https://yzb.bupt.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xidian",
@@ -651,7 +771,10 @@
     "csRating": "A-",
     "selfLine": false,
     "website": "https://www.xidian.edu.cn",
-    "gradSchoolUrl": "https://gr.xidian.edu.cn"
+    "gradSchoolUrl": "https://gr.xidian.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408（部分院系自命题 833）（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nuaa",
@@ -666,7 +789,10 @@
     "csRating": "B+",
     "selfLine": false,
     "website": "https://www.nuaa.edu.cn",
-    "gradSchoolUrl": "https://www.graduate.nuaa.edu.cn"
+    "gradSchoolUrl": "https://www.graduate.nuaa.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 829 计算机专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "njust",
@@ -681,7 +807,10 @@
     "csRating": "B+",
     "selfLine": false,
     "website": "https://www.njust.edu.cn",
-    "gradSchoolUrl": "https://gs.njust.edu.cn"
+    "gradSchoolUrl": "https://gs.njust.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 818 计算机科学与技术专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "bjut",
@@ -696,7 +825,10 @@
     "csRating": "B+",
     "selfLine": false,
     "website": "https://www.bjut.edu.cn",
-    "gradSchoolUrl": "https://yanzhao.bjut.edu.cn"
+    "gradSchoolUrl": "https://yanzhao.bjut.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "bjtu",
@@ -711,7 +843,10 @@
     "csRating": "B+",
     "selfLine": false,
     "website": "https://www.bjtu.edu.cn",
-    "gradSchoolUrl": "https://gs.bjtu.edu.cn"
+    "gradSchoolUrl": "https://gs.bjtu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ustb",
@@ -726,7 +861,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.ustb.edu.cn",
-    "gradSchoolUrl": "https://yzxc.ustb.edu.cn"
+    "gradSchoolUrl": "https://yzxc.ustb.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ncepu",
@@ -741,7 +879,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.ncepu.edu.cn",
-    "gradSchoolUrl": "https://yjsy.ncepu.edu.cn"
+    "gradSchoolUrl": "https://yjsy.ncepu.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 843 数据结构（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sustech",
@@ -755,7 +896,10 @@
     "csRating": null,
     "selfLine": false,
     "website": "https://www.sustech.edu.cn",
-    "gradSchoolUrl": "https://gs.sustech.edu.cn"
+    "gradSchoolUrl": "https://gs.sustech.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "shanghaitech",
@@ -769,7 +913,10 @@
     "csRating": null,
     "selfLine": false,
     "website": "https://www.shanghaitech.edu.cn",
-    "gradSchoolUrl": "https://gadmission.shanghaitech.edu.cn"
+    "gradSchoolUrl": "https://gadmission.shanghaitech.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ucas",
@@ -783,7 +930,10 @@
     "csRating": "A+",
     "selfLine": false,
     "website": "https://www.ucas.ac.cn",
-    "gradSchoolUrl": "https://admission.ucas.ac.cn"
+    "gradSchoolUrl": "https://admission.ucas.ac.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "suda",
@@ -798,7 +948,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.suda.edu.cn",
-    "gradSchoolUrl": "https://yjs.suda.edu.cn"
+    "gradSchoolUrl": "https://yjs.suda.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 / 自命题 872（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hhu",
@@ -813,7 +966,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.hhu.edu.cn",
-    "gradSchoolUrl": "https://gs.hhu.edu.cn"
+    "gradSchoolUrl": "https://gs.hhu.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 856 数据结构与操作系统（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "jiangnan",
@@ -828,7 +984,10 @@
     "csRating": "B-",
     "selfLine": false,
     "website": "https://www.jiangnan.edu.cn",
-    "gradSchoolUrl": "https://yz.jiangnan.edu.cn"
+    "gradSchoolUrl": "https://yz.jiangnan.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 851 算法与数据结构（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "njupt",
@@ -842,7 +1001,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.njupt.edu.cn",
-    "gradSchoolUrl": "https://yzb.njupt.edu.cn"
+    "gradSchoolUrl": "https://yzb.njupt.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 811 数据结构（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nuist",
@@ -856,7 +1018,10 @@
     "csRating": "B-",
     "selfLine": false,
     "website": "https://www.nuist.edu.cn",
-    "gradSchoolUrl": "https://yjs.nuist.edu.cn"
+    "gradSchoolUrl": "https://yjs.nuist.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 816 数据结构（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "whut",
@@ -871,7 +1036,10 @@
     "csRating": "B+",
     "selfLine": false,
     "website": "https://www.whut.edu.cn",
-    "gradSchoolUrl": "https://gd.whut.edu.cn"
+    "gradSchoolUrl": "https://gd.whut.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 853 数据结构（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cug",
@@ -886,7 +1054,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.cug.edu.cn",
-    "gradSchoolUrl": "https://graduate.cug.edu.cn"
+    "gradSchoolUrl": "https://graduate.cug.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 869 计算机专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hfut",
@@ -901,7 +1072,10 @@
     "csRating": "B+",
     "selfLine": false,
     "website": "https://www.hfut.edu.cn",
-    "gradSchoolUrl": "https://yjszs.hfut.edu.cn"
+    "gradSchoolUrl": "https://yjszs.hfut.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 850 数据结构与操作系统（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ahu",
@@ -916,7 +1090,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.ahu.edu.cn",
-    "gradSchoolUrl": "https://yz.ahu.edu.cn"
+    "gradSchoolUrl": "https://yz.ahu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "fzu",
@@ -931,7 +1108,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.fzu.edu.cn",
-    "gradSchoolUrl": "https://yjsy.fzu.edu.cn"
+    "gradSchoolUrl": "https://yjsy.fzu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "jnu",
@@ -946,7 +1126,10 @@
     "csRating": "B-",
     "selfLine": false,
     "website": "https://www.jnu.edu.cn",
-    "gradSchoolUrl": "https://yz.jnu.edu.cn"
+    "gradSchoolUrl": "https://yz.jnu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 / 自命题 830（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "scnu",
@@ -961,7 +1144,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.scnu.edu.cn",
-    "gradSchoolUrl": "https://yz.scnu.edu.cn"
+    "gradSchoolUrl": "https://yz.scnu.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 925 数据结构（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "zzu",
@@ -976,7 +1162,10 @@
     "csRating": "B-",
     "selfLine": false,
     "website": "https://www.zzu.edu.cn",
-    "gradSchoolUrl": "https://gs.zzu.edu.cn"
+    "gradSchoolUrl": "https://gs.zzu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ncu",
@@ -991,7 +1180,10 @@
     "csRating": "B-",
     "selfLine": false,
     "website": "https://www.ncu.edu.cn",
-    "gradSchoolUrl": "https://yjsy.ncu.edu.cn"
+    "gradSchoolUrl": "https://yjsy.ncu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "swjtu",
@@ -1006,7 +1198,10 @@
     "csRating": "B+",
     "selfLine": false,
     "website": "https://www.swjtu.edu.cn",
-    "gradSchoolUrl": "https://yz.swjtu.edu.cn"
+    "gradSchoolUrl": "https://yz.swjtu.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 844 计算机专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "swu",
@@ -1021,7 +1216,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.swu.edu.cn",
-    "gradSchoolUrl": "https://yz.swu.edu.cn"
+    "gradSchoolUrl": "https://yz.swu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nwu",
@@ -1036,7 +1234,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.nwu.edu.cn",
-    "gradSchoolUrl": "https://yzb.nwu.edu.cn"
+    "gradSchoolUrl": "https://yzb.nwu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "chd",
@@ -1051,7 +1252,10 @@
     "csRating": "B-",
     "selfLine": false,
     "website": "https://www.chd.edu.cn",
-    "gradSchoolUrl": "https://yzb.chd.edu.cn"
+    "gradSchoolUrl": "https://yzb.chd.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 846 数据结构（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hrbeu",
@@ -1066,7 +1270,10 @@
     "csRating": "B+",
     "selfLine": false,
     "website": "https://www.hrbeu.edu.cn",
-    "gradSchoolUrl": "https://yzb.hrbeu.edu.cn"
+    "gradSchoolUrl": "https://yzb.hrbeu.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 817 数据结构与操作系统（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "dhu",
@@ -1081,7 +1288,10 @@
     "csRating": "B-",
     "selfLine": false,
     "website": "https://www.dhu.edu.cn",
-    "gradSchoolUrl": "https://yjszs.dhu.edu.cn"
+    "gradSchoolUrl": "https://yjszs.dhu.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 854 计算机及软件工程专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "shu",
@@ -1096,7 +1306,10 @@
     "csRating": "B",
     "selfLine": false,
     "website": "https://www.shu.edu.cn",
-    "gradSchoolUrl": "https://yjszs.shu.edu.cn"
+    "gradSchoolUrl": "https://yjszs.shu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "tyut",
@@ -1111,7 +1324,10 @@
     "csRating": "B-",
     "selfLine": false,
     "website": "https://www.tyut.edu.cn",
-    "gradSchoolUrl": "https://yz.tyut.edu.cn"
+    "gradSchoolUrl": "https://yz.tyut.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 854 数据结构与操作系统（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hebut",
@@ -1126,7 +1342,10 @@
     "csRating": "B-",
     "selfLine": false,
     "website": "https://www.hebut.edu.cn",
-    "gradSchoolUrl": "https://yjs.hebut.edu.cn"
+    "gradSchoolUrl": "https://yjs.hebut.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 860 数据结构与程序设计（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ynu",
@@ -1141,7 +1360,10 @@
     "csRating": "B-",
     "selfLine": false,
     "website": "https://www.ynu.edu.cn",
-    "gradSchoolUrl": "https://www.grs.ynu.edu.cn"
+    "gradSchoolUrl": "https://www.grs.ynu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "gzu",
@@ -1156,7 +1378,10 @@
     "csRating": "C+",
     "selfLine": false,
     "website": "https://www.gzu.edu.cn",
-    "gradSchoolUrl": "https://gs.gzu.edu.cn"
+    "gradSchoolUrl": "https://gs.gzu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "gxu",
@@ -1171,7 +1396,10 @@
     "csRating": "B-",
     "selfLine": false,
     "website": "https://www.gxu.edu.cn",
-    "gradSchoolUrl": "https://yjsc.gxu.edu.cn"
+    "gradSchoolUrl": "https://yjsc.gxu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "imu",
@@ -1186,7 +1414,10 @@
     "csRating": "B-",
     "selfLine": false,
     "website": "https://www.imu.edu.cn",
-    "gradSchoolUrl": "https://gs.imu.edu.cn"
+    "gradSchoolUrl": "https://gs.imu.edu.cn",
+    "exam408": false,
+    "examNote": "自命题 892 数据结构与程序设计（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xju",
@@ -1201,7 +1432,10 @@
     "csRating": "C+",
     "selfLine": false,
     "website": "https://www.xju.edu.cn",
-    "gradSchoolUrl": "https://gs.xju.edu.cn"
+    "gradSchoolUrl": "https://gs.xju.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nxu",
@@ -1216,7 +1450,10 @@
     "csRating": null,
     "selfLine": false,
     "website": "https://www.nxu.edu.cn",
-    "gradSchoolUrl": "https://grad.nxu.edu.cn"
+    "gradSchoolUrl": "https://grad.nxu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "qhu",
@@ -1231,7 +1468,10 @@
     "csRating": null,
     "selfLine": false,
     "website": "https://www.qhu.edu.cn",
-    "gradSchoolUrl": "https://yjs.qhu.edu.cn"
+    "gradSchoolUrl": "https://yjs.qhu.edu.cn",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "bfu",
@@ -1251,7 +1491,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "buct",
@@ -1271,7 +1514,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cufe",
@@ -1291,7 +1537,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "uibe",
@@ -1311,7 +1560,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cuc",
@@ -1331,7 +1583,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cupl",
@@ -1351,7 +1606,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cup",
@@ -1371,7 +1629,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cugb",
@@ -1391,7 +1652,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cumtb",
@@ -1411,7 +1675,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cnu",
@@ -1429,7 +1696,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ncut",
@@ -1445,7 +1715,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "bucea",
@@ -1462,7 +1735,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "bistu",
@@ -1478,7 +1754,10 @@
     "schoolType": "理工",
     "labels": [
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "btbu",
@@ -1494,7 +1773,10 @@
     "schoolType": "财经",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "tiangong",
@@ -1512,7 +1794,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "tjut",
@@ -1528,7 +1813,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "tust",
@@ -1544,7 +1832,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "tjnu",
@@ -1560,7 +1851,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "tjcu",
@@ -1573,7 +1867,10 @@
     "selfLine": false,
     "website": "https://www.tjcu.edu.cn",
     "gradSchoolUrl": "https://www.tjcu.edu.cn",
-    "schoolType": "财经"
+    "schoolType": "财经",
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cauc",
@@ -1590,7 +1887,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ysu",
@@ -1607,7 +1907,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hbu",
@@ -1624,7 +1927,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hebtu",
@@ -1640,7 +1946,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sjztd",
@@ -1657,7 +1966,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hebust",
@@ -1673,7 +1985,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hebeu",
@@ -1689,7 +2004,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ncst",
@@ -1705,7 +2023,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sxu",
@@ -1724,7 +2045,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nuc",
@@ -1740,7 +2064,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "tyust",
@@ -1756,7 +2083,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sxnu",
@@ -1772,7 +2102,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sxufe",
@@ -1788,7 +2121,10 @@
     "schoolType": "财经",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "imut",
@@ -1804,7 +2140,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "imnu",
@@ -1820,7 +2159,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "imust",
@@ -1836,7 +2178,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "imau",
@@ -1852,7 +2197,10 @@
     "schoolType": "农林",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "lnu",
@@ -1871,7 +2219,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "dlmu",
@@ -1891,7 +2242,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sut",
@@ -1907,7 +2261,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "syuct",
@@ -1923,7 +2280,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sau",
@@ -1940,7 +2300,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "lnpu",
@@ -1956,7 +2319,10 @@
     "schoolType": "理工",
     "labels": [
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "djtu",
@@ -1972,7 +2338,10 @@
     "schoolType": "理工",
     "labels": [
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "lntu",
@@ -1988,7 +2357,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "lnnu",
@@ -2004,7 +2376,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nenu",
@@ -2023,7 +2398,10 @@
     "schoolType": "师范",
     "labels": [
       "部属"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ybu",
@@ -2042,7 +2420,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cust",
@@ -2058,7 +2439,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ccut",
@@ -2074,7 +2458,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "neepu",
@@ -2091,7 +2478,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nefu",
@@ -2110,7 +2500,10 @@
     "schoolType": "农林",
     "labels": [
       "部属"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "neau",
@@ -2129,7 +2522,10 @@
     "schoolType": "农林",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hrbust",
@@ -2145,7 +2541,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hlju",
@@ -2162,7 +2561,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hrbnu",
@@ -2178,7 +2580,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nepu",
@@ -2195,7 +2600,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ecust",
@@ -2216,6 +2624,7 @@
       "部属"
     ],
     "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
     "examConfidence": "unverified"
   },
   {
@@ -2236,7 +2645,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "usst",
@@ -2252,7 +2664,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "shnu",
@@ -2268,7 +2683,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "shmtu",
@@ -2284,7 +2702,10 @@
     "schoolType": "理工",
     "labels": [
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "shou",
@@ -2302,7 +2723,10 @@
     "schoolType": "农林",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sues",
@@ -2315,7 +2739,10 @@
     "selfLine": false,
     "website": "https://www.sues.edu.cn",
     "gradSchoolUrl": "https://ge.sues.edu.cn",
-    "schoolType": "理工"
+    "schoolType": "理工",
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "shiep",
@@ -2331,7 +2758,10 @@
     "schoolType": "理工",
     "labels": [
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ecupl",
@@ -2348,7 +2778,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cumt",
@@ -2368,7 +2801,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "njnu",
@@ -2387,7 +2823,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "njau",
@@ -2406,7 +2845,10 @@
     "schoolType": "农林",
     "labels": [
       "部属"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "njfu",
@@ -2424,7 +2866,10 @@
     "schoolType": "农林",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "njtech",
@@ -2440,7 +2885,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ujs",
@@ -2456,7 +2904,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "just",
@@ -2473,7 +2924,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "yzu",
@@ -2489,7 +2943,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "jsnu",
@@ -2505,7 +2962,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nufe",
@@ -2521,7 +2981,10 @@
     "schoolType": "财经",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cczu",
@@ -2537,7 +3000,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ntu",
@@ -2553,7 +3019,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hdu",
@@ -2572,6 +3041,7 @@
       "行业特色"
     ],
     "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
     "examConfidence": "unverified"
   },
   {
@@ -2589,7 +3059,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nbu",
@@ -2609,6 +3082,7 @@
       "省重点"
     ],
     "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
     "examConfidence": "unverified"
   },
   {
@@ -2625,7 +3099,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "zjgsu",
@@ -2641,7 +3118,10 @@
     "schoolType": "财经",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hznu",
@@ -2659,6 +3139,7 @@
       "省重点"
     ],
     "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
     "examConfidence": "unverified"
   },
   {
@@ -2675,7 +3156,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cjlu",
@@ -2692,7 +3176,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "wzu",
@@ -2708,7 +3195,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "zust",
@@ -2721,7 +3211,10 @@
     "selfLine": false,
     "website": "https://www.zust.edu.cn",
     "gradSchoolUrl": "https://yjs.zust.edu.cn",
-    "schoolType": "理工"
+    "schoolType": "理工",
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ahut",
@@ -2737,7 +3230,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "aust",
@@ -2753,7 +3249,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ahnu",
@@ -2769,7 +3268,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ahpu",
@@ -2785,7 +3287,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ahau",
@@ -2801,7 +3306,10 @@
     "schoolType": "农林",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ahjzu",
@@ -2818,7 +3326,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "fjnu",
@@ -2834,7 +3345,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hqu",
@@ -2850,7 +3364,10 @@
     "schoolType": "综合",
     "labels": [
       "部属"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "fafu",
@@ -2866,7 +3383,10 @@
     "schoolType": "农林",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "fjut",
@@ -2882,7 +3402,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "jmu",
@@ -2898,7 +3421,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "jxnu",
@@ -2914,7 +3440,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ecjtu",
@@ -2931,7 +3460,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nchu",
@@ -2948,7 +3480,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "jxust",
@@ -2964,7 +3499,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ecut",
@@ -2980,7 +3518,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "jxufe",
@@ -2997,7 +3538,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "upc",
@@ -3017,7 +3561,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "qdu",
@@ -3033,7 +3580,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sdust",
@@ -3049,7 +3599,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sdnu",
@@ -3065,7 +3618,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ujn",
@@ -3081,7 +3637,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "qust",
@@ -3097,7 +3656,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "qut",
@@ -3113,7 +3675,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "qlu",
@@ -3129,7 +3694,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sdut",
@@ -3145,7 +3713,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ytu",
@@ -3161,7 +3732,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "henu",
@@ -3180,7 +3754,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hpu",
@@ -3196,7 +3773,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "zzuli",
@@ -3212,7 +3792,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "haust",
@@ -3228,7 +3811,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "haut",
@@ -3244,7 +3830,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "htu",
@@ -3260,7 +3849,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ncwu",
@@ -3277,7 +3869,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "zut",
@@ -3290,7 +3885,10 @@
     "selfLine": false,
     "website": "https://www.zut.edu.cn",
     "gradSchoolUrl": "https://www.zut.edu.cn",
-    "schoolType": "理工"
+    "schoolType": "理工",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ccnu",
@@ -3309,7 +3907,10 @@
     "schoolType": "师范",
     "labels": [
       "部属"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hzau",
@@ -3328,7 +3929,10 @@
     "schoolType": "农林",
     "labels": [
       "部属"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "zuel",
@@ -3348,7 +3952,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hubu",
@@ -3365,7 +3972,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "wust",
@@ -3381,7 +3991,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "wit",
@@ -3397,7 +4010,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hbut",
@@ -3413,7 +4029,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "wtu",
@@ -3429,7 +4048,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hunnu",
@@ -3448,7 +4070,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xtu",
@@ -3467,7 +4092,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "csust",
@@ -3484,7 +4112,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hnust",
@@ -3500,7 +4131,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "csuft",
@@ -3516,7 +4150,10 @@
     "schoolType": "农林",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "usc",
@@ -3533,7 +4170,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hutb",
@@ -3546,7 +4186,10 @@
     "selfLine": false,
     "website": "https://www.hutb.edu.cn",
     "gradSchoolUrl": "https://gra.hutb.edu.cn",
-    "schoolType": "财经"
+    "schoolType": "财经",
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "gdut",
@@ -3564,6 +4207,7 @@
       "省重点"
     ],
     "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
     "examConfidence": "unverified"
   },
   {
@@ -3582,6 +4226,7 @@
       "省重点"
     ],
     "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
     "examConfidence": "unverified"
   },
   {
@@ -3598,7 +4243,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "scau",
@@ -3616,7 +4264,10 @@
     "schoolType": "农林",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "stu",
@@ -3632,7 +4283,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "gdufs",
@@ -3648,7 +4302,10 @@
     "schoolType": "语言",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "dgut",
@@ -3661,7 +4318,10 @@
     "selfLine": false,
     "website": "https://www.dgut.edu.cn",
     "gradSchoolUrl": "https://www.dgut.edu.cn",
-    "schoolType": "理工"
+    "schoolType": "理工",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "fosu",
@@ -3674,7 +4334,10 @@
     "selfLine": false,
     "website": "https://www.fosu.edu.cn",
     "gradSchoolUrl": "https://www.fosu.edu.cn/yjsc",
-    "schoolType": "综合"
+    "schoolType": "综合",
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "gdou",
@@ -3690,7 +4353,10 @@
     "schoolType": "农林",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "guet",
@@ -3707,7 +4373,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "glut",
@@ -3723,7 +4392,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "gxnu",
@@ -3740,7 +4412,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "gxust",
@@ -3753,7 +4428,10 @@
     "selfLine": false,
     "website": "https://www.gxust.edu.cn",
     "gradSchoolUrl": "https://www.gxust.edu.cn/yjs",
-    "schoolType": "理工"
+    "schoolType": "理工",
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nnnu",
@@ -3766,7 +4444,10 @@
     "selfLine": false,
     "website": "https://www.nnnu.edu.cn",
     "gradSchoolUrl": "https://www.nnnu.edu.cn",
-    "schoolType": "师范"
+    "schoolType": "师范",
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hainanu",
@@ -3786,7 +4467,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "hainnu",
@@ -3802,7 +4486,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cqupt",
@@ -3819,7 +4506,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 / 自命题 802（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cqjtu",
@@ -3836,7 +4526,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cqut",
@@ -3852,7 +4545,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cqnu",
@@ -3868,7 +4564,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ctbu",
@@ -3884,7 +4583,10 @@
     "schoolType": "财经",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cdut",
@@ -3902,7 +4604,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "swufe",
@@ -3922,7 +4627,10 @@
     "labels": [
       "部属",
       "行业特色"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "swpu",
@@ -3941,7 +4649,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "cuit",
@@ -3958,7 +4669,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xhu",
@@ -3974,7 +4688,10 @@
     "schoolType": "综合",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "swust",
@@ -3990,7 +4707,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sicnu",
@@ -4006,7 +4726,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "gznu",
@@ -4022,7 +4745,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "gzmu",
@@ -4038,7 +4764,10 @@
     "schoolType": "民族",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "gufe",
@@ -4051,7 +4780,10 @@
     "selfLine": false,
     "website": "https://www.gufe.edu.cn",
     "gradSchoolUrl": "https://www.gufe.edu.cn",
-    "schoolType": "财经"
+    "schoolType": "财经",
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "kmust",
@@ -4067,7 +4799,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ynnu",
@@ -4084,7 +4819,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ynufe",
@@ -4100,7 +4838,10 @@
     "schoolType": "财经",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "ynmu",
@@ -4116,7 +4857,10 @@
     "schoolType": "民族",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "utibet",
@@ -4136,7 +4880,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xzmu",
@@ -4152,7 +4899,10 @@
     "schoolType": "民族",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "snnu",
@@ -4171,7 +4921,10 @@
     "schoolType": "师范",
     "labels": [
       "部属"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xaut",
@@ -4187,7 +4940,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xauat",
@@ -4204,7 +4960,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xupt",
@@ -4221,7 +4980,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "sust",
@@ -4237,7 +4999,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xust",
@@ -4253,7 +5018,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "lut",
@@ -4269,7 +5037,10 @@
     "schoolType": "理工",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "lzjtu",
@@ -4286,7 +5057,10 @@
     "labels": [
       "省重点",
       "行业特色"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nwnu",
@@ -4303,7 +5077,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xbmu",
@@ -4319,7 +5096,10 @@
     "schoolType": "民族",
     "labels": [
       "部属"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "qhnu",
@@ -4335,7 +5115,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "qhmu",
@@ -4351,7 +5134,10 @@
     "schoolType": "民族",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "nmu",
@@ -4367,7 +5153,10 @@
     "schoolType": "民族",
     "labels": [
       "部属"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "shzu",
@@ -4387,7 +5176,10 @@
     "labels": [
       "省重点",
       "部省共建"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xjnu",
@@ -4403,7 +5195,10 @@
     "schoolType": "师范",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": false,
+    "examNote": "院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   },
   {
     "id": "xjau",
@@ -4419,6 +5214,9 @@
     "schoolType": "农林",
     "labels": [
       "省重点"
-    ]
+    ],
+    "exam408": true,
+    "examNote": "统考 408 计算机学科专业基础（参考，以当年招生目录为准）",
+    "examConfidence": "unverified"
   }
 ]
