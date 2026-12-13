@@ -4,6 +4,7 @@ import { useRouter } from 'vue-router';
 import { showToast } from 'vant';
 import ContributeSheet from '@/components/ContributeSheet.vue';
 import ScoreTrendChart from '@/components/ScoreTrendChart.vue';
+import ShareAppSheet from '@/components/ShareAppSheet.vue';
 import { useRadarStore } from '@/stores/radar';
 
 const store = useRadarStore();
@@ -11,6 +12,7 @@ const router = useRouter();
 const regionTab = ref<'A' | 'B'>('A');
 const showTimelinePopup = ref(false);
 const showContribute = ref(false);
+const showShare = ref(false);
 
 const nextEvent = computed(() => {
   const today = new Date().toISOString().slice(0, 10);
@@ -66,9 +68,14 @@ async function onRefresh() {
             <div class="app-badge">计研雷达 · CS Kaoyan Radar</div>
             <h1 class="hero-title">{{ nextEvent ? nextEvent.title : '2027 计算机考研' }}</h1>
           </div>
-          <button class="refresh-btn" :disabled="store.syncing" @click="onRefresh">
-            <van-icon name="replay" :class="{ spinning: store.syncing }" size="18" />
-          </button>
+          <div class="hero-btns">
+            <button class="refresh-btn" title="分享软件" @click="showShare = true">
+              <van-icon name="share-o" size="18" />
+            </button>
+            <button class="refresh-btn" :disabled="store.syncing" title="同步数据" @click="onRefresh">
+              <van-icon name="replay" :class="{ spinning: store.syncing }" size="18" />
+            </button>
+          </div>
         </div>
 
         <div class="countdown-row">
@@ -182,6 +189,7 @@ async function onRefresh() {
     </van-popup>
 
     <ContributeSheet v-model:show="showContribute" />
+    <ShareAppSheet v-model:show="showShare" />
   </van-pull-refresh>
 </template>
 
@@ -208,6 +216,10 @@ async function onRefresh() {
   font-size: 18px;
   font-weight: 800;
   line-height: 1.3;
+}
+.hero-btns {
+  display: flex;
+  gap: 8px;
 }
 .refresh-btn {
   width: 36px;

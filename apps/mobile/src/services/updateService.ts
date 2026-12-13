@@ -4,6 +4,8 @@ import pkg from '../../package.json';
 
 export const APP_VERSION = pkg.version;
 export const GITHUB_REPO = 'lcxxx20/cs-kaoyan-radar';
+export const SHARE_LANDING_URL = 'https://lcxxx20.github.io/cs-kaoyan-radar/';
+export const SHARE_DIRECT_APK_URL = 'https://lcxxx20.github.io/cs-kaoyan-radar/kaoyan.apk';
 
 export interface ReleaseCheckResult {
   hasUpdate: boolean;
@@ -35,8 +37,8 @@ export async function checkAppUpdate(): Promise<ReleaseCheckResult> {
     hasUpdate: compareSemVer(latestVersion, APP_VERSION) > 0,
     currentVersion: APP_VERSION,
     latestVersion,
-    releaseUrl: data.html_url,
-    apkUrl: apkAsset?.browser_download_url ?? null,
+    releaseUrl: SHARE_LANDING_URL || data.html_url,
+    apkUrl: SHARE_DIRECT_APK_URL || apkAsset?.browser_download_url || null,
     notes: data.body ?? '',
   };
 }

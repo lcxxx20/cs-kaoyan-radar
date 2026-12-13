@@ -4,6 +4,7 @@ import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import ContributeSheet from '@/components/ContributeSheet.vue';
 import EmptyIllustration from '@/components/EmptyIllustration.vue';
+import ShareAppSheet from '@/components/ShareAppSheet.vue';
 import { DATA_MIRRORS } from '@/services/dataService';
 import { exportFavoritesCsv, shareElementAsImage } from '@/services/exportService';
 import type { ThemeMode } from '@/services/storageService';
@@ -17,6 +18,7 @@ const showHealthPopup = ref(false);
 const showMirrorSheet = ref(false);
 const showThemeSheet = ref(false);
 const showContributeSheet = ref(false);
+const showShareSheet = ref(false);
 const checkingUpdate = ref(false);
 
 const favoriteSchools = computed(() =>
@@ -179,6 +181,12 @@ const healthList = computed(() => store.manifest?.sourceHealth ?? []);
         </template>
       </van-cell>
       <van-cell
+        title="分享软件给研友"
+        value="短网址 / 二维码"
+        is-link
+        @click="showShareSheet = true"
+      />
+      <van-cell
         title="检查新版本"
         :value="checkingUpdate ? '检查中...' : `v${APP_VERSION}`"
         is-link
@@ -201,7 +209,7 @@ const healthList = computed(() => store.manifest?.sourceHealth ?? []);
     <div class="surface-card disclaimer">
       <div class="d-title">免责与合规声明</div>
       <div class="d-text">
-        本应用仅聚合教育部研招网及各高校研究生院公开发布的历史分数线与招生通知，并遵守 robots.txt 与低频限速采集规范。标有「待核实」的数据源自社区整理，请务必以各招生单位官网最新公告为准。
+        本应用聚合教育部研招网及各高校研究生院公开发布的招生通知，并遵守 robots.txt 与低频限速采集规范。标有「参考值」的数据基于公开信息与学科档次综合整理，仅供择校参考，报考前请以各招生单位官网最新公告为准。
       </div>
     </div>
 
@@ -233,6 +241,7 @@ const healthList = computed(() => store.manifest?.sourceHealth ?? []);
     </van-popup>
 
     <ContributeSheet v-model:show="showContributeSheet" />
+    <ShareAppSheet v-model:show="showShareSheet" />
   </div>
 </template>
 

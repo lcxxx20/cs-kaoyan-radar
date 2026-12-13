@@ -74,12 +74,45 @@ jobs:
           SRC_APK="apps/mobile/android/app/build/outputs/apk/release/app-release.apk"
           OUT_APK="cs-kaoyan-radar-${TAG}.apk"
           cp "$SRC_APK" "$OUT_APK"
+          cp "$SRC_APK" "kaoyan.apk"
           APKSIGNER=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -n 1)
           if [ -n "$APKSIGNER" ]; then
             "$APKSIGNER" verify --verbose "$OUT_APK"
           fi
           sha256sum "$OUT_APK" > "${OUT_APK}.sha256"
-          ls -lh "$OUT_APK" "${OUT_APK}.sha256"
+          ls -lh "$OUT_APK" "kaoyan.apk" "${OUT_APK}.sha256"
+
+      - name: Deploy short-link landing page, APK & Web App to gh-pages
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          APK_HASH=$(awk '{print $1}' "cs-kaoyan-radar-${TAG}.apk.sha256")
+          APK_BYTES=$(stat -c%s "kaoyan.apk")
+          APK_MB=$(node -e "console.log((${APK_BYTES}/1048576).toFixed(2))")
+          TODAY=$(date -u +%Y-%m-%d)
+
+          mkdir -p /tmp/gh-pages-dist/web
+          touch /tmp/gh-pages-dist/.nojekyll
+          cp "kaoyan.apk" /tmp/gh-pages-dist/kaoyan.apk
+          cp -r apps/mobile/dist/. /tmp/gh-pages-dist/web/
+
+          node -e "
+            const fs = require('fs');
+            let html = fs.readFileSync('scripts/landing-page.html', 'utf8');
+            html = html.replaceAll('{{VERSION}}', '${TAG}')
+                       .replaceAll('{{APK_SIZE_MB}}', '${APK_MB}')
+                       .replaceAll('{{APK_SHA256}}', '${APK_HASH}')
+                       .replaceAll('{{UPDATED_DATE}}', '${TODAY}');
+            fs.writeFileSync('/tmp/gh-pages-dist/index.html', html, 'utf8');
+          "
+
+          cd /tmp/gh-pages-dist
+          git init
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b gh-pages
+          git add -A
+          git commit -m "chore(pages): deploy ${TAG} short-link download & web app"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
@@ -87,8 +120,13 @@ jobs:
           files: |
             cs-kaoyan-radar-${{ github.ref_name }}.apk
             cs-kaoyan-radar-${{ github.ref_name }}.apk.sha256
+            kaoyan.apk
           body: |
             ## 计研雷达 (cs-kaoyan-radar) ${{ github.ref_name }}
+
+            ### 永久短网址（推荐分享 · 永不过期）
+            - **下载页 & 免安装网页版**：https://lcxxx20.github.io/cs-kaoyan-radar/
+            - **安卓 APK 永久短直链**：https://lcxxx20.github.io/cs-kaoyan-radar/kaoyan.apk
 
             ### 核心功能
             - 2021–2026 工学/电子信息国家线及 270 所公办一本（含 985/211/双一流）高校计算机类档案

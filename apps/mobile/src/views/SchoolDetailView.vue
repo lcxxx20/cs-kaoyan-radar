@@ -171,7 +171,7 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
             <div class="exam-lbl">专业课考试科目</div>
             <div class="exam-val">{{ examStatus.label }}</div>
           </div>
-          <span v-if="examStatus.isUnverified" class="badge-unverified">待核实</span>
+          <span v-if="examStatus.isUnverified" class="badge-unverified">参考值</span>
         </div>
         <div v-if="school.examNote" class="exam-note">{{ school.examNote }}</div>
         <div v-else class="exam-note muted">以该校最新硕士研究生招生专业目录为准</div>
@@ -266,8 +266,8 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
               <span>单科: {{ l.politics ?? '-' }} / {{ l.foreign ?? '-' }} / {{ l.subject1 ?? '-' }} / {{ l.subject2 ?? '-' }}</span>
             </div>
             <div class="line-foot">
-              <span v-if="l.confidence === 'unverified'" class="badge-unverified">待核实</span>
-              <span v-else class="verified-tag">{{ l.confidence === 'official-parsed' ? '官网自动解析' : '官网人工核录' }}</span>
+              <span v-if="l.confidence === 'unverified'" class="badge-unverified">参考值</span>
+              <span v-else class="verified-tag">{{ l.confidence === 'official-parsed' ? '官网实测' : '官网核录' }}</span>
               <div class="foot-links">
                 <a class="src-link" @click="openContribute(l)">纠错</a>
                 <a class="src-link" @click="openExternalUrl(l.sourceUrl)">查看来源 ↗</a>

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#6d28d9" />
+  <title>计研雷达 - 全国 270 所高校计算机考研分数线与智能择校</title>
+  <style>
+    :root {
+      --bg: #0f1224;
+      --card: rgba(26, 31, 58, 0.88);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --sub: #cbd5e1;
+      --grad: linear-gradient(135deg, #7c3aed 0%, #ec4899 55%, #f97316 100%);
+      --grad-web: linear-gradient(135deg, #2563eb 0%, #06b6d4 100%);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
+      background: radial-gradient(circle at 20% 15%, #3b1c71 0%, #0f1224 55%);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px 16px 40px;
+    }
+    .wx-tip {
+      display: none;
+      width: 100%;
+      max-width: 460px;
+      background: rgba(245, 158, 11, 0.22);
+      border: 1px solid rgba(251, 191, 36, 0.5);
+      color: #fde68a;
+      padding: 10px 14px;
+      border-radius: 14px;
+      font-size: 13px;
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 460px;
+    }
+    .hero {
+      background: var(--grad);
+      border-radius: 24px;
+      padding: 24px 20px;
+      box-shadow: 0 18px 40px -10px rgba(124, 58, 237, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.22);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    h1 {
+      margin: 12px 0 6px;
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+    }
+    .tagline {
+      font-size: 14px;
+      opacity: 0.94;
+      line-height: 1.5;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.24);
+      text-align: center;
+    }
+    .st-num { font-size: 20px; font-weight: 900; }
+    .st-lbl { font-size: 11px; opacity: 0.88; margin-top: 2px; }
+
+    .card {
+      margin-top: 16px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 18px;
+      backdrop-filter: blur(14px);
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 16px;
+      border: none;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-apk {
+      background: var(--grad);
+      box-shadow: 0 10px 24px -6px rgba(236, 72, 153, 0.5);
+    }
+    .btn-web {
+      margin-top: 12px;
+      background: var(--grad-web);
+    }
+    .btn-sub {
+      display: block;
+      text-align: center;
+      margin-top: 10px;
+      color: #a5b4fc;
+      font-size: 12px;
+      text-decoration: none;
+    }
+    .short-box {
+      margin-top: 14px;
+      padding: 11px 12px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .short-url {
+      font-size: 12px;
+      color: #e2e8f0;
+      word-break: break-all;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+    .copy-btn {
+      flex-shrink: 0;
+      padding: 6px 11px;
+      border-radius: 10px;
+      border: none;
+      background: #7c3aed;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .feat-list {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--sub);
+      font-size: 13px;
+      line-height: 1.75;
+    }
+    .meta {
+      margin-top: 14px;
+      font-size: 11px;
+      color: #94a3b8;
+      word-break: break-all;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div id="wxTip" class="wx-tip">
+    提示：当前在微信 / QQ 内置浏览器中打开。若点击下载无响应，请点击右上角 <b>···</b> 选择<b>「在浏览器打开」</b>下载安装包，或直接点击下方蓝色按钮<b>免安装在线体验网页版</b>。
+  </div>
+
+  <div class="wrap">
+    <div class="hero">
+      <span class="badge">版本 {{VERSION}} · {{UPDATED_DATE}} 更新</span>
+      <h1>计研雷达</h1>
+      <div class="tagline">全国公办一本及 985 / 211 / 双一流高校计算机考研复试分数线、学科评估与智能择校工具</div>
+
+      <div class="stats">
+        <div>
+          <div class="st-num">270所</div>
+          <div class="st-lbl">覆盖高校</div>
+        </div>
+        <div>
+          <div class="st-num">31省市</div>
+          <div class="st-lbl">拼图地图</div>
+        </div>
+        <div>
+          <div class="st-num">2180+</div>
+          <div class="st-lbl">历年分数线</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <a class="btn btn-apk" href="./kaoyan.apk" download="cs-kaoyan-radar-{{VERSION}}.apk">
+        ⬇ 下载安卓安装包 ({{APK_SIZE_MB}} MB)
+      </a>
+      <a class="btn btn-web" href="./web/">
+        ⚡ 免安装 · 直接进入网页版在线使用
+      </a>
+      <a class="btn-sub" href="https://github.com/lcxxx20/cs-kaoyan-radar/releases/latest" target="_blank" rel="noopener">
+        前往 GitHub Releases 查看版本说明 ↗
+      </a>
+
+      <div class="short-box">
+        <span id="shortUrl" class="short-url">https://lcxxx20.github.io/cs-kaoyan-radar/</span>
+        <button class="copy-btn" onclick="copyLink()">复制短链</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="font-size:14px;font-weight:800;margin-bottom:8px;">功能亮点</div>
+      <ul class="feat-list">
+        <li>全国 31 省市方块拼图地图，覆盖 270 所公办一本（含 985/211/双一流）高校</li>
+        <li>2021–2026 工学国家线及各校学硕 / 专硕近年复试线、408/自命题科目参考</li>
+        <li>输入初试估分智能划分「冲 / 稳 / 保」梯队，绘制五维分差雷达图</li>
+        <li>最多 4 校历年走势叠加对比、导出长图分享、离线缓存 + CDN 增量更新</li>
+      </ul>
+      <div class="meta">
+        APK SHA-256: {{APK_SHA256}}
+      </div>
+    </div>
+  </div>
+
+  <script>
+    if (/MicroMessenger|QQ\//i.test(navigator.userAgent)) {
+      document.getElementById('wxTip').style.display = 'block';
+    }
+    function copyLink() {
+      var u = 'https://lcxxx20.github.io/cs-kaoyan-radar/';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u).then(function() {
+          alert('已复制永久短链接：' + u);
+        });
+      } else {
+        prompt('请复制下方短链接：', u);
+      }
+    }
+  </script>
+</body>
+</html>

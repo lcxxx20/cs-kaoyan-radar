@@ -6,7 +6,7 @@ import type {
   TiaojiNotice,
   TimelineEvent,
 } from '@cs-kaoyan-radar/shared';
-import { get, set } from 'idb-keyval';
+import { clear, entries, get, set } from 'idb-keyval';
 
 export const DATA_MIRRORS = [
   {
@@ -28,6 +28,26 @@ const IDB_KEYS = {
   HASHES: 'radar_file_hashes',
   FILE_PREFIX: 'radar_file:',
 } as const;
+
+const SNAPSHOT_BASE = `${import.meta.env.BASE_URL || './'}data-snapshot/`;
+
+function parseDatasetVersionParts(ver: string): number[] {
+  // Format: YYYY.MM.DD-N
+  const [datePart = '', seqPart = '0'] = ver.split('-');
+  const nums = datePart.split('.').map((x) => Number(x) || 0);
+  while (nums.length < 3) nums.push(0);
+  nums.push(Number(seqPart) || 0);
+  return nums;
+}
+
+export function compareDatasetVersion(a: string, b: string): number {
+  const pa = parseDatasetVersionParts(a);
+  const pb = parseDatasetVersionParts(b);
+  for (let i = 0; i < 4; i++) {
+    if (pa[i] !== pb[i]) return pa[i] - pb[i];
+  }
+  return 0;
+}
 
 async function sha256Hex(text: string): Promise<string> {
   const data = new TextEncoder().encode(text);
@@ -59,11 +79,20 @@ export interface LoadedDataset {
   source: 'cache' | 'snapshot';
 }
 
-async function readFileFromIdbOrSnapshot<T>(
+function extractSnapshotHashes(m: Manifest): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const [k, v] of Object.entries(m.files ?? {})) {
+    out[k] = v.sha256;
+  }
+  return out;
+}
+
+async function readFileFromIdbMapOrSnapshot<T>(
   relPath: string,
+  idbMap: Map<string, string>,
   fallbackDefault: T
 ): Promise<T> {
-  const cached = await get<string>(IDB_KEYS.FILE_PREFIX + relPath);
+  const cached = idbMap.get(IDB_KEYS.FILE_PREFIX + relPath);
   if (cached) {
     try {
       return JSON.parse(cached) as T;
@@ -72,7 +101,7 @@ async function readFileFromIdbOrSnapshot<T>(
     }
   }
   try {
-    const snapText = await fetchText(`/data-snapshot/${relPath}`, 4000);
+    const snapText = await fetchText(`${SNAPSHOT_BASE}${relPath}`, 5000);
     return JSON.parse(snapText) as T;
   } catch {
     return fallbackDefault;
@@ -80,45 +109,109 @@ async function readFileFromIdbOrSnapshot<T>(
 }
 
 export async function loadInitialDataset(): Promise<LoadedDataset> {
-  const cachedManifest = await get<Manifest>(IDB_KEYS.MANIFEST);
-  let manifest: Manifest;
-  let source: 'cache' | 'snapshot' = 'cache';
+  let cachedManifest = await get<Manifest>(IDB_KEYS.MANIFEST);
+  let snapManifest: Manifest | null = null;
 
-  if (cachedManifest) {
-    manifest = cachedManifest;
-  } else {
-    source = 'snapshot';
-    try {
-      const snapManifestText = await fetchText('/data-snapshot/manifest.json', 4000);
-      manifest = JSON.parse(snapManifestText) as Manifest;
-    } catch {
-      manifest = {
-        schemaVersion: 1,
-        datasetVersion: '2026.12.09-1',
-        generatedAt: new Date().toISOString(),
-        files: {},
-        stats: { schoolCount: 0, scoreLineCount: 0, tiaojiCount: 0, years: [] },
-        sourceHealth: [],
-      };
+  try {
+    const snapManifestText = await fetchText(`${SNAPSHOT_BASE}manifest.json`, 5000);
+    snapManifest = JSON.parse(snapManifestText) as Manifest;
+  } catch {
+    snapManifest = null;
+  }
+
+  // If APK built-in snapshot is newer or richer than stale IndexedDB cache (e.g., after app upgrade), reset IDB cache to snapshot baseline
+  if (snapManifest) {
+    const shouldUpgradeToSnapshot =
+      !cachedManifest ||
+      compareDatasetVersion(snapManifest.datasetVersion, cachedManifest.datasetVersion) > 0 ||
+      (snapManifest.stats?.schoolCount ?? 0) > (cachedManifest.stats?.schoolCount ?? 0) ||
+      (snapManifest.stats?.scoreLineCount ?? 0) > (cachedManifest.stats?.scoreLineCount ?? 0);
+
+    if (shouldUpgradeToSnapshot) {
+      await clear();
+      await set(IDB_KEYS.MANIFEST, snapManifest);
+      await set(IDB_KEYS.HASHES, extractSnapshotHashes(snapManifest));
+      cachedManifest = undefined;
     }
   }
 
+  let manifest: Manifest;
+  let source: 'cache' | 'snapshot' = cachedManifest ? 'cache' : 'snapshot';
+
+  if (cachedManifest) {
+    manifest = cachedManifest;
+  } else if (snapManifest) {
+    manifest = snapManifest;
+  } else {
+    manifest = {
+      schemaVersion: 1,
+      datasetVersion: '2026.12.13-1',
+      generatedAt: new Date().toISOString(),
+      files: {},
+      stats: { schoolCount: 0, scoreLineCount: 0, tiaojiCount: 0, years: [] },
+      sourceHealth: [],
+    };
+  }
+
+  // Read all IDB entries once for fast lookup
+  const idbMap = new Map<string, string>();
+  try {
+    const allEntries = await entries<string, unknown>();
+    for (const [k, v] of allEntries) {
+      if (typeof k === 'string' && k.startsWith(IDB_KEYS.FILE_PREFIX) && typeof v === 'string') {
+        idbMap.set(k, v);
+      }
+    }
+  } catch {
+    // ignore IDB read error
+  }
+
   const [schools, nationalLines, timeline, tiaoji] = await Promise.all([
-    readFileFromIdbOrSnapshot<School[]>('schools.json', []),
-    readFileFromIdbOrSnapshot<ScoreLine[]>('national-lines.json', []),
-    readFileFromIdbOrSnapshot<TimelineEvent[]>('timeline.json', []),
-    readFileFromIdbOrSnapshot<TiaojiNotice[]>('tiaoji.json', []),
+    readFileFromIdbMapOrSnapshot<School[]>('schools.json', idbMap, []),
+    readFileFromIdbMapOrSnapshot<ScoreLine[]>('national-lines.json', idbMap, []),
+    readFileFromIdbMapOrSnapshot<TimelineEvent[]>('timeline.json', idbMap, []),
+    readFileFromIdbMapOrSnapshot<TiaojiNotice[]>('tiaoji.json', idbMap, []),
   ]);
 
-  const scoresBySchool: Record<string, ScoreLine[]> = {};
-  await Promise.all(
-    schools.map(async (s) => {
-      scoresBySchool[s.id] = await readFileFromIdbOrSnapshot<ScoreLine[]>(
-        `scores/${s.id}.json`,
-        []
+  let scoresBySchool: Record<string, ScoreLine[]> = {};
+  let loadedAggregated = false;
+
+  try {
+    const allScoresText = await fetchText(`${SNAPSHOT_BASE}scores-all.json`, 6000);
+    scoresBySchool = JSON.parse(allScoresText) as Record<string, ScoreLine[]>;
+    loadedAggregated = true;
+  } catch {
+    loadedAggregated = false;
+  }
+
+  if (loadedAggregated) {
+    // Overlay any individual school score files updated via remote CDN in IDB
+    for (const s of schools) {
+      if (!scoresBySchool[s.id]) scoresBySchool[s.id] = [];
+      const cachedScore = idbMap.get(`${IDB_KEYS.FILE_PREFIX}scores/${s.id}.json`);
+      if (cachedScore) {
+        try {
+          scoresBySchool[s.id] = JSON.parse(cachedScore) as ScoreLine[];
+        } catch {
+          // keep snapshot value
+        }
+      }
+    }
+  } else {
+    // Fallback: load individual files in batches of 40
+    for (let i = 0; i < schools.length; i += 40) {
+      const batch = schools.slice(i, i + 40);
+      await Promise.all(
+        batch.map(async (s) => {
+          scoresBySchool[s.id] = await readFileFromIdbMapOrSnapshot<ScoreLine[]>(
+            `scores/${s.id}.json`,
+            idbMap,
+            []
+          );
+        })
       );
-    })
-  );
+    }
+  }
 
   return {
     manifest,

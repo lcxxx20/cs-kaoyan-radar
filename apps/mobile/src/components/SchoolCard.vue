@@ -76,7 +76,8 @@ const latestLine = computed(() => {
         <div class="score-pill">
           <span class="score-yr">{{ latestLine.year }} {{ latestLine.majorName }}</span>
           <span class="score-val">{{ latestLine.total }}分</span>
-          <span v-if="latestLine.confidence === 'unverified'" class="unverified-pill">待核实</span>
+          <span v-if="latestLine.confidence === 'unverified'" class="unverified-pill">参考值</span>
+          <span v-else class="verified-pill">官网实测</span>
         </div>
       </template>
       <template v-else>
@@ -160,7 +161,15 @@ const latestLine = computed(() => {
 .unverified-pill {
   padding: 1px 6px;
   border-radius: 6px;
-  background: rgba(245, 158, 11, 0.9);
+  background: rgba(255, 255, 255, 0.24);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  font-size: 10px;
+}
+.verified-pill {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(16, 185, 129, 0.85);
   color: #fff;
   font-size: 10px;
 }

@@ -299,7 +299,7 @@ function onPickerConfirm(payload: { selectedValues?: Array<string | number> }) {
           <span>均值 {{ item.mean }}</span>
           <span>波动 ±{{ item.sigma }}</span>
           <span v-if="item.lowData" class="badge-unverified">数据少</span>
-          <span v-if="item.latestLine.confidence === 'unverified'" class="badge-unverified">待核实</span>
+          <span v-if="item.latestLine.confidence === 'unverified'" class="badge-unverified">参考值</span>
         </div>
       </div>
     </div>

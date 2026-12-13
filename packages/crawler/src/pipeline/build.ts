@@ -66,9 +66,18 @@ export async function buildDistData(input: BuildOutputInput): Promise<{
     bySchool.set(line.schoolId, arr);
   }
 
+  const scoresAllObj: Record<string, ScoreLine[]> = {};
   for (const [schoolId, lines] of bySchool.entries()) {
+    scoresAllObj[schoolId] = lines;
     filePayloads.set(`scores/${schoolId}.json`, JSON.stringify(lines, null, 2));
   }
+
+  // Write aggregated scores-all.json for fast 1-request snapshot startup (excluded from manifest.files so incremental per-school CDN sync remains granular)
+  await writeFile(
+    join(input.outDir, 'scores-all.json'),
+    JSON.stringify(scoresAllObj),
+    'utf-8'
+  );
 
   const filesMeta: Record<string, ManifestFileEntry> = {};
   for (const [relPath, content] of filePayloads.entries()) {
