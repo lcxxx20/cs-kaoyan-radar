@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "2026.12.13-1",
-  "generatedAt": "2026-12-13T07:47:26.074Z",
+  "datasetVersion": "2026.12.13-2",
+  "generatedAt": "2026-12-13T07:52:04.659Z",
   "files": {
     "schools.json": {
       "sha256": "5c19741af8f9e8bec480d037aa98aeb08247b3f21a0bac54f78227048ca69f51",
       "size": 93918
     },
     "national-lines.json": {
-      "sha256": "fb95ddee61d05f9c774532d8eb1397c066067553d1b15e7856306e9808f1c245",
+      "sha256": "68f37c7806139fa789fc5d560903c2321652d7507f5924bbfd1928c95ed57ed8",
       "size": 11654
     },
     "tiaoji.json": {
-      "sha256": "333d95d042bd8f67e9020967b0ca06520d47f09c6f1b3af0aab1ef8b003c7961",
+      "sha256": "c8aa41e05913ff777198802b373f33d6d8856efee5e0db032bced76126904742",
       "size": 1761
     },
     "timeline.json": {
@@ -48,7 +48,7 @@
       "size": 2
     },
     "scores/nju.json": {
-      "sha256": "584280d8b380d9b84f3915aa49ceebefefff401d08614412f9e841462862e41c",
+      "sha256": "5aac7a49db4a6fbb56ca4375b617a378126364901147ee8f271105a43c5693d7",
       "size": 912
     },
     "scores/hust.json": {
@@ -56,7 +56,7 @@
       "size": 2
     },
     "scores/uestc.json": {
-      "sha256": "4cf104069ef355d21954e398b4a7bf5ac55cf8934fa09780c21bb32aae76379c",
+      "sha256": "7ff5a22b051e641ecf66eb0b81b683fbb36d8b2fa2e88973d20c38a53ee62682",
       "size": 13870
     },
     "scores/bit.json": {
@@ -1118,28 +1118,28 @@
       "sourceId": "bit",
       "schoolId": "bit",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:45:03.676Z",
+      "lastSuccessAt": "2026-12-13T07:49:42.651Z",
       "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
     },
     {
       "sourceId": "bnu",
       "schoolId": "bnu",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:45:22.987Z",
+      "lastSuccessAt": "2026-12-13T07:50:03.792Z",
       "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条，含纯图片公告 1 条(manual-needed)"
     },
     {
       "sourceId": "buaa",
       "schoolId": "buaa",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:45:06.883Z",
+      "lastSuccessAt": "2026-12-13T07:49:44.047Z",
       "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
     },
     {
       "sourceId": "cau",
       "schoolId": "cau",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:45:18.230Z",
+      "lastSuccessAt": "2026-12-13T07:49:57.216Z",
       "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条，含纯图片公告 1 条(manual-needed)"
     },
     {
@@ -1160,22 +1160,22 @@
       "sourceId": "dlut",
       "schoolId": "dlut",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:46:09.754Z",
-      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条，含纯图片公告 1 条(manual-needed)"
+      "lastSuccessAt": "2026-12-13T07:51:10.807Z",
+      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条"
     },
     {
       "sourceId": "fudan",
       "schoolId": "fudan",
-      "status": "failed",
-      "lastSuccessAt": null,
-      "message": "fetch failed"
+      "status": "ok",
+      "lastSuccessAt": "2026-12-13T07:49:07.870Z",
+      "message": "公告链接 1 条，解析分数线 0 条，调剂公告 6 条，含纯图片公告 1 条(manual-needed)"
     },
     {
       "sourceId": "hit",
       "schoolId": "hit",
-      "status": "failed",
-      "lastSuccessAt": null,
-      "message": "fetch failed"
+      "status": "ok",
+      "lastSuccessAt": "2026-12-13T07:49:46.175Z",
+      "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
     },
     {
       "sourceId": "hnu",
@@ -1195,7 +1195,7 @@
       "sourceId": "jlu",
       "schoolId": "jlu",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:46:51.138Z",
+      "lastSuccessAt": "2026-12-13T07:51:23.583Z",
       "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条"
     },
     {
@@ -1209,28 +1209,28 @@
       "sourceId": "nankai",
       "schoolId": "nankai",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:45:31.477Z",
+      "lastSuccessAt": "2026-12-13T07:50:11.346Z",
       "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条，含纯图片公告 1 条(manual-needed)"
     },
     {
       "sourceId": "national-chsi",
       "schoolId": "national",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:44:23.857Z",
+      "lastSuccessAt": "2026-12-13T07:49:15.843Z",
       "message": "成功解析 24 条国家线（覆盖 6 年）"
     },
     {
       "sourceId": "neu",
       "schoolId": "neu",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:46:27.494Z",
+      "lastSuccessAt": "2026-12-13T07:51:17.105Z",
       "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条"
     },
     {
       "sourceId": "nju",
       "schoolId": "nju",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:44:08.876Z",
+      "lastSuccessAt": "2026-12-13T07:49:07.869Z",
       "message": "公告链接 6 条，解析分数线 2 条，调剂公告 0 条，含纯图片公告 4 条(manual-needed)"
     },
     {
@@ -1244,22 +1244,22 @@
       "sourceId": "pku",
       "schoolId": "pku",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:44:35.533Z",
+      "lastSuccessAt": "2026-12-13T07:49:15.981Z",
       "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
     },
     {
       "sourceId": "ruc",
       "schoolId": "ruc",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:45:16.119Z",
+      "lastSuccessAt": "2026-12-13T07:49:52.116Z",
       "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条，含纯图片公告 1 条(manual-needed)"
     },
     {
       "sourceId": "scu",
       "schoolId": "scu",
-      "status": "failed",
-      "lastSuccessAt": null,
-      "message": "fetch failed"
+      "status": "ok",
+      "lastSuccessAt": "2026-12-13T07:49:13.856Z",
+      "message": "公告链接 0 条，解析分数线 0 条，调剂公告 0 条"
     },
     {
       "sourceId": "scut",
@@ -1278,9 +1278,9 @@
     {
       "sourceId": "seu",
       "schoolId": "seu",
-      "status": "failed",
-      "lastSuccessAt": null,
-      "message": "fetch failed"
+      "status": "ok",
+      "lastSuccessAt": "2026-12-13T07:49:39.062Z",
+      "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
     },
     {
       "sourceId": "sjtu",
@@ -1300,35 +1300,35 @@
       "sourceId": "tju",
       "schoolId": "tju",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:45:51.525Z",
-      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条，含纯图片公告 1 条(manual-needed)"
+      "lastSuccessAt": "2026-12-13T07:51:04.541Z",
+      "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条"
     },
     {
       "sourceId": "tongji",
       "schoolId": "tongji",
-      "status": "failed",
-      "lastSuccessAt": null,
-      "message": "fetch failed"
+      "status": "ok",
+      "lastSuccessAt": "2026-12-13T07:49:42.451Z",
+      "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
     },
     {
       "sourceId": "tsinghua",
       "schoolId": "tsinghua",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:44:45.397Z",
+      "lastSuccessAt": "2026-12-13T07:49:20.891Z",
       "message": "公告链接 2 条，解析分数线 0 条，调剂公告 1 条，含纯图片公告 1 条(manual-needed)"
     },
     {
       "sourceId": "uestc",
       "schoolId": "uestc",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:44:08.875Z",
+      "lastSuccessAt": "2026-12-13T07:49:07.866Z",
       "message": "公告链接 11 条，解析分数线 141 条，调剂公告 0 条"
     },
     {
       "sourceId": "ustc",
       "schoolId": "ustc",
       "status": "ok",
-      "lastSuccessAt": "2026-12-13T07:44:29.666Z",
+      "lastSuccessAt": "2026-12-13T07:49:15.843Z",
       "message": "公告链接 1 条，解析分数线 0 条，调剂公告 0 条，含纯图片公告 1 条(manual-needed)"
     },
     {
@@ -1336,7 +1336,7 @@
       "schoolId": "whu",
       "status": "failed",
       "lastSuccessAt": null,
-      "message": "fetch failed"
+      "message": "HTTP 403 for https://gs.whu.edu.cn/"
     },
     {
       "sourceId": "xjtu",
