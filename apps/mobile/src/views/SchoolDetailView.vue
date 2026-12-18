@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import {
+  effectiveExamConfidence,
   effectiveExamType,
+  getSchoolMajorSnapshots,
   pairDegreeLines,
   schoolLevel,
   type ScoreLine,
@@ -25,6 +27,8 @@ const lines = computed(() =>
 );
 
 const degreeTab = ref<'all' | 'academic' | 'professional'>('all');
+const selectedMajorFilter = ref<string>('ALL');
+const showAllLines = ref(false);
 const showNoteDialog = ref(false);
 const noteDraft = ref('');
 const showContribute = ref(false);
@@ -42,23 +46,56 @@ const headerGradient = computed(() => {
 });
 
 const examStatus = computed(() => {
-  if (!school.value) return { label: '未知', isUnverified: false };
+  if (!school.value) return { label: '未知', confidence: 'unverified' as const, isUnknown: true };
   const t = effectiveExamType(school.value, lines.value);
-  const label = t === '408' ? '统考 408' : t === '自命题' ? '学校自命题' : '科目待确认';
-  const fromLine = lines.value.some((l) => l.examType !== 'unknown');
-  const isUnverified = !fromLine && school.value.examConfidence === 'unverified';
-  return { label, isUnverified };
+  const conf = effectiveExamConfidence(school.value, lines.value);
+  const label = t === '408' ? '统考 408' : t === '自命题' ? '院校自命题' : '科目待查招生目录';
+  return { label, confidence: conf, isUnknown: t === 'unknown' };
 });
 
 const pairedDegrees = computed(() => pairDegreeLines(lines.value));
+const majorSnapshots = computed(() => getSchoolMajorSnapshots(lines.value));
+const maxSnapshotScore = computed(() =>
+  majorSnapshots.value.length > 0 ? Math.max(...majorSnapshots.value.map((s) => s.total)) : 400
+);
+const minSnapshotScore = computed(() =>
+  majorSnapshots.value.length > 0 ? Math.min(...majorSnapshots.value.map((s) => s.total)) : 260
+);
+
+const availableMajors = computed(() => {
+  const map = new Map<string, string>();
+  for (const l of lines.value) {
+    if (!map.has(l.majorCode)) map.set(l.majorCode, l.majorName);
+  }
+  return Array.from(map.entries()).map(([code, name]) => ({ code, name }));
+});
 
 const hasAcademic = computed(() => lines.value.some((l) => l.degreeType === 'academic'));
 const hasProfessional = computed(() => lines.value.some((l) => l.degreeType === 'professional'));
 
 const filteredLines = computed(() => {
-  if (degreeTab.value === 'all') return lines.value;
-  return lines.value.filter((l) => l.degreeType === degreeTab.value);
+  return lines.value.filter((l) => {
+    if (degreeTab.value !== 'all' && l.degreeType !== degreeTab.value) return false;
+    if (selectedMajorFilter.value !== 'ALL' && l.majorCode !== selectedMajorFilter.value) return false;
+    return true;
+  });
 });
+
+const displayedLines = computed(() =>
+  showAllLines.value ? filteredLines.value : filteredLines.value.slice(0, 12)
+);
+
+function selectMajorFromSnapshot(code: string) {
+  selectedMajorFilter.value = selectedMajorFilter.value === code ? 'ALL' : code;
+  degreeTab.value = 'all';
+  showAllLines.value = true;
+}
+
+function snapBarWidth(total: number): string {
+  const span = Math.max(20, maxSnapshotScore.value - minSnapshotScore.value + 16);
+  const pct = 38 + ((total - minSnapshotScore.value) / span) * 62;
+  return `${Math.min(100, Math.max(32, Math.round(pct)))}%`;
+}
 
 const years = computed(() =>
   Array.from(new Set(filteredLines.value.map((l) => l.year))).sort((a, b) => a - b)
@@ -124,7 +161,7 @@ function openContribute(line: ScoreLine | null = null) {
   showContribute.value = true;
 }
 
-const admissionRows = computed(() => lines.value.filter((l) => l.admission));
+const admissionRows = computed(() => filteredLines.value.filter((l) => l.admission).slice(0, 12));
 </script>
 
 <template>
@@ -145,7 +182,7 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
         </div>
         <div class="chip-row">
           <span v-for="t in school.tags" :key="t" class="chip-on-grad">{{ t }}</span>
-          <span v-if="school.tags.length === 0" class="chip-on-grad">公办一本</span>
+          <span v-if="school.tags.length === 0" class="chip-on-grad">公办本科</span>
           <span v-for="lbl in (school.labels ?? [])" :key="lbl" class="chip-on-grad">{{ lbl }}</span>
           <span v-if="school.schoolType" class="chip-on-grad">{{ school.schoolType }}</span>
           <span v-if="school.selfLine" class="chip-on-grad">34所自划线</span>
@@ -168,13 +205,52 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
       <div class="surface-card section-card exam-card">
         <div class="exam-top">
           <div>
-            <div class="exam-lbl">专业课考试科目</div>
+            <div class="exam-lbl">计算机类初试专业课科目</div>
             <div class="exam-val">{{ examStatus.label }}</div>
           </div>
-          <span v-if="examStatus.isUnverified" class="badge-unverified">参考值</span>
+          <span v-if="examStatus.confidence === 'official-parsed'" class="verified-pill-detail">官网实测</span>
+          <span v-else-if="examStatus.confidence === 'official-manual'" class="verified-pill-detail">已核实目录</span>
+          <span v-else class="badge-unverified">待查招生目录</span>
         </div>
         <div v-if="school.examNote" class="exam-note">{{ school.examNote }}</div>
         <div v-else class="exam-note muted">以该校最新硕士研究生招生专业目录为准</div>
+        <div class="exam-foot">
+          <a class="src-link" @click="openExternalUrl(school.gradSchoolUrl)">前往研招官网核对目录 ↗</a>
+          <a class="src-link" @click="openContribute(null)">科目有变动？一键反馈</a>
+        </div>
+      </div>
+
+      <!-- Cross-Major Comparison Card inside this school -->
+      <div v-if="majorSnapshots.length > 1" class="surface-card section-card">
+        <div class="card-title">同校热门专业横向分差对比（点击筛选）</div>
+        <div class="snap-list">
+          <div
+            v-for="snap in majorSnapshots"
+            :key="`${snap.majorCode}-${snap.line.degreeType}`"
+            class="snap-row"
+            :class="{ active: selectedMajorFilter === snap.majorCode }"
+            @click="selectMajorFromSnapshot(snap.majorCode)"
+          >
+            <div class="snap-head">
+              <span class="snap-name">
+                {{ snap.majorCode }} {{ snap.majorName }}
+                <span class="snap-cat">{{ snap.category === 'ee' ? '泛工科·自命题' : snap.line.degreeType === 'academic' ? '学硕' : '专硕' }}</span>
+              </span>
+              <span class="snap-score">
+                {{ snap.total }}分
+                <em v-if="snap.diffFromMin > 0" class="snap-diff">+{{ snap.diffFromMin }}</em>
+                <em v-else class="snap-min">本校最低</em>
+              </span>
+            </div>
+            <div class="snap-track">
+              <div
+                class="snap-bar"
+                :class="{ ee: snap.category === 'ee' }"
+                :style="{ width: snapBarWidth(snap.total) }"
+              />
+            </div>
+          </div>
+        </div>
       </div>
 
       <div v-if="store.getFavoriteNote(school.id)" class="surface-card note-box">
@@ -225,6 +301,25 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
           <van-tab title="专硕" name="professional" />
         </van-tabs>
 
+        <div v-if="availableMajors.length > 1" class="major-filter-row">
+          <button
+            class="glass-chip"
+            :class="{ active: selectedMajorFilter === 'ALL' }"
+            @click="selectedMajorFilter = 'ALL'"
+          >
+            全部专业 ({{ lines.length }})
+          </button>
+          <button
+            v-for="m in availableMajors"
+            :key="m.code"
+            class="glass-chip"
+            :class="{ active: selectedMajorFilter === m.code }"
+            @click="selectedMajorFilter = m.code"
+          >
+            {{ m.name }}
+          </button>
+        </div>
+
         <EmptyIllustration
           v-if="lines.length === 0"
           type="box"
@@ -250,7 +345,7 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
         />
 
         <div v-else class="line-list">
-          <div v-for="(l, idx) in filteredLines" :key="idx" class="line-item">
+          <div v-for="(l, idx) in displayedLines" :key="idx" class="line-item">
             <div class="line-top">
               <div class="line-major">
                 <span class="yr-badge">{{ l.year }}</span>
@@ -261,7 +356,7 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
             <div class="line-meta">
               <span>{{ l.degreeType === 'academic' ? '学硕' : '专硕' }}</span>
               <span>·</span>
-              <span>{{ l.examType === 'unknown' ? '科目待确认' : l.examType }}</span>
+              <span>{{ l.examType === 'unknown' ? '科目待查目录' : l.examType }}</span>
               <span>·</span>
               <span>单科: {{ l.politics ?? '-' }} / {{ l.foreign ?? '-' }} / {{ l.subject1 ?? '-' }} / {{ l.subject2 ?? '-' }}</span>
             </div>
@@ -274,6 +369,18 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
               </div>
             </div>
           </div>
+
+          <van-button
+            v-if="!showAllLines && filteredLines.length > 12"
+            block
+            round
+            plain
+            size="small"
+            type="primary"
+            @click="showAllLines = true"
+          >
+            展开全部 {{ filteredLines.length }} 条历年分数线
+          </van-button>
         </div>
       </div>
 
@@ -394,6 +501,101 @@ const admissionRows = computed(() => lines.value.filter((l) => l.admission));
 }
 .exam-note.muted {
   color: var(--text-muted);
+}
+.exam-foot {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border-glass);
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+.verified-pill-detail {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.16);
+  color: #10b981;
+  font-size: 11px;
+  font-weight: 700;
+}
+.snap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.snap-row {
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: var(--bg-glass-chip);
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.snap-row.active {
+  border-color: var(--accent-primary);
+}
+.snap-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+.snap-name {
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.snap-cat {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: rgba(124, 58, 237, 0.1);
+}
+.snap-score {
+  font-weight: 900;
+  color: var(--accent-primary);
+  white-space: nowrap;
+}
+.snap-diff {
+  font-style: normal;
+  font-size: 10px;
+  color: #ec4899;
+  margin-left: 4px;
+}
+.snap-min {
+  font-style: normal;
+  font-size: 10px;
+  color: #10b981;
+  margin-left: 4px;
+}
+.snap-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.22);
+  overflow: hidden;
+  margin-top: 6px;
+}
+.snap-bar {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--grad-985);
+}
+.snap-bar.ee {
+  background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+}
+.major-filter-row {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin-bottom: 10px;
+}
+.major-filter-row::-webkit-scrollbar {
+  display: none;
 }
 .note-label {
   font-size: 12px;

@@ -1,13 +1,21 @@
 <script setup lang="ts">
-import { recommendSchools, type RecommendItem, type School, type ScoreLine } from '@cs-kaoyan-radar/shared';
+import {
+  HOT_MAJORS,
+  matchMajorCode,
+  recommendSchools,
+  type RecommendItem,
+  type School,
+  type ScoreLine,
+} from '@cs-kaoyan-radar/shared';
 import { computed, ref, watch } from 'vue';
-import { useRouter } from 'vue-router';
+import { useRoute, useRouter } from 'vue-router';
 import EmptyIllustration from '@/components/EmptyIllustration.vue';
 import GapRadarChart, { type RadarScoreTuple } from '@/components/GapRadarChart.vue';
 import { useRadarStore } from '@/stores/radar';
 
 const store = useRadarStore();
 const router = useRouter();
+const route = useRoute();
 
 const totalScore = ref(store.myScores.total);
 const politicsScore = ref<string>(store.myScores.politics);
@@ -17,7 +25,19 @@ const subject2Score = ref<string>(store.myScores.subject2);
 const region = ref<'ALL' | 'A' | 'B'>('ALL');
 const degreeType = ref<'ALL' | 'academic' | 'professional'>('ALL');
 const examType = ref<'ALL' | '408' | '自命题'>('ALL');
+const majorCode = ref<string>(
+  typeof route.query.major === 'string' && route.query.major ? route.query.major : 'ALL'
+);
 const activeTier = ref<'rush' | 'steady' | 'safe'>('steady');
+
+watch(
+  () => route.query.major,
+  (val) => {
+    if (typeof val === 'string' && val) {
+      majorCode.value = val;
+    }
+  }
+);
 
 const showTargetPicker = ref(false);
 const selectedTargetId = ref<string>('');
@@ -63,6 +83,7 @@ const result = computed(() =>
       region: region.value,
       degreeType: degreeType.value,
       examType: examType.value,
+      majorCode: majorCode.value,
     },
     store.schools,
     store.allSchoolScoreLines,
@@ -131,7 +152,9 @@ const targetLineInfo = computed(() => {
   const sch = targetSchool.value;
   if (!sch) return null;
   const rawLines = (store.scoresBySchool[sch.id] ?? []).filter(
-    (l) => degreeType.value === 'ALL' || l.degreeType === degreeType.value
+    (l) =>
+      (degreeType.value === 'ALL' || l.degreeType === degreeType.value) &&
+      (majorCode.value === 'ALL' || matchMajorCode(l.majorCode, majorCode.value))
   );
   const nat = findLatestNational(sch.region, degreeType.value);
 
@@ -255,6 +278,25 @@ function onPickerConfirm(payload: { selectedValues?: Array<string | number> }) {
           @click="examType = ex"
         >
           {{ ex === 'ALL' ? '科目不限' : ex }}
+        </button>
+      </div>
+
+      <div class="major-pref-row">
+        <button
+          class="chip-on-grad"
+          :class="{ 'chip-selected': majorCode === 'ALL' }"
+          @click="majorCode = 'ALL'"
+        >
+          全部专业
+        </button>
+        <button
+          v-for="m in HOT_MAJORS"
+          :key="m.code"
+          class="chip-on-grad"
+          :class="{ 'chip-selected': majorCode === m.code }"
+          @click="majorCode = m.code"
+        >
+          {{ m.shortName }}
         </button>
       </div>
     </div>
@@ -407,6 +449,20 @@ function onPickerConfirm(payload: { selectedValues?: Array<string | number> }) {
 }
 .mini-input::placeholder {
   color: rgba(255, 255, 255, 0.72);
+}
+.major-pref-row {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin-top: 8px;
+  padding-bottom: 2px;
+}
+.major-pref-row::-webkit-scrollbar {
+  display: none;
+}
+.major-pref-row .chip-on-grad {
+  flex-shrink: 0;
 }
 .pref-row {
   display: flex;

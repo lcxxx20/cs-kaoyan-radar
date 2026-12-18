@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import {
   effectiveExamType,
+  getHotMajorByCode,
+  HOT_MAJORS,
+  matchMajorCode,
   type SchoolType,
 } from '@cs-kaoyan-radar/shared';
 import { pinyin } from 'pinyin-pro';
@@ -20,19 +23,23 @@ const query = ref('');
 const searchFocused = ref(false);
 const regionFilter = ref<'ALL' | 'A' | 'B'>('ALL');
 const tagFilter = ref<
-  'ALL' | '985' | '211' | '双一流' | '自划线' | '省重点' | '行业特色' | '普通一本'
+  'ALL' | '985' | '211' | '双一流' | '自划线' | '省重点' | '行业特色' | '公办双非'
 >('ALL');
 const provinceFilter = ref<string>(
   typeof route.query.province === 'string' && route.query.province ? route.query.province : 'ALL'
 );
+const majorFilter = ref<string>(
+  typeof route.query.major === 'string' && route.query.major ? route.query.major : 'ALL'
+);
 const typeFilter = ref<'ALL' | SchoolType>('ALL');
 const degreeFilter = ref<'ALL' | 'academic' | 'professional'>('ALL');
-const examFilter = ref<'ALL' | '408' | '自命题'>('ALL');
+const examFilter = ref<'ALL' | '408' | '自命题' | 'unknown'>('ALL');
 const ratingFilter = ref<
   'ALL' | 'A+' | 'A' | 'A-' | 'B+' | 'B' | 'B-' | 'C+及以上' | '无评级'
 >('ALL');
 
 const showProvincePopup = ref(false);
+const showMajorPopup = ref(false);
 const showTypePopup = ref(false);
 const showRatingPopup = ref(false);
 
@@ -47,6 +54,21 @@ watch(
     }
   }
 );
+
+watch(
+  () => route.query.major,
+  (val) => {
+    if (typeof val === 'string' && val) {
+      majorFilter.value = val;
+    }
+  }
+);
+
+const activeMajorLabel = computed(() => {
+  if (majorFilter.value === 'ALL') return '热门专业 ▾';
+  const meta = getHotMajorByCode(majorFilter.value);
+  return `${meta?.shortName ?? majorFilter.value} ▾`;
+});
 
 const availableProvinces = computed(() => {
   const counts = new Map<string, number>();
@@ -105,7 +127,7 @@ const filteredSchools = computed(() => {
     else if (tagFilter.value === '省重点' && !s.labels?.includes('省重点')) return false;
     else if (tagFilter.value === '行业特色' && !s.labels?.includes('行业特色')) return false;
     else if (
-      tagFilter.value === '普通一本' &&
+      tagFilter.value === '公办双非' &&
       (s.tags.includes('985') || s.tags.includes('211') || s.tags.includes('双一流'))
     ) {
       return false;
@@ -125,6 +147,11 @@ const filteredSchools = computed(() => {
     }
 
     const lines = store.scoresBySchool[s.id] ?? [];
+    if (majorFilter.value !== 'ALL') {
+      if (!lines.some((l) => matchMajorCode(l.majorCode, majorFilter.value))) {
+        return false;
+      }
+    }
     if (degreeFilter.value !== 'ALL') {
       if (lines.length > 0 && !lines.some((l) => l.degreeType === degreeFilter.value)) {
         return false;
@@ -184,11 +211,12 @@ function resetFilters() {
   regionFilter.value = 'ALL';
   tagFilter.value = 'ALL';
   provinceFilter.value = 'ALL';
+  majorFilter.value = 'ALL';
   typeFilter.value = 'ALL';
   degreeFilter.value = 'ALL';
   examFilter.value = 'ALL';
   ratingFilter.value = 'ALL';
-  if (route.query.province) {
+  if (route.query.province || route.query.major) {
     router.replace({ path: '/schools' });
   }
 }
@@ -231,7 +259,7 @@ async function onToggleCompare(id: string) {
             '自划线',
             '省重点',
             '行业特色',
-            '普通一本',
+            '公办双非',
           ] as const)"
           :key="item"
           class="glass-chip"
@@ -243,6 +271,14 @@ async function onToggleCompare(id: string) {
       </div>
 
       <div class="filter-scroll">
+        <button
+          class="glass-chip"
+          :class="{ active: majorFilter !== 'ALL' }"
+          @click="showMajorPopup = true"
+        >
+          {{ activeMajorLabel }}
+        </button>
+
         <button
           class="glass-chip"
           :class="{ active: provinceFilter !== 'ALL' }"
@@ -268,13 +304,13 @@ async function onToggleCompare(id: string) {
         </button>
 
         <button
-          v-for="ex in (['ALL', '408', '自命题'] as const)"
+          v-for="ex in (['ALL', '408', '自命题', 'unknown'] as const)"
           :key="'ex-' + ex"
           class="glass-chip"
           :class="{ active: examFilter === ex }"
           @click="examFilter = ex"
         >
-          {{ ex === 'ALL' ? '科目不限' : ex }}
+          {{ ex === 'ALL' ? '科目不限' : ex === 'unknown' ? '待查目录' : ex }}
         </button>
 
         <button
@@ -342,6 +378,7 @@ async function onToggleCompare(id: string) {
       <button
         v-if="
           provinceFilter !== 'ALL' ||
+          majorFilter !== 'ALL' ||
           tagFilter !== 'ALL' ||
           typeFilter !== 'ALL' ||
           ratingFilter !== 'ALL' ||
@@ -380,6 +417,7 @@ async function onToggleCompare(id: string) {
           :key="s.id"
           :school="s"
           :lines="store.scoresBySchool[s.id] ?? []"
+          :preferred-major-code="majorFilter"
           :is-fav="store.isFavorite(s.id)"
           :in-compare="store.isInCompare(s.id)"
           @open="openSchool"
@@ -388,6 +426,29 @@ async function onToggleCompare(id: string) {
         />
       </div>
     </van-list>
+
+    <!-- Hot Major Picker Popup -->
+    <van-popup v-model:show="showMajorPopup" position="bottom" round :style="{ padding: '16px', maxHeight: '72vh', overflowY: 'auto' }">
+      <div class="pop-title">选择热门专业方向</div>
+      <div class="pop-grid">
+        <button
+          class="glass-chip"
+          :class="{ active: majorFilter === 'ALL' }"
+          @click="majorFilter = 'ALL'; showMajorPopup = false"
+        >
+          全部专业
+        </button>
+        <button
+          v-for="m in HOT_MAJORS"
+          :key="m.code"
+          class="glass-chip"
+          :class="{ active: majorFilter === m.code }"
+          @click="majorFilter = m.code; showMajorPopup = false"
+        >
+          {{ m.code }} {{ m.shortName }}
+        </button>
+      </div>
+    </van-popup>
 
     <!-- Province Picker Popup -->
     <van-popup v-model:show="showProvincePopup" position="bottom" round :style="{ padding: '16px', maxHeight: '72vh', overflowY: 'auto' }">

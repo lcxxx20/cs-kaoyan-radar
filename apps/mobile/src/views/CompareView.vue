@@ -61,7 +61,7 @@ function formatSchoolLevel(s: School): string {
 
 function formatExamType(s: School): string {
   const t = effectiveExamType(s, store.scoresBySchool[s.id] ?? []);
-  return t === 'unknown' ? '-' : t;
+  return t === 'unknown' ? '待查目录' : t;
 }
 
 async function exportImage() {

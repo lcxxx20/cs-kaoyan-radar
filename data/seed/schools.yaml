@@ -12,9 +12,9 @@
   selfLine: true
   website: https://www.tsinghua.edu.cn
   gradSchoolUrl: https://yz.tsinghua.edu.cn
-  exam408: false
-  examNote: 自命题 912 计算机专业基础综合（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408（2027年起计算机系/软件/网研全面由自命题 826/912 改考 408）
+  examConfidence: official-manual
 - id: pku
   name: 北京大学
   province: 北京
@@ -29,8 +29,8 @@
   website: https://www.pku.edu.cn
   gradSchoolUrl: https://admission.pku.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: zju
   name: 浙江大学
   province: 浙江
@@ -45,8 +45,8 @@
   website: https://www.zju.edu.cn
   gradSchoolUrl: https://www.grs.zju.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（软件学院等已全面统考 408）
+  examConfidence: official-manual
 - id: nudt
   name: 国防科技大学
   province: 湖南
@@ -60,9 +60,9 @@
   selfLine: false
   website: https://www.nudt.edu.cn
   gradSchoolUrl: https://yjszs.nudt.edu.cn
-  exam408: false
-  examNote: 自命题 861 计算机专业基础 / 408（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（核心计算机/网安方向全面采用 408）
+  examConfidence: official-manual
 - id: buaa
   name: 北京航空航天大学
   province: 北京
@@ -76,9 +76,9 @@
   selfLine: true
   website: https://www.buaa.edu.cn
   gradSchoolUrl: https://yzb.buaa.edu.cn
-  exam408: false
-  examNote: 自命题 961 计算机基础综合（部分学院 408）（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（2026年起由自命题 961 改考 408）
+  examConfidence: official-manual
 - id: hit
   name: 哈尔滨工业大学
   province: 黑龙江
@@ -92,9 +92,9 @@
   selfLine: true
   website: https://www.hit.edu.cn
   gradSchoolUrl: https://yzb.hit.edu.cn
-  exam408: false
-  examNote: 自命题 854 计算机基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（2025年起由自命题 854 改考 408）
+  examConfidence: official-manual
 - id: sjtu
   name: 上海交通大学
   province: 上海
@@ -109,8 +109,8 @@
   website: https://www.sjtu.edu.cn
   gradSchoolUrl: https://yzb.sjtu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: nju
   name: 南京大学
   province: 江苏
@@ -125,8 +125,8 @@
   website: https://www.nju.edu.cn
   gradSchoolUrl: https://yzb.nju.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（计算机/软件/智软等方向统考 408）
+  examConfidence: official-manual
 - id: hust
   name: 华中科技大学
   province: 湖北
@@ -141,8 +141,8 @@
   website: https://www.hust.edu.cn
   gradSchoolUrl: https://gszs.hust.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: uestc
   name: 电子科技大学
   province: 四川
@@ -156,9 +156,9 @@
   selfLine: true
   website: https://www.uestc.edu.cn
   gradSchoolUrl: https://yz.uestc.edu.cn
-  exam408: false
-  examNote: 自命题 820 计算机专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（2026年起由自命题 820 全面改考 408）
+  examConfidence: official-manual
 - id: bit
   name: 北京理工大学
   province: 北京
@@ -172,9 +172,9 @@
   selfLine: true
   website: https://www.bit.edu.cn
   gradSchoolUrl: https://grd.bit.edu.cn
-  exam408: false
-  examNote: 自命题 813 计算机专业基础 / 885 软件工程（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408（主干计算机/软件专硕方向已调整为 408，个别方向以目录为准）
+  examConfidence: official-manual
 - id: ruc
   name: 中国人民大学
   province: 北京
@@ -189,8 +189,8 @@
   website: https://www.ruc.edu.cn
   gradSchoolUrl: https://pgs.ruc.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: bnu
   name: 北京师范大学
   province: 北京
@@ -205,8 +205,8 @@
   website: https://www.bnu.edu.cn
   gradSchoolUrl: https://yz.bnu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: cau
   name: 中国农业大学
   province: 北京
@@ -221,8 +221,8 @@
   website: https://www.cau.edu.cn
   gradSchoolUrl: https://yz.cau.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: muc
   name: 中央民族大学
   province: 北京
@@ -237,8 +237,8 @@
   website: https://www.muc.edu.cn
   gradSchoolUrl: https://grs.muc.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: nankai
   name: 南开大学
   province: 天津
@@ -253,8 +253,8 @@
   website: https://www.nankai.edu.cn
   gradSchoolUrl: https://yzb.nankai.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（含软件学院改考 408）
+  examConfidence: official-manual
 - id: tju
   name: 天津大学
   province: 天津
@@ -269,8 +269,8 @@
   website: https://www.tju.edu.cn
   gradSchoolUrl: https://yzb.tju.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: dlut
   name: 大连理工大学
   province: 辽宁
@@ -285,8 +285,8 @@
   website: https://www.dlut.edu.cn
   gradSchoolUrl: https://gs.dlut.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: neu
   name: 东北大学
   province: 辽宁
@@ -300,9 +300,9 @@
   selfLine: true
   website: https://www.neu.edu.cn
   gradSchoolUrl: https://yz.neu.edu.cn
-  exam408: false
-  examNote: 自命题 842 数据结构与操作系统（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（2025年起由自命题 842 改考 408）
+  examConfidence: official-manual
 - id: jlu
   name: 吉林大学
   province: 吉林
@@ -316,9 +316,9 @@
   selfLine: true
   website: https://www.jlu.edu.cn
   gradSchoolUrl: https://zsb.jlu.edu.cn
-  exam408: false
-  examNote: 自命题 966 / 967 数据结构与高级语言（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（2026年起由自命题 966/967 改考 408）
+  examConfidence: official-manual
 - id: fudan
   name: 复旦大学
   province: 上海
@@ -333,8 +333,8 @@
   website: https://www.fudan.edu.cn
   gradSchoolUrl: https://gsao.fudan.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: tongji
   name: 同济大学
   province: 上海
@@ -349,8 +349,8 @@
   website: https://www.tongji.edu.cn
   gradSchoolUrl: https://yz.tongji.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: ecnu
   name: 华东师范大学
   province: 上海
@@ -365,8 +365,8 @@
   website: https://www.ecnu.edu.cn
   gradSchoolUrl: https://yjszs.ecnu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: seu
   name: 东南大学
   province: 江苏
@@ -380,9 +380,9 @@
   selfLine: true
   website: https://www.seu.edu.cn
   gradSchoolUrl: https://yzb.seu.edu.cn
-  exam408: false
-  examNote: 自命题 935 计算机专业基础（部分 408）（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（已由原自命题 935 整体变更为 408）
+  examConfidence: official-manual
 - id: ustc
   name: 中国科学技术大学
   province: 安徽
@@ -397,8 +397,8 @@
   website: https://www.ustc.edu.cn
   gradSchoolUrl: https://yz.ustc.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: xmu
   name: 厦门大学
   province: 福建
@@ -413,8 +413,8 @@
   website: https://www.xmu.edu.cn
   gradSchoolUrl: https://zs.xmu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: sdu
   name: 山东大学
   province: 山东
@@ -429,8 +429,8 @@
   website: https://www.sdu.edu.cn
   gradSchoolUrl: https://www.yz.sdu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: ouc
   name: 中国海洋大学
   province: 山东
@@ -445,8 +445,8 @@
   website: https://www.ouc.edu.cn
   gradSchoolUrl: https://yz.ouc.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: whu
   name: 武汉大学
   province: 湖北
@@ -461,8 +461,8 @@
   website: https://www.whu.edu.cn
   gradSchoolUrl: https://gs.whu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: hnu
   name: 湖南大学
   province: 湖南
@@ -477,8 +477,8 @@
   website: https://www.hnu.edu.cn
   gradSchoolUrl: https://gra.hnu.edu.cn
   exam408: true
-  examNote: 统考 408 / 自命题 866（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（部分方向以当年目录为准）
+  examConfidence: official-manual
 - id: csu
   name: 中南大学
   province: 湖南
@@ -493,8 +493,8 @@
   website: https://www.csu.edu.cn
   gradSchoolUrl: https://gra.csu.edu.cn
   exam408: true
-  examNote: 统考 408（部分专硕 943）（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（已由原自命题调整为统考 408）
+  examConfidence: official-manual
 - id: sysu
   name: 中山大学
   province: 广东
@@ -509,8 +509,8 @@
   website: https://www.sysu.edu.cn
   gradSchoolUrl: https://graduate.sysu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: scut
   name: 华南理工大学
   province: 广东
@@ -525,8 +525,8 @@
   website: https://www.scut.edu.cn
   gradSchoolUrl: https://yz.scut.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: scu
   name: 四川大学
   province: 四川
@@ -541,8 +541,8 @@
   website: https://www.scu.edu.cn
   gradSchoolUrl: https://yz.scu.edu.cn
   exam408: true
-  examNote: 统考 408（部分方向自命题 874）（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（已由原自命题 874 变更为 408）
+  examConfidence: official-manual
 - id: cqu
   name: 重庆大学
   province: 重庆
@@ -557,8 +557,8 @@
   website: https://www.cqu.edu.cn
   gradSchoolUrl: https://yz.cqu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（计算机学院全面改考 408）
+  examConfidence: official-manual
 - id: xjtu
   name: 西安交通大学
   province: 陕西
@@ -573,8 +573,8 @@
   website: https://www.xjtu.edu.cn
   gradSchoolUrl: https://yz.xjtu.edu.cn
   exam408: true
-  examNote: 统考 408（软件学院部分自命题）（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（部分软件/交叉方向以当年目录为准）
+  examConfidence: official-manual
 - id: nwpu
   name: 西北工业大学
   province: 陕西
@@ -589,8 +589,8 @@
   website: https://www.nwpu.edu.cn
   gradSchoolUrl: https://yzb.nwpu.edu.cn
   exam408: false
-  examNote: 自命题 801 计算机专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 自命题 801 计算机专业基础（大纲向统考靠拢，请核对当年目录是否调整）
+  examConfidence: official-manual
 - id: nwafu
   name: 西北农林科技大学
   province: 陕西
@@ -604,9 +604,9 @@
   selfLine: false
   website: https://www.nwafu.edu.cn
   gradSchoolUrl: https://yz.nwafu.edu.cn
-  exam408: false
-  examNote: 自命题 849 数据结构与操作系统（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（计算机/电子信息主干方向采用 408）
+  examConfidence: official-manual
 - id: lzu
   name: 兰州大学
   province: 甘肃
@@ -621,8 +621,8 @@
   website: https://www.lzu.edu.cn
   gradSchoolUrl: https://yz.lzu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: bupt
   name: 北京邮电大学
   province: 北京
@@ -636,8 +636,8 @@
   website: https://www.bupt.edu.cn
   gradSchoolUrl: https://yzb.bupt.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: xidian
   name: 西安电子科技大学
   province: 陕西
@@ -651,8 +651,8 @@
   website: https://www.xidian.edu.cn
   gradSchoolUrl: https://gr.xidian.edu.cn
   exam408: true
-  examNote: 统考 408（部分院系自命题 833）（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（部分院系方向仍设自命题，以当年目录为准）
+  examConfidence: official-manual
 - id: nuaa
   name: 南京航空航天大学
   province: 江苏
@@ -665,9 +665,9 @@
   selfLine: false
   website: https://www.nuaa.edu.cn
   gradSchoolUrl: https://www.graduate.nuaa.edu.cn
-  exam408: false
-  examNote: 自命题 829 计算机专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（2024年起由自命题 829 全面改考 408）
+  examConfidence: official-manual
 - id: njust
   name: 南京理工大学
   province: 江苏
@@ -680,9 +680,9 @@
   selfLine: false
   website: https://www.njust.edu.cn
   gradSchoolUrl: https://gs.njust.edu.cn
-  exam408: false
-  examNote: 自命题 818 计算机科学与技术专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（计算机类核心专业已纳入 408 统考）
+  examConfidence: official-manual
 - id: bjut
   name: 北京工业大学
   province: 北京
@@ -696,8 +696,8 @@
   website: https://www.bjut.edu.cn
   gradSchoolUrl: https://yanzhao.bjut.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: bjtu
   name: 北京交通大学
   province: 北京
@@ -711,8 +711,8 @@
   website: https://www.bjtu.edu.cn
   gradSchoolUrl: https://gs.bjtu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: ustb
   name: 北京科技大学
   province: 北京
@@ -726,8 +726,8 @@
   website: https://www.ustb.edu.cn
   gradSchoolUrl: https://yzxc.ustb.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: ncepu
   name: 华北电力大学
   province: 北京
@@ -740,9 +740,9 @@
   selfLine: false
   website: https://www.ncepu.edu.cn
   gradSchoolUrl: https://yjsy.ncepu.edu.cn
-  exam408: false
-  examNote: 自命题 843 数据结构（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（控计学院计算机/软工/AI 方向改考 408）
+  examConfidence: official-manual
 - id: sustech
   name: 南方科技大学
   province: 广东
@@ -755,8 +755,8 @@
   website: https://www.sustech.edu.cn
   gradSchoolUrl: https://gs.sustech.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: shanghaitech
   name: 上海科技大学
   province: 上海
@@ -769,8 +769,8 @@
   website: https://www.shanghaitech.edu.cn
   gradSchoolUrl: https://gadmission.shanghaitech.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: ucas
   name: 中国科学院大学
   province: 北京
@@ -783,8 +783,8 @@
   website: https://www.ucas.ac.cn
   gradSchoolUrl: https://admission.ucas.ac.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: suda
   name: 苏州大学
   province: 江苏
@@ -798,8 +798,8 @@
   website: https://www.suda.edu.cn
   gradSchoolUrl: https://yjs.suda.edu.cn
   exam408: true
-  examNote: 统考 408 / 自命题 872（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（部分方向以当年目录为准）
+  examConfidence: official-manual
 - id: hhu
   name: 河海大学
   province: 江苏
@@ -812,9 +812,9 @@
   selfLine: false
   website: https://www.hhu.edu.cn
   gradSchoolUrl: https://gs.hhu.edu.cn
-  exam408: false
-  examNote: 自命题 856 数据结构与操作系统（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（2025年起由自命题 838 改考 408）
+  examConfidence: official-manual
 - id: jiangnan
   name: 江南大学
   province: 江苏
@@ -827,9 +827,9 @@
   selfLine: false
   website: https://www.jiangnan.edu.cn
   gradSchoolUrl: https://yz.jiangnan.edu.cn
-  exam408: false
-  examNote: 自命题 851 算法与数据结构（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（人工智能与计算机学院已改考 408）
+  examConfidence: official-manual
 - id: njupt
   name: 南京邮电大学
   province: 江苏
@@ -841,9 +841,9 @@
   selfLine: false
   website: https://www.njupt.edu.cn
   gradSchoolUrl: https://yzb.njupt.edu.cn
-  exam408: false
-  examNote: 自命题 811 数据结构（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（2026年起由自命题 811 全面改考 408）
+  examConfidence: official-manual
 - id: nuist
   name: 南京信息工程大学
   province: 江苏
@@ -855,9 +855,9 @@
   selfLine: false
   website: https://www.nuist.edu.cn
   gradSchoolUrl: https://yjs.nuist.edu.cn
-  exam408: false
-  examNote: 自命题 816 数据结构（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（计算机/网安学院由 816 改考 408）
+  examConfidence: official-manual
 - id: whut
   name: 武汉理工大学
   province: 湖北
@@ -870,9 +870,9 @@
   selfLine: false
   website: https://www.whut.edu.cn
   gradSchoolUrl: https://gd.whut.edu.cn
-  exam408: false
-  examNote: 自命题 853 数据结构（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（计算机与人工智能学院核心方向采用 408）
+  examConfidence: official-manual
 - id: cug
   name: 中国地质大学（武汉）
   province: 湖北
@@ -885,8 +885,8 @@
   selfLine: false
   website: https://www.cug.edu.cn
   gradSchoolUrl: https://graduate.cug.edu.cn
-  exam408: false
-  examNote: 自命题 869 计算机专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hfut
   name: 合肥工业大学
@@ -900,9 +900,9 @@
   selfLine: false
   website: https://www.hfut.edu.cn
   gradSchoolUrl: https://yjszs.hfut.edu.cn
-  exam408: false
-  examNote: 自命题 850 数据结构与操作系统（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（2023年起由自命题 850 全面改考 408）
+  examConfidence: official-manual
 - id: ahu
   name: 安徽大学
   province: 安徽
@@ -916,8 +916,8 @@
   website: https://www.ahu.edu.cn
   gradSchoolUrl: https://yz.ahu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: fzu
   name: 福州大学
   province: 福建
@@ -931,8 +931,8 @@
   website: https://www.fzu.edu.cn
   gradSchoolUrl: https://yjsy.fzu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: jnu
   name: 暨南大学
   province: 广东
@@ -946,8 +946,8 @@
   website: https://www.jnu.edu.cn
   gradSchoolUrl: https://yz.jnu.edu.cn
   exam408: true
-  examNote: 统考 408 / 自命题 830（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（部分方向以当年目录为准）
+  examConfidence: official-manual
 - id: scnu
   name: 华南师范大学
   province: 广东
@@ -960,9 +960,9 @@
   selfLine: false
   website: https://www.scnu.edu.cn
   gradSchoolUrl: https://yz.scnu.edu.cn
-  exam408: false
-  examNote: 自命题 925 数据结构（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（计算机/软件工程主干方向采用 408）
+  examConfidence: official-manual
 - id: zzu
   name: 郑州大学
   province: 河南
@@ -976,8 +976,8 @@
   website: https://www.zzu.edu.cn
   gradSchoolUrl: https://gs.zzu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: ncu
   name: 南昌大学
   province: 江西
@@ -991,8 +991,8 @@
   website: https://www.ncu.edu.cn
   gradSchoolUrl: https://yjsy.ncu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: swjtu
   name: 西南交通大学
   province: 四川
@@ -1005,9 +1005,9 @@
   selfLine: false
   website: https://www.swjtu.edu.cn
   gradSchoolUrl: https://yz.swjtu.edu.cn
-  exam408: false
-  examNote: 自命题 844 计算机专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（2026年起计科/软工/AI 等全面改考 408）
+  examConfidence: official-manual
 - id: swu
   name: 西南大学
   province: 重庆
@@ -1021,8 +1021,8 @@
   website: https://www.swu.edu.cn
   gradSchoolUrl: https://yz.swu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: nwu
   name: 西北大学
   province: 陕西
@@ -1036,8 +1036,8 @@
   website: https://www.nwu.edu.cn
   gradSchoolUrl: https://yzb.nwu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: chd
   name: 长安大学
   province: 陕西
@@ -1050,9 +1050,9 @@
   selfLine: false
   website: https://www.chd.edu.cn
   gradSchoolUrl: https://yzb.chd.edu.cn
-  exam408: false
-  examNote: 自命题 846 数据结构（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（2026年起由自命题 846 全面改考 408）
+  examConfidence: official-manual
 - id: hrbeu
   name: 哈尔滨工程大学
   province: 黑龙江
@@ -1065,8 +1065,8 @@
   selfLine: false
   website: https://www.hrbeu.edu.cn
   gradSchoolUrl: https://yzb.hrbeu.edu.cn
-  exam408: false
-  examNote: 自命题 817 数据结构与操作系统（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: dhu
   name: 东华大学
@@ -1080,9 +1080,9 @@
   selfLine: false
   website: https://www.dhu.edu.cn
   gradSchoolUrl: https://yjszs.dhu.edu.cn
-  exam408: false
-  examNote: 自命题 854 计算机及软件工程专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（计算机学院已调整为 408 统考）
+  examConfidence: official-manual
 - id: shu
   name: 上海大学
   province: 上海
@@ -1096,8 +1096,8 @@
   website: https://www.shu.edu.cn
   gradSchoolUrl: https://yjszs.shu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: tyut
   name: 太原理工大学
   province: 山西
@@ -1110,9 +1110,9 @@
   selfLine: false
   website: https://www.tyut.edu.cn
   gradSchoolUrl: https://yz.tyut.edu.cn
-  exam408: false
-  examNote: 自命题 854 数据结构与操作系统（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（计算机学院采用 408，软件学院部分自命题）
+  examConfidence: official-manual
 - id: hebut
   name: 河北工业大学
   province: 天津
@@ -1125,9 +1125,9 @@
   selfLine: false
   website: https://www.hebut.edu.cn
   gradSchoolUrl: https://yjs.hebut.edu.cn
-  exam408: false
-  examNote: 自命题 860 数据结构与程序设计（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（人工智能与数据科学学院已改考 408）
+  examConfidence: official-manual
 - id: ynu
   name: 云南大学
   province: 云南
@@ -1141,8 +1141,8 @@
   website: https://www.ynu.edu.cn
   gradSchoolUrl: https://www.grs.ynu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: gzu
   name: 贵州大学
   province: 贵州
@@ -1156,8 +1156,8 @@
   website: https://www.gzu.edu.cn
   gradSchoolUrl: https://gs.gzu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: gxu
   name: 广西大学
   province: 广西
@@ -1171,8 +1171,8 @@
   website: https://www.gxu.edu.cn
   gradSchoolUrl: https://yjsc.gxu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: imu
   name: 内蒙古大学
   province: 内蒙古
@@ -1185,9 +1185,9 @@
   selfLine: false
   website: https://www.imu.edu.cn
   gradSchoolUrl: https://gs.imu.edu.cn
-  exam408: false
-  examNote: 自命题 892 数据结构与程序设计（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（计算机学院由原自命题 892 改考 408）
+  examConfidence: official-manual
 - id: xju
   name: 新疆大学
   province: 新疆
@@ -1200,8 +1200,8 @@
   selfLine: false
   website: https://www.xju.edu.cn
   gradSchoolUrl: https://gs.xju.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: nxu
   name: 宁夏大学
@@ -1216,8 +1216,8 @@
   website: https://www.nxu.edu.cn
   gradSchoolUrl: https://grad.nxu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: qhu
   name: 青海大学
   province: 青海
@@ -1231,12 +1231,12 @@
   website: https://www.qhu.edu.cn
   gradSchoolUrl: https://yjs.qhu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 
-# 公办一本及补充 211/双一流院校（含计算机类硕士点）
+# 公办一本、补充双一流及下沉公办本科硕士点高校（按省份分组，共260所）
 
-# --- 北京 (14所) ---
+# --- 北京 (18所) ---
 - id: bfu
   name: 北京林业大学
   province: 北京
@@ -1253,8 +1253,8 @@
     - 行业特色
   website: https://www.bjfu.edu.cn
   gradSchoolUrl: https://graduate.bjfu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: buct
   name: 北京化工大学
@@ -1272,8 +1272,8 @@
     - 行业特色
   website: https://www.buct.edu.cn
   gradSchoolUrl: https://graduate.buct.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cufe
   name: 中央财经大学
@@ -1291,8 +1291,8 @@
     - 行业特色
   website: https://www.cufe.edu.cn
   gradSchoolUrl: https://gs.cufe.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: uibe
   name: 对外经济贸易大学
@@ -1310,8 +1310,8 @@
     - 行业特色
   website: https://www.uibe.edu.cn
   gradSchoolUrl: https://www.uibe.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cuc
   name: 中国传媒大学
@@ -1329,9 +1329,9 @@
     - 行业特色
   website: https://www.cuc.edu.cn
   gradSchoolUrl: https://yz.cuc.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（计算机与网络空间安全学院采用 408）
+  examConfidence: official-manual
 - id: cupl
   name: 中国政法大学
   province: 北京
@@ -1348,8 +1348,8 @@
     - 行业特色
   website: https://www.cupl.edu.cn
   gradSchoolUrl: https://yjsy.cupl.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cup
   name: 中国石油大学（北京）
@@ -1367,8 +1367,8 @@
     - 行业特色
   website: https://www.cup.edu.cn
   gradSchoolUrl: https://grs.cup.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cugb
   name: 中国地质大学（北京）
@@ -1386,8 +1386,8 @@
     - 行业特色
   website: https://www.cugb.edu.cn
   gradSchoolUrl: https://graduate.cugb.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cumtb
   name: 中国矿业大学（北京）
@@ -1405,8 +1405,8 @@
     - 行业特色
   website: https://www.cumtb.edu.cn
   gradSchoolUrl: https://yjs.cumtb.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cnu
   name: 首都师范大学
@@ -1422,8 +1422,8 @@
     - 省重点
   website: https://www.cnu.edu.cn
   gradSchoolUrl: https://grad.cnu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ncut
   name: 北方工业大学
@@ -1438,8 +1438,8 @@
     - 省重点
   website: https://www.ncut.edu.cn
   gradSchoolUrl: https://yjsy.ncut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: bucea
   name: 北京建筑大学
@@ -1455,8 +1455,8 @@
     - 行业特色
   website: https://www.bucea.edu.cn
   gradSchoolUrl: https://yjsy.bucea.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: bistu
   name: 北京信息科技大学
@@ -1471,8 +1471,8 @@
     - 行业特色
   website: https://www.bistu.edu.cn
   gradSchoolUrl: https://yanjiusheng.bistu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: btbu
   name: 北京工商大学
@@ -1487,11 +1487,78 @@
     - 省重点
   website: https://www.btbu.edu.cn
   gradSchoolUrl: https://yzb.btbu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: ppsuc
+  name: 中国人民公安大学
+  province: 北京
+  city: 北京
+  region: A
+  tags:
+    - 双一流
+  csRating: null
+  selfLine: false
+  website: https://www.ppsuc.edu.cn
+  gradSchoolUrl: https://yzb.ppsuc.edu.cn
+  schoolType: 政法
+  labels:
+    - 部属
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: ucass
+  name: 中国社会科学院大学
+  province: 北京
+  city: 北京
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.ucass.edu.cn
+  gradSchoolUrl: https://skdzs.ucass.edu.cn
+  schoolType: 综合
+  labels:
+    - 部属
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: blcu
+  name: 北京语言大学
+  province: 北京
+  city: 北京
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.blcu.edu.cn
+  gradSchoolUrl: https://yjsy.blcu.edu.cn
+  schoolType: 语言
+  labels:
+    - 部属
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: cueb
+  name: 首都经济贸易大学
+  province: 北京
+  city: 北京
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.cueb.edu.cn
+  gradSchoolUrl: https://yjs.cueb.edu.cn
+  schoolType: 财经
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 天津 (6所) ---
+# --- 天津 (7所) ---
 - id: tiangong
   name: 天津工业大学
   province: 天津
@@ -1506,8 +1573,8 @@
     - 省重点
   website: https://www.tiangong.edu.cn
   gradSchoolUrl: https://yjsb.tiangong.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: tjut
   name: 天津理工大学
@@ -1522,8 +1589,8 @@
     - 省重点
   website: https://www.tjut.edu.cn
   gradSchoolUrl: https://yjs.tjut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: tust
   name: 天津科技大学
@@ -1538,8 +1605,8 @@
     - 省重点
   website: https://www.tust.edu.cn
   gradSchoolUrl: https://www.tust.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: tjnu
   name: 天津师范大学
@@ -1554,8 +1621,8 @@
     - 省重点
   website: https://www.tjnu.edu.cn
   gradSchoolUrl: https://yjsy.tjnu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: tjcu
   name: 天津商业大学
@@ -1568,8 +1635,8 @@
   schoolType: 财经
   website: https://www.tjcu.edu.cn
   gradSchoolUrl: https://www.tjcu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cauc
   name: 中国民航大学
@@ -1585,11 +1652,27 @@
     - 行业特色
   website: https://www.cauc.edu.cn
   gradSchoolUrl: https://www.cauc.edu.cn/yjsy
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: tjufe
+  name: 天津财经大学
+  province: 天津
+  city: 天津
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.tjufe.edu.cn
+  gradSchoolUrl: https://yjsy.tjufe.edu.cn
+  schoolType: 财经
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 河北 (7所) ---
+# --- 河北 (9所) ---
 - id: ysu
   name: 燕山大学
   province: 河北
@@ -1604,9 +1687,9 @@
     - 部省共建
   website: https://www.ysu.edu.cn
   gradSchoolUrl: https://zsjyc.ysu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（计科学硕及核心方向采用 408）
+  examConfidence: official-manual
 - id: hbu
   name: 河北大学
   province: 河北
@@ -1621,8 +1704,8 @@
     - 部省共建
   website: https://www.hbu.edu.cn
   gradSchoolUrl: https://yjsy.hbu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hebtu
   name: 河北师范大学
@@ -1637,8 +1720,8 @@
     - 省重点
   website: https://www.hebtu.edu.cn
   gradSchoolUrl: https://yjsy.hebtu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: sjztd
   name: 石家庄铁道大学
@@ -1654,8 +1737,8 @@
     - 行业特色
   website: https://www.stdu.edu.cn
   gradSchoolUrl: https://yjs.stdu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hebust
   name: 河北科技大学
@@ -1670,8 +1753,8 @@
     - 省重点
   website: http://www.hebust.edu.cn
   gradSchoolUrl: http://www.hebust.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hebeu
   name: 河北工程大学
@@ -1686,8 +1769,8 @@
     - 省重点
   website: https://www.hebeu.edu.cn
   gradSchoolUrl: https://www.hebeu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ncst
   name: 华北理工大学
@@ -1702,8 +1785,41 @@
     - 省重点
   website: https://www.ncst.edu.cn
   gradSchoolUrl: https://www.ncst.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: cidp
+  name: 防灾科技学院
+  province: 河北
+  city: 廊坊
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.cidp.edu.cn
+  gradSchoolUrl: https://grad.cidp.edu.cn
+  schoolType: 理工
+  labels:
+    - 部属
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: nciae
+  name: 北华航天工业学院
+  province: 河北
+  city: 廊坊
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.nciae.edu.cn
+  gradSchoolUrl: https://yjs.nciae.edu.cn
+  schoolType: 理工
+  labels:
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
 # --- 山西 (5所) ---
@@ -1722,8 +1838,8 @@
     - 部省共建
   website: https://www.sxu.edu.cn
   gradSchoolUrl: https://gs.sxu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: nuc
   name: 中北大学
@@ -1738,8 +1854,8 @@
     - 省重点
   website: https://www.nuc.edu.cn
   gradSchoolUrl: https://www.nuc.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: tyust
   name: 太原科技大学
@@ -1754,8 +1870,8 @@
     - 省重点
   website: https://www.tyust.edu.cn
   gradSchoolUrl: https://yjs.tyust.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: sxnu
   name: 山西师范大学
@@ -1770,8 +1886,8 @@
     - 省重点
   website: https://www.sxnu.edu.cn
   gradSchoolUrl: https://www.sxnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: sxufe
   name: 山西财经大学
@@ -1786,8 +1902,8 @@
     - 省重点
   website: https://www.sxufe.edu.cn
   gradSchoolUrl: https://www.sxufe.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
 # --- 内蒙古 (4所) ---
@@ -1804,8 +1920,8 @@
     - 省重点
   website: https://www.imut.edu.cn
   gradSchoolUrl: https://www.imut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: imnu
   name: 内蒙古师范大学
@@ -1820,8 +1936,8 @@
     - 省重点
   website: https://www.imnu.edu.cn
   gradSchoolUrl: https://www.imnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: imust
   name: 内蒙古科技大学
@@ -1836,8 +1952,8 @@
     - 省重点
   website: https://www.imust.edu.cn
   gradSchoolUrl: https://www.imust.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: imau
   name: 内蒙古农业大学
@@ -1852,11 +1968,11 @@
     - 省重点
   website: https://www.imau.edu.cn
   gradSchoolUrl: https://www.imau.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 辽宁 (9所) ---
+# --- 辽宁 (16所) ---
 - id: lnu
   name: 辽宁大学
   province: 辽宁
@@ -1872,8 +1988,8 @@
     - 省重点
   website: https://www.lnu.edu.cn
   gradSchoolUrl: https://grs.lnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: dlmu
   name: 大连海事大学
@@ -1891,9 +2007,9 @@
     - 行业特色
   website: https://www.dlmu.edu.cn
   gradSchoolUrl: https://grs.dlmu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（计算机/网安/大数据主干方向采用 408）
+  examConfidence: official-manual
 - id: sut
   name: 沈阳工业大学
   province: 辽宁
@@ -1907,8 +2023,8 @@
     - 省重点
   website: https://www.sut.edu.cn
   gradSchoolUrl: https://www.sut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: syuct
   name: 沈阳化工大学
@@ -1923,8 +2039,8 @@
     - 省重点
   website: https://www.syuct.edu.cn
   gradSchoolUrl: https://www.syuct.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: sau
   name: 沈阳航空航天大学
@@ -1940,8 +2056,8 @@
     - 行业特色
   website: https://www.sau.edu.cn
   gradSchoolUrl: https://yjs.sau.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: lnpu
   name: 辽宁石油化工大学
@@ -1956,8 +2072,8 @@
     - 行业特色
   website: https://www.lnpu.edu.cn
   gradSchoolUrl: https://www.lnpu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: djtu
   name: 大连交通大学
@@ -1972,8 +2088,8 @@
     - 行业特色
   website: http://www.djtu.edu.cn
   gradSchoolUrl: http://www.djtu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: lntu
   name: 辽宁工程技术大学
@@ -1988,8 +2104,8 @@
     - 省重点
   website: https://www.lntu.edu.cn
   gradSchoolUrl: https://yjsy.lntu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: lnnu
   name: 辽宁师范大学
@@ -2004,11 +2120,123 @@
     - 省重点
   website: https://www.lnnu.edu.cn
   gradSchoolUrl: https://www.lnnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: dlnu
+  name: 大连民族大学
+  province: 辽宁
+  city: 大连
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.dlnu.edu.cn
+  gradSchoolUrl: https://grs.dlnu.edu.cn
+  schoolType: 民族
+  labels:
+    - 部属
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: cipuc
+  name: 中国刑事警察学院
+  province: 辽宁
+  city: 沈阳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.cipuc.edu.cn
+  gradSchoolUrl: https://yjs.cipuc.edu.cn
+  schoolType: 政法
+  labels:
+    - 部属
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: dufe
+  name: 东北财经大学
+  province: 辽宁
+  city: 大连
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.dufe.edu.cn
+  gradSchoolUrl: https://graduate.dufe.edu.cn
+  schoolType: 财经
+  labels:
+    - 省重点
+    - 部省共建
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: sjzu
+  name: 沈阳建筑大学
+  province: 辽宁
+  city: 沈阳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.sjzu.edu.cn
+  gradSchoolUrl: https://grs.sjzu.edu.cn
+  schoolType: 理工
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: dlpu
+  name: 大连工业大学
+  province: 辽宁
+  city: 大连
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.dlpu.edu.cn
+  gradSchoolUrl: https://yjs.dlpu.edu.cn
+  schoolType: 理工
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: dlu
+  name: 大连大学
+  province: 辽宁
+  city: 大连
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.dlu.edu.cn
+  gradSchoolUrl: https://yjs.dlu.edu.cn
+  schoolType: 综合
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: sie
+  name: 沈阳工程学院
+  province: 辽宁
+  city: 沈阳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.sie.edu.cn
+  gradSchoolUrl: https://yjs.sie.edu.cn
+  schoolType: 理工
+  labels:
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 吉林 (5所) ---
+# --- 吉林 (7所) ---
 - id: nenu
   name: 东北师范大学
   province: 吉林
@@ -2024,8 +2252,8 @@
     - 部属
   website: https://www.nenu.edu.cn
   gradSchoolUrl: https://yjsy.nenu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ybu
   name: 延边大学
@@ -2042,8 +2270,8 @@
     - 省重点
   website: https://www.ybu.edu.cn
   gradSchoolUrl: https://grad.ybu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cust
   name: 长春理工大学
@@ -2058,8 +2286,8 @@
     - 省重点
   website: https://www.cust.edu.cn
   gradSchoolUrl: https://www.cust.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ccut
   name: 长春工业大学
@@ -2074,8 +2302,8 @@
     - 省重点
   website: https://www.ccut.edu.cn
   gradSchoolUrl: https://yjsy.ccut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: neepu
   name: 东北电力大学
@@ -2091,11 +2319,43 @@
     - 行业特色
   website: https://www.neepu.edu.cn
   gradSchoolUrl: https://www.neepu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: jlnu
+  name: 吉林师范大学
+  province: 吉林
+  city: 四平
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.jlnu.edu.cn
+  gradSchoolUrl: https://yjs.jlnu.edu.cn
+  schoolType: 师范
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: beihua
+  name: 北华大学
+  province: 吉林
+  city: 吉林
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.beihua.edu.cn
+  gradSchoolUrl: https://yjsy.beihua.edu.cn
+  schoolType: 综合
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 黑龙江 (6所) ---
+# --- 黑龙江 (8所) ---
 - id: nefu
   name: 东北林业大学
   province: 黑龙江
@@ -2111,8 +2371,8 @@
     - 部属
   website: https://www.nefu.edu.cn
   gradSchoolUrl: https://yz.nefu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: neau
   name: 东北农业大学
@@ -2129,8 +2389,8 @@
     - 省重点
   website: https://www.neau.edu.cn
   gradSchoolUrl: https://graduate.neau.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hrbust
   name: 哈尔滨理工大学
@@ -2145,8 +2405,8 @@
     - 省重点
   website: https://www.hrbust.edu.cn
   gradSchoolUrl: https://www.hrbust.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hlju
   name: 黑龙江大学
@@ -2162,8 +2422,8 @@
     - 部省共建
   website: https://www.hlju.edu.cn
   gradSchoolUrl: https://www.hlju.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hrbnu
   name: 哈尔滨师范大学
@@ -2178,8 +2438,8 @@
     - 省重点
   website: http://www.hrbnu.edu.cn
   gradSchoolUrl: http://www.hrbnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: nepu
   name: 东北石油大学
@@ -2195,11 +2455,43 @@
     - 行业特色
   website: https://www.nepu.edu.cn
   gradSchoolUrl: https://www.nepu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: hrbcu
+  name: 哈尔滨商业大学
+  province: 黑龙江
+  city: 哈尔滨
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.hrbcu.edu.cn
+  gradSchoolUrl: https://yjs.hrbcu.edu.cn
+  schoolType: 财经
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: qqhru
+  name: 齐齐哈尔大学
+  province: 黑龙江
+  city: 齐齐哈尔
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.qqhru.edu.cn
+  gradSchoolUrl: https://yjs.qqhru.edu.cn
+  schoolType: 综合
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 上海 (9所) ---
+# --- 上海 (12所) ---
 - id: ecust
   name: 华东理工大学
   province: 上海
@@ -2214,10 +2506,10 @@
   labels:
     - 部属
   exam408: true
-  examConfidence: unverified
+  examConfidence: official-manual
   website: https://www.ecust.edu.cn
   gradSchoolUrl: https://gschool.ecust.edu.cn
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
 - id: sufe
   name: 上海财经大学
   province: 上海
@@ -2234,8 +2526,8 @@
     - 行业特色
   website: https://www.sufe.edu.cn
   gradSchoolUrl: https://gs.sufe.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: usst
   name: 上海理工大学
@@ -2250,9 +2542,9 @@
     - 省重点
   website: https://www.usst.edu.cn
   gradSchoolUrl: https://yjs.usst.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: true
+  examNote: 统考 408 计算机学科专业基础（计算机技术/AI 主干方向采用 408）
+  examConfidence: official-manual
 - id: shnu
   name: 上海师范大学
   province: 上海
@@ -2266,8 +2558,8 @@
     - 省重点
   website: https://www.shnu.edu.cn
   gradSchoolUrl: https://yjsc.shnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: shmtu
   name: 上海海事大学
@@ -2282,8 +2574,8 @@
     - 行业特色
   website: https://www.shmtu.edu.cn
   gradSchoolUrl: https://gs.shmtu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: shou
   name: 上海海洋大学
@@ -2299,8 +2591,8 @@
     - 省重点
   website: https://www.shou.edu.cn
   gradSchoolUrl: https://yjs.shou.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: sues
   name: 上海工程技术大学
@@ -2313,8 +2605,8 @@
   schoolType: 理工
   website: https://www.sues.edu.cn
   gradSchoolUrl: https://ge.sues.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: shiep
   name: 上海电力大学
@@ -2329,8 +2621,8 @@
     - 行业特色
   website: https://www.shiep.edu.cn
   gradSchoolUrl: https://yjsc.shiep.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ecupl
   name: 华东政法大学
@@ -2346,11 +2638,58 @@
     - 行业特色
   website: https://www.ecupl.edu.cn
   gradSchoolUrl: https://www.ecupl.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: suibe
+  name: 上海对外经贸大学
+  province: 上海
+  city: 上海
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.suibe.edu.cn
+  gradSchoolUrl: https://www.suibe.edu.cn/yjsy/
+  schoolType: 财经
+  labels:
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: sdju
+  name: 上海电机学院
+  province: 上海
+  city: 上海
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.sdju.edu.cn
+  gradSchoolUrl: https://yjs.sdju.edu.cn
+  schoolType: 理工
+  labels:
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: sspu
+  name: 上海第二工业大学
+  province: 上海
+  city: 上海
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.sspu.edu.cn
+  gradSchoolUrl: https://yjs.sspu.edu.cn
+  schoolType: 理工
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 江苏 (12所) ---
+# --- 江苏 (17所) ---
 - id: cumt
   name: 中国矿业大学
   province: 江苏
@@ -2367,8 +2706,8 @@
     - 行业特色
   website: https://www.cumt.edu.cn
   gradSchoolUrl: https://yz.cumt.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: njnu
   name: 南京师范大学
@@ -2385,8 +2724,8 @@
     - 省重点
   website: https://www.njnu.edu.cn
   gradSchoolUrl: https://yz.njnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: njau
   name: 南京农业大学
@@ -2403,8 +2742,8 @@
     - 部属
   website: https://www.njau.edu.cn
   gradSchoolUrl: https://www.njau.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: njfu
   name: 南京林业大学
@@ -2420,8 +2759,8 @@
     - 省重点
   website: https://www.njfu.edu.cn
   gradSchoolUrl: https://www.njfu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: njtech
   name: 南京工业大学
@@ -2436,8 +2775,8 @@
     - 省重点
   website: https://www.njtech.edu.cn
   gradSchoolUrl: https://gra.njtech.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ujs
   name: 江苏大学
@@ -2453,8 +2792,8 @@
   website: https://www.ujs.edu.cn
   gradSchoolUrl: https://yz.ujs.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（计科/网安/计技/软工/AI 全面改考 408）
+  examConfidence: official-manual
 - id: just
   name: 江苏科技大学
   province: 江苏
@@ -2469,8 +2808,8 @@
     - 行业特色
   website: https://www.just.edu.cn
   gradSchoolUrl: https://www.just.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: yzu
   name: 扬州大学
@@ -2485,8 +2824,8 @@
     - 省重点
   website: https://www.yzu.edu.cn
   gradSchoolUrl: https://www.yzu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: jsnu
   name: 江苏师范大学
@@ -2501,8 +2840,8 @@
     - 省重点
   website: http://www.jsnu.edu.cn
   gradSchoolUrl: http://www.jsnu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: nufe
   name: 南京财经大学
@@ -2517,8 +2856,8 @@
     - 省重点
   website: https://www.nufe.edu.cn
   gradSchoolUrl: https://yjs.nufe.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cczu
   name: 常州大学
@@ -2533,8 +2872,8 @@
     - 省重点
   website: https://www.cczu.edu.cn
   gradSchoolUrl: https://gs.cczu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ntu
   name: 南通大学
@@ -2549,11 +2888,90 @@
     - 省重点
   website: https://www.ntu.edu.cn
   gradSchoolUrl: https://yjs.ntu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: nau
+  name: 南京审计大学
+  province: 江苏
+  city: 南京
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.nau.edu.cn
+  gradSchoolUrl: https://gs.nau.edu.cn
+  schoolType: 财经
+  labels:
+    - 部省共建
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: usts
+  name: 苏州科技大学
+  province: 江苏
+  city: 苏州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.usts.edu.cn
+  gradSchoolUrl: https://yjs.usts.edu.cn
+  schoolType: 理工
+  labels:
+    - 部省共建
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: njit
+  name: 南京工程学院
+  province: 江苏
+  city: 南京
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.njit.edu.cn
+  gradSchoolUrl: https://yjsc.njit.edu.cn
+  schoolType: 理工
+  labels:
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: hyit
+  name: 淮阴工学院
+  province: 江苏
+  city: 淮安
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.hyit.edu.cn
+  gradSchoolUrl: https://yjsc.hyit.edu.cn
+  schoolType: 理工
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: ycit
+  name: 盐城工学院
+  province: 江苏
+  city: 盐城
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.ycit.edu.cn
+  gradSchoolUrl: https://yjsy.ycit.edu.cn
+  schoolType: 理工
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 浙江 (10所) ---
+# --- 浙江 (15所) ---
 - id: hdu
   name: 杭州电子科技大学
   province: 浙江
@@ -2567,10 +2985,10 @@
     - 省重点
     - 行业特色
   exam408: true
-  examConfidence: unverified
+  examConfidence: official-manual
   website: https://www.hdu.edu.cn
   gradSchoolUrl: https://grs.hdu.edu.cn
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  examNote: 统考 408 计算机学科专业基础（杭电主干计算机/软件专业采用 408）
 - id: zjut
   name: 浙江工业大学
   province: 浙江
@@ -2586,8 +3004,8 @@
   website: https://www.zjut.edu.cn
   gradSchoolUrl: https://www.zjut.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（主流计算机/软件方向采用 408）
+  examConfidence: official-manual
 - id: nbu
   name: 宁波大学
   province: 浙江
@@ -2600,11 +3018,11 @@
   schoolType: 综合
   labels:
     - 省重点
-  exam408: true
+  exam408: null
   examConfidence: unverified
   website: https://www.nbu.edu.cn
   gradSchoolUrl: https://graduate.nbu.edu.cn
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
 - id: zstu
   name: 浙江理工大学
   province: 浙江
@@ -2618,8 +3036,8 @@
     - 省重点
   website: https://www.zstu.edu.cn
   gradSchoolUrl: https://gradadmission.zstu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: zjgsu
   name: 浙江工商大学
@@ -2634,8 +3052,8 @@
     - 省重点
   website: https://www.zjgsu.edu.cn
   gradSchoolUrl: https://yjszs.zjgsu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hznu
   name: 杭州师范大学
@@ -2648,11 +3066,11 @@
   schoolType: 师范
   labels:
     - 省重点
-  exam408: true
+  exam408: null
   examConfidence: unverified
   website: https://www.hznu.edu.cn
   gradSchoolUrl: https://yjs.hznu.edu.cn
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
 - id: zjnu
   name: 浙江师范大学
   province: 浙江
@@ -2666,8 +3084,8 @@
     - 省重点
   website: https://www.zjnu.edu.cn
   gradSchoolUrl: https://www.zjnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cjlu
   name: 中国计量大学
@@ -2683,8 +3101,8 @@
     - 行业特色
   website: https://www.cjlu.edu.cn
   gradSchoolUrl: https://www.cjlu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: wzu
   name: 温州大学
@@ -2699,8 +3117,8 @@
     - 省重点
   website: https://www.wzu.edu.cn
   gradSchoolUrl: https://yjsb.wzu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: zust
   name: 浙江科技大学
@@ -2713,11 +3131,88 @@
   schoolType: 理工
   website: https://www.zust.edu.cn
   gradSchoolUrl: https://yjs.zust.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: westlake
+  name: 西湖大学
+  province: 浙江
+  city: 杭州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.westlake.edu.cn
+  gradSchoolUrl: https://www.westlake.edu.cn/admissions_aid/graduate/
+  schoolType: 理工
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: zufe
+  name: 浙江财经大学
+  province: 浙江
+  city: 杭州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.zufe.edu.cn
+  gradSchoolUrl: https://gs.zufe.edu.cn
+  schoolType: 财经
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: zjxu
+  name: 嘉兴大学
+  province: 浙江
+  city: 嘉兴
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.zjxu.edu.cn
+  gradSchoolUrl: https://yjs.zjxu.edu.cn
+  schoolType: 综合
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: zjhu
+  name: 湖州师范学院
+  province: 浙江
+  city: 湖州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.zjhu.edu.cn
+  gradSchoolUrl: https://yjsy.zjhu.edu.cn
+  schoolType: 师范
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: usx
+  name: 绍兴文理学院
+  province: 浙江
+  city: 绍兴
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.usx.edu.cn
+  gradSchoolUrl: https://yjs.usx.edu.cn
+  schoolType: 综合
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 安徽 (6所) ---
+# --- 安徽 (8所) ---
 - id: ahut
   name: 安徽工业大学
   province: 安徽
@@ -2731,8 +3226,8 @@
     - 省重点
   website: https://www.ahut.edu.cn
   gradSchoolUrl: https://graduate.ahut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: aust
   name: 安徽理工大学
@@ -2747,8 +3242,8 @@
     - 省重点
   website: https://www.aust.edu.cn
   gradSchoolUrl: https://www.aust.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ahnu
   name: 安徽师范大学
@@ -2763,8 +3258,8 @@
     - 省重点
   website: https://www.ahnu.edu.cn
   gradSchoolUrl: https://yz.ahnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ahpu
   name: 安徽工程大学
@@ -2779,8 +3274,8 @@
     - 省重点
   website: https://www.ahpu.edu.cn
   gradSchoolUrl: https://www.ahpu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ahau
   name: 安徽农业大学
@@ -2795,8 +3290,8 @@
     - 省重点
   website: https://www.ahau.edu.cn
   gradSchoolUrl: https://yjs.ahau.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ahjzu
   name: 安徽建筑大学
@@ -2812,11 +3307,42 @@
     - 行业特色
   website: https://www.ahjzu.edu.cn
   gradSchoolUrl: https://www.ahjzu.edu.cn/yjs
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: aufe
+  name: 安徽财经大学
+  province: 安徽
+  city: 蚌埠
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.aufe.edu.cn
+  gradSchoolUrl: https://yjsc.aufe.edu.cn
+  schoolType: 财经
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: aqnu
+  name: 安庆师范大学
+  province: 安徽
+  city: 安庆
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.aqnu.edu.cn
+  gradSchoolUrl: https://yjs.aqnu.edu.cn
+  schoolType: 师范
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 福建 (5所) ---
+# --- 福建 (7所) ---
 - id: fjnu
   name: 福建师范大学
   province: 福建
@@ -2830,8 +3356,8 @@
     - 省重点
   website: https://www.fjnu.edu.cn
   gradSchoolUrl: https://yjsy.fjnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hqu
   name: 华侨大学
@@ -2846,8 +3372,8 @@
     - 部属
   website: https://www.hqu.edu.cn
   gradSchoolUrl: https://yjszs.hqu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: fafu
   name: 福建农林大学
@@ -2862,8 +3388,8 @@
     - 省重点
   website: https://www.fafu.edu.cn
   gradSchoolUrl: https://yjsy.fafu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: fjut
   name: 福建理工大学
@@ -2878,8 +3404,8 @@
     - 省重点
   website: https://www.fjut.edu.cn
   gradSchoolUrl: https://www.fjut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: jmu
   name: 集美大学
@@ -2894,11 +3420,42 @@
     - 省重点
   website: https://www.jmu.edu.cn
   gradSchoolUrl: https://zsb.jmu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: xmut
+  name: 厦门理工学院
+  province: 福建
+  city: 厦门
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.xmut.edu.cn
+  gradSchoolUrl: https://yjs.xmut.edu.cn
+  schoolType: 理工
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: mju
+  name: 闽江学院
+  province: 福建
+  city: 福州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.mju.edu.cn
+  gradSchoolUrl: https://yjs.mju.edu.cn
+  schoolType: 综合
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 江西 (6所) ---
+# --- 江西 (8所) ---
 - id: jxnu
   name: 江西师范大学
   province: 江西
@@ -2912,8 +3469,8 @@
     - 省重点
   website: https://www.jxnu.edu.cn
   gradSchoolUrl: https://yjs.jxnu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ecjtu
   name: 华东交通大学
@@ -2929,8 +3486,8 @@
     - 行业特色
   website: https://www.ecjtu.edu.cn
   gradSchoolUrl: https://yjsy.ecjtu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: nchu
   name: 南昌航空大学
@@ -2946,8 +3503,8 @@
     - 行业特色
   website: https://www.nchu.edu.cn
   gradSchoolUrl: https://yjs.nchu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: jxust
   name: 江西理工大学
@@ -2962,8 +3519,8 @@
     - 省重点
   website: https://www.jxust.edu.cn
   gradSchoolUrl: https://yjs.jxust.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ecut
   name: 东华理工大学
@@ -2978,8 +3535,8 @@
     - 省重点
   website: https://www.ecut.edu.cn
   gradSchoolUrl: https://yjsy.ecut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: jxufe
   name: 江西财经大学
@@ -2995,11 +3552,43 @@
     - 行业特色
   website: https://www.jxufe.edu.cn
   gradSchoolUrl: https://grs.jxufe.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: jcu
+  name: 景德镇陶瓷大学
+  province: 江西
+  city: 景德镇
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.jcu.edu.cn
+  gradSchoolUrl: https://yjs.jcu.edu.cn
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: gnnu
+  name: 赣南师范大学
+  province: 江西
+  city: 赣州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.gnnu.edu.cn
+  gradSchoolUrl: https://yjs.gnnu.edu.cn
+  schoolType: 师范
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 山东 (10所) ---
+# --- 山东 (17所) ---
 - id: upc
   name: 中国石油大学（华东）
   province: 山东
@@ -3016,8 +3605,8 @@
     - 行业特色
   website: https://www.upc.edu.cn
   gradSchoolUrl: https://www.upc.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: qdu
   name: 青岛大学
@@ -3032,8 +3621,8 @@
     - 省重点
   website: https://www.qdu.edu.cn
   gradSchoolUrl: https://grad.qdu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: sdust
   name: 山东科技大学
@@ -3048,8 +3637,8 @@
     - 省重点
   website: https://www.sdust.edu.cn
   gradSchoolUrl: https://yjsy.sdust.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: sdnu
   name: 山东师范大学
@@ -3064,8 +3653,8 @@
     - 省重点
   website: https://www.sdnu.edu.cn
   gradSchoolUrl: https://www.sdnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ujn
   name: 济南大学
@@ -3080,8 +3669,8 @@
     - 省重点
   website: https://www.ujn.edu.cn
   gradSchoolUrl: https://yz.ujn.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: qust
   name: 青岛科技大学
@@ -3096,8 +3685,8 @@
     - 省重点
   website: https://www.qust.edu.cn
   gradSchoolUrl: https://grad.qust.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: qut
   name: 青岛理工大学
@@ -3112,8 +3701,8 @@
     - 省重点
   website: https://www.qut.edu.cn
   gradSchoolUrl: https://www.qut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: qlu
   name: 齐鲁工业大学
@@ -3128,8 +3717,8 @@
     - 省重点
   website: https://www.qlu.edu.cn
   gradSchoolUrl: https://www.qlu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: sdut
   name: 山东理工大学
@@ -3144,8 +3733,8 @@
     - 省重点
   website: https://www.sdut.edu.cn
   gradSchoolUrl: https://yjsh.sdut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ytu
   name: 烟台大学
@@ -3160,11 +3749,121 @@
     - 省重点
   website: https://www.ytu.edu.cn
   gradSchoolUrl: https://yjs.ytu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: sdufe
+  name: 山东财经大学
+  province: 山东
+  city: 济南
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.sdufe.edu.cn
+  gradSchoolUrl: https://yjsy.sdufe.edu.cn
+  schoolType: 财经
+  labels:
+    - 省重点
+    - 部省共建
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: sdjzu
+  name: 山东建筑大学
+  province: 山东
+  city: 济南
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.sdjzu.edu.cn
+  gradSchoolUrl: https://www.sdjzu.edu.cn/yjsc/
+  schoolType: 理工
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: qfnu
+  name: 曲阜师范大学
+  province: 山东
+  city: 济宁
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.qfnu.edu.cn
+  gradSchoolUrl: https://yjs.qfnu.edu.cn
+  schoolType: 师范
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: lcu
+  name: 聊城大学
+  province: 山东
+  city: 聊城
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.lcu.edu.cn
+  gradSchoolUrl: https://yjs.lcu.edu.cn
+  schoolType: 综合
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: ldu
+  name: 鲁东大学
+  province: 山东
+  city: 烟台
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.ldu.edu.cn
+  gradSchoolUrl: https://www.grad.ldu.edu.cn
+  schoolType: 综合
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: lyu
+  name: 临沂大学
+  province: 山东
+  city: 临沂
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.lyu.edu.cn
+  gradSchoolUrl: https://yjsc.lyu.edu.cn
+  schoolType: 综合
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: sdjtu
+  name: 山东交通学院
+  province: 山东
+  city: 济南
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.sdjtu.edu.cn
+  gradSchoolUrl: https://yjs.sdjtu.edu.cn
+  schoolType: 理工
+  labels:
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 河南 (8所) ---
+# --- 河南 (10所) ---
 - id: henu
   name: 河南大学
   province: 河南
@@ -3180,8 +3879,8 @@
     - 部省共建
   website: https://www.henu.edu.cn
   gradSchoolUrl: https://grs.henu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hpu
   name: 河南理工大学
@@ -3196,8 +3895,8 @@
     - 省重点
   website: https://www.hpu.edu.cn
   gradSchoolUrl: https://yjs.hpu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: zzuli
   name: 郑州轻工业大学
@@ -3212,8 +3911,8 @@
     - 省重点
   website: https://www.zzuli.edu.cn
   gradSchoolUrl: https://www.zzuli.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: haust
   name: 河南科技大学
@@ -3228,8 +3927,8 @@
     - 省重点
   website: https://www.haust.edu.cn
   gradSchoolUrl: https://yjsc.haust.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: haut
   name: 河南工业大学
@@ -3244,8 +3943,8 @@
     - 省重点
   website: https://www.haut.edu.cn
   gradSchoolUrl: https://www.haut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: htu
   name: 河南师范大学
@@ -3260,8 +3959,8 @@
     - 省重点
   website: https://www.htu.edu.cn
   gradSchoolUrl: https://www.htu.edu.cn/yjsy
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ncwu
   name: 华北水利水电大学
@@ -3277,8 +3976,8 @@
     - 行业特色
   website: https://www.ncwu.edu.cn
   gradSchoolUrl: https://www.ncwu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: zut
   name: 中原工学院
@@ -3291,11 +3990,42 @@
   schoolType: 理工
   website: https://www.zut.edu.cn
   gradSchoolUrl: https://www.zut.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: zua
+  name: 郑州航空工业管理学院
+  province: 河南
+  city: 郑州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.zua.edu.cn
+  gradSchoolUrl: https://yjs.zua.edu.cn
+  schoolType: 理工
+  labels:
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: xynu
+  name: 信阳师范大学
+  province: 河南
+  city: 信阳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.xynu.edu.cn
+  gradSchoolUrl: https://yjs.xynu.edu.cn
+  schoolType: 师范
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 湖北 (8所) ---
+# --- 湖北 (13所) ---
 - id: ccnu
   name: 华中师范大学
   province: 湖北
@@ -3311,8 +4041,8 @@
     - 部属
   website: https://www.ccnu.edu.cn
   gradSchoolUrl: https://gs.ccnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hzau
   name: 华中农业大学
@@ -3329,8 +4059,8 @@
     - 部属
   website: https://www.hzau.edu.cn
   gradSchoolUrl: https://yjs.hzau.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: zuel
   name: 中南财经政法大学
@@ -3348,8 +4078,8 @@
     - 行业特色
   website: https://www.zuel.edu.cn
   gradSchoolUrl: https://yjsy.zuel.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hubu
   name: 湖北大学
@@ -3365,8 +4095,8 @@
     - 部省共建
   website: https://www.hubu.edu.cn
   gradSchoolUrl: https://yz.hubu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: wust
   name: 武汉科技大学
@@ -3381,8 +4111,8 @@
     - 省重点
   website: https://www.wust.edu.cn
   gradSchoolUrl: https://ysxy.wust.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: wit
   name: 武汉工程大学
@@ -3397,8 +4127,8 @@
     - 省重点
   website: https://www.wit.edu.cn
   gradSchoolUrl: https://yjs.wit.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hbut
   name: 湖北工业大学
@@ -3413,8 +4143,8 @@
     - 省重点
   website: https://www.hbut.edu.cn
   gradSchoolUrl: https://yjs.hbut.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: wtu
   name: 武汉纺织大学
@@ -3429,11 +4159,92 @@
     - 省重点
   website: https://www.wtu.edu.cn
   gradSchoolUrl: https://gs.wtu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: scuec
+  name: 中南民族大学
+  province: 湖北
+  city: 武汉
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.scuec.edu.cn
+  gradSchoolUrl: https://www.scuec.edu.cn/yjsy/
+  schoolType: 民族
+  labels:
+    - 部属
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: ctgu
+  name: 三峡大学
+  province: 湖北
+  city: 宜昌
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.ctgu.edu.cn
+  gradSchoolUrl: https://yjsc.ctgu.edu.cn
+  schoolType: 综合
+  labels:
+    - 省重点
+    - 部省共建
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: yangtzeu
+  name: 长江大学
+  province: 湖北
+  city: 荆州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.yangtzeu.edu.cn
+  gradSchoolUrl: https://gs.yangtzeu.edu.cn
+  schoolType: 综合
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: jhun
+  name: 江汉大学
+  province: 湖北
+  city: 武汉
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.jhun.edu.cn
+  gradSchoolUrl: https://yjs.jhun.edu.cn
+  schoolType: 综合
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: huat
+  name: 湖北汽车工业学院
+  province: 湖北
+  city: 十堰
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.huat.edu.cn
+  gradSchoolUrl: https://yjsc.huat.edu.cn
+  schoolType: 理工
+  labels:
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 湖南 (7所) ---
+# --- 湖南 (9所) ---
 - id: hunnu
   name: 湖南师范大学
   province: 湖南
@@ -3449,8 +4260,8 @@
     - 省重点
   website: https://www.hunnu.edu.cn
   gradSchoolUrl: https://yjsy.hunnu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: xtu
   name: 湘潭大学
@@ -3468,8 +4279,8 @@
   website: https://www.xtu.edu.cn
   gradSchoolUrl: https://yjsc.xtu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（计算机与网安学院主流方向采用 408）
+  examConfidence: official-manual
 - id: csust
   name: 长沙理工大学
   province: 湖南
@@ -3484,8 +4295,8 @@
     - 行业特色
   website: https://www.csust.edu.cn
   gradSchoolUrl: https://www.csust.edu.cn/yjsy
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hnust
   name: 湖南科技大学
@@ -3500,8 +4311,8 @@
     - 省重点
   website: https://www.hnust.edu.cn
   gradSchoolUrl: https://graduate.hnust.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: csuft
   name: 中南林业科技大学
@@ -3516,8 +4327,8 @@
     - 省重点
   website: https://www.csuft.edu.cn
   gradSchoolUrl: https://yjsy.csuft.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: usc
   name: 南华大学
@@ -3533,8 +4344,8 @@
     - 行业特色
   website: https://www.usc.edu.cn
   gradSchoolUrl: https://yjsy.usc.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hutb
   name: 湖南工商大学
@@ -3547,11 +4358,41 @@
   schoolType: 财经
   website: https://www.hutb.edu.cn
   gradSchoolUrl: https://gra.hutb.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: hnist
+  name: 湖南理工学院
+  province: 湖南
+  city: 岳阳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.hnist.edu.cn
+  gradSchoolUrl: https://yjs.hnist.edu.cn
+  schoolType: 理工
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: hnie
+  name: 湖南工程学院
+  province: 湖南
+  city: 湘潭
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.hnie.edu.cn
+  gradSchoolUrl: https://yjs.hnie.edu.cn
+  schoolType: 理工
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 广东 (9所) ---
+# --- 广东 (13所) ---
 - id: gdut
   name: 广东工业大学
   province: 广东
@@ -3564,10 +4405,10 @@
   labels:
     - 省重点
   exam408: true
-  examConfidence: unverified
+  examConfidence: official-manual
   website: https://www.gdut.edu.cn
   gradSchoolUrl: https://yzw.gdut.edu.cn
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  examNote: 统考 408（计算机学院主干方向考 408，个别交叉学院自命题）
 - id: szu
   name: 深圳大学
   province: 广东
@@ -3580,10 +4421,10 @@
   labels:
     - 省重点
   exam408: true
-  examConfidence: unverified
+  examConfidence: official-manual
   website: https://www.szu.edu.cn
   gradSchoolUrl: https://yz.szu.edu.cn
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  examNote: 统考 408 计算机学科专业基础（计算机与软件学院核心方向采用 408）
 - id: gzhu
   name: 广州大学
   province: 广东
@@ -3598,8 +4439,8 @@
   website: https://www.gzhu.edu.cn
   gradSchoolUrl: https://www.gzhu.edu.cn
   exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408 计算机学科专业基础（以当年招生目录为准）
+  examConfidence: official-manual
 - id: scau
   name: 华南农业大学
   province: 广东
@@ -3614,8 +4455,8 @@
     - 省重点
   website: https://www.scau.edu.cn
   gradSchoolUrl: https://yzb.scau.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: stu
   name: 汕头大学
@@ -3630,8 +4471,8 @@
     - 省重点
   website: https://www.stu.edu.cn
   gradSchoolUrl: https://www.gs.stu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: gdufs
   name: 广东外语外贸大学
@@ -3646,8 +4487,8 @@
     - 省重点
   website: https://www.gdufs.edu.cn
   gradSchoolUrl: https://yz.gdufs.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: dgut
   name: 东莞理工学院
@@ -3660,8 +4501,8 @@
   schoolType: 理工
   website: https://www.dgut.edu.cn
   gradSchoolUrl: https://www.dgut.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: fosu
   name: 佛山大学
@@ -3674,8 +4515,8 @@
   schoolType: 综合
   website: https://www.fosu.edu.cn
   gradSchoolUrl: https://www.fosu.edu.cn/yjsc
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: gdou
   name: 广东海洋大学
@@ -3690,11 +4531,72 @@
     - 省重点
   website: https://www.gdou.edu.cn
   gradSchoolUrl: https://www.gdou.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: sztu
+  name: 深圳技术大学
+  province: 广东
+  city: 深圳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.sztu.edu.cn
+  gradSchoolUrl: https://gra.sztu.edu.cn
+  schoolType: 理工
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: gdufe
+  name: 广东财经大学
+  province: 广东
+  city: 广州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.gdufe.edu.cn
+  gradSchoolUrl: https://yzb.gdufe.edu.cn
+  schoolType: 财经
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: gpnu
+  name: 广东技术师范大学
+  province: 广东
+  city: 广州
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.gpnu.edu.cn
+  gradSchoolUrl: https://yjs.gpnu.edu.cn
+  schoolType: 师范
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: wyu
+  name: 五邑大学
+  province: 广东
+  city: 江门
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.wyu.edu.cn
+  gradSchoolUrl: https://yjs.wyu.edu.cn
+  schoolType: 综合
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 广西 (5所) ---
+# --- 广西 (7所) ---
 - id: guet
   name: 桂林电子科技大学
   province: 广西
@@ -3709,9 +4611,9 @@
     - 行业特色
   website: https://www.guet.edu.cn
   gradSchoolUrl: https://www.guet.edu.cn/yjszs
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
-  examConfidence: unverified
+  exam408: false
+  examNote: 院校自命题为主（数据结构/C语言等，部分方向动态调整，以当年目录为准）
+  examConfidence: official-manual
 - id: glut
   name: 桂林理工大学
   province: 广西
@@ -3725,8 +4627,8 @@
     - 省重点
   website: https://www.glut.edu.cn
   gradSchoolUrl: https://yjsy.glut.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: gxnu
   name: 广西师范大学
@@ -3742,8 +4644,8 @@
     - 部省共建
   website: https://www.gxnu.edu.cn
   gradSchoolUrl: https://www.gxnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: gxust
   name: 广西科技大学
@@ -3756,8 +4658,8 @@
   schoolType: 理工
   website: https://www.gxust.edu.cn
   gradSchoolUrl: https://www.gxust.edu.cn/yjs
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: nnnu
   name: 南宁师范大学
@@ -3770,8 +4672,41 @@
   schoolType: 师范
   website: https://www.nnnu.edu.cn
   gradSchoolUrl: https://www.nnnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: gxmzu
+  name: 广西民族大学
+  province: 广西
+  city: 南宁
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.gxmzu.edu.cn
+  gradSchoolUrl: https://yjs.gxmzu.edu.cn
+  schoolType: 民族
+  labels:
+    - 省重点
+    - 部省共建
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: glai
+  name: 桂林航天工业学院
+  province: 广西
+  city: 桂林
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.guat.edu.cn
+  gradSchoolUrl: https://yjs.guat.edu.cn
+  schoolType: 理工
+  labels:
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
 # --- 海南 (2所) ---
@@ -3791,8 +4726,8 @@
     - 部省共建
   website: https://www.hainanu.edu.cn
   gradSchoolUrl: https://ha.hainanu.edu.cn/gs
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: hainnu
   name: 海南师范大学
@@ -3807,11 +4742,11 @@
     - 省重点
   website: https://www.hainnu.edu.cn
   gradSchoolUrl: https://yjsc.hainnu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 重庆 (5所) ---
+# --- 重庆 (6所) ---
 - id: cqupt
   name: 重庆邮电大学
   province: 重庆
@@ -3827,8 +4762,8 @@
   website: https://www.cqupt.edu.cn
   gradSchoolUrl: https://yjs.cqupt.edu.cn
   exam408: true
-  examNote: 统考 408 / 自命题 802（参考，以当年招生目录为准）
-  examConfidence: unverified
+  examNote: 统考 408（计算机学院主干方向考 408，部分二级方向以当年目录为准）
+  examConfidence: official-manual
 - id: cqjtu
   name: 重庆交通大学
   province: 重庆
@@ -3843,8 +4778,8 @@
     - 行业特色
   website: https://www.cqjtu.edu.cn
   gradSchoolUrl: https://www.cqjtu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cqut
   name: 重庆理工大学
@@ -3859,8 +4794,8 @@
     - 省重点
   website: https://www.cqut.edu.cn
   gradSchoolUrl: https://www.cqut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cqnu
   name: 重庆师范大学
@@ -3875,8 +4810,8 @@
     - 省重点
   website: https://www.cqnu.edu.cn
   gradSchoolUrl: https://www.cqnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ctbu
   name: 重庆工商大学
@@ -3891,11 +4826,26 @@
     - 省重点
   website: https://www.ctbu.edu.cn
   gradSchoolUrl: https://grs.ctbu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: sanxiau
+  name: 重庆三峡学院
+  province: 重庆
+  city: 重庆
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.sanxiau.edu.cn
+  gradSchoolUrl: https://yjs.sanxiau.edu.cn
+  schoolType: 综合
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 四川 (7所) ---
+# --- 四川 (11所) ---
 - id: cdut
   name: 成都理工大学
   province: 四川
@@ -3910,8 +4860,8 @@
     - 省重点
   website: https://www.cdut.edu.cn
   gradSchoolUrl: https://gra.cdut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: swufe
   name: 西南财经大学
@@ -3929,8 +4879,8 @@
     - 行业特色
   website: https://www.swufe.edu.cn
   gradSchoolUrl: https://yz.swufe.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: swpu
   name: 西南石油大学
@@ -3947,8 +4897,8 @@
     - 行业特色
   website: https://www.swpu.edu.cn
   gradSchoolUrl: https://www.swpu.edu.cn/gs
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: cuit
   name: 成都信息工程大学
@@ -3964,8 +4914,8 @@
     - 行业特色
   website: https://www.cuit.edu.cn
   gradSchoolUrl: https://www.cuit.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: xhu
   name: 西华大学
@@ -3980,8 +4930,8 @@
     - 省重点
   website: https://www.xhu.edu.cn
   gradSchoolUrl: https://yjs.xhu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: swust
   name: 西南科技大学
@@ -3996,8 +4946,8 @@
     - 省重点
   website: https://www.swust.edu.cn
   gradSchoolUrl: https://gs.swust.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: sicnu
   name: 四川师范大学
@@ -4012,8 +4962,71 @@
     - 省重点
   website: https://www.sicnu.edu.cn
   gradSchoolUrl: https://yjsc.sicnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: swun
+  name: 西南民族大学
+  province: 四川
+  city: 成都
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.swun.edu.cn
+  gradSchoolUrl: https://yjs.swun.edu.cn
+  schoolType: 民族
+  labels:
+    - 部属
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: cafuc
+  name: 中国民用航空飞行学院
+  province: 四川
+  city: 德阳
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.cafuc.edu.cn
+  gradSchoolUrl: https://yjs.cafuc.edu.cn
+  schoolType: 理工
+  labels:
+    - 部属
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: cdu
+  name: 成都大学
+  province: 四川
+  city: 成都
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.cdu.edu.cn
+  gradSchoolUrl: https://yjs.cdu.edu.cn
+  schoolType: 综合
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: suse
+  name: 四川轻化工大学
+  province: 四川
+  city: 自贡
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.suse.edu.cn
+  gradSchoolUrl: https://yjs.suse.edu.cn
+  schoolType: 理工
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
 # --- 贵州 (3所) ---
@@ -4030,8 +5043,8 @@
     - 省重点
   website: https://www.gznu.edu.cn
   gradSchoolUrl: https://yjsc.gznu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: gzmu
   name: 贵州民族大学
@@ -4046,8 +5059,8 @@
     - 省重点
   website: https://www.gzmu.edu.cn
   gradSchoolUrl: https://www.gzmu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: gufe
   name: 贵州财经大学
@@ -4060,11 +5073,11 @@
   schoolType: 财经
   website: https://www.gufe.edu.cn
   gradSchoolUrl: https://www.gufe.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 云南 (4所) ---
+# --- 云南 (5所) ---
 - id: kmust
   name: 昆明理工大学
   province: 云南
@@ -4078,8 +5091,8 @@
     - 省重点
   website: https://www.kmust.edu.cn
   gradSchoolUrl: https://yjs.kmust.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ynnu
   name: 云南师范大学
@@ -4095,8 +5108,8 @@
     - 部省共建
   website: https://www.ynnu.edu.cn
   gradSchoolUrl: https://zsb.ynnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ynufe
   name: 云南财经大学
@@ -4111,8 +5124,8 @@
     - 省重点
   website: https://www.ynufe.edu.cn
   gradSchoolUrl: https://www.ynufe.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: ynmu
   name: 云南民族大学
@@ -4127,8 +5140,23 @@
     - 省重点
   website: https://www.ynni.edu.cn
   gradSchoolUrl: https://www.ynni.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: dali
+  name: 大理大学
+  province: 云南
+  city: 大理
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.dali.edu.cn
+  gradSchoolUrl: https://yjs.dali.edu.cn
+  schoolType: 综合
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
 # --- 西藏 (1所) ---
@@ -4148,11 +5176,11 @@
     - 部省共建
   website: https://www.utibet.edu.cn
   gradSchoolUrl: https://www.utibet.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 陕西 (7所) ---
+# --- 陕西 (11所) ---
 - id: xzmu # 西藏自治区属，校址陕西咸阳
   name: 西藏民族大学
   province: 陕西
@@ -4166,8 +5194,8 @@
     - 省重点
   website: https://www.xzmu.edu.cn
   gradSchoolUrl: https://www.xzmu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: snnu
   name: 陕西师范大学
@@ -4184,8 +5212,8 @@
     - 部属
   website: https://www.snnu.edu.cn
   gradSchoolUrl: https://yz.snnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: xaut
   name: 西安理工大学
@@ -4200,8 +5228,8 @@
     - 省重点
   website: https://www.xaut.edu.cn
   gradSchoolUrl: https://yjsy.xaut.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: xauat
   name: 西安建筑科技大学
@@ -4217,8 +5245,8 @@
     - 行业特色
   website: https://www.xauat.edu.cn
   gradSchoolUrl: https://www.xauat.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: xupt
   name: 西安邮电大学
@@ -4234,8 +5262,8 @@
     - 行业特色
   website: https://www.xupt.edu.cn
   gradSchoolUrl: https://gr.xupt.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: sust
   name: 陕西科技大学
@@ -4250,8 +5278,8 @@
     - 省重点
   website: https://www.sust.edu.cn
   gradSchoolUrl: https://yjs.sust.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: xust
   name: 西安科技大学
@@ -4266,8 +5294,73 @@
     - 省重点
   website: https://www.xust.edu.cn
   gradSchoolUrl: https://yjs.xust.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: xatu
+  name: 西安工业大学
+  province: 陕西
+  city: 西安
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.xatu.edu.cn
+  gradSchoolUrl: https://grs.xatu.edu.cn
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: xsyu
+  name: 西安石油大学
+  province: 陕西
+  city: 西安
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.xsyu.edu.cn
+  gradSchoolUrl: https://yjs.xsyu.edu.cn
+  schoolType: 理工
+  labels:
+    - 省重点
+    - 行业特色
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: xpu
+  name: 西安工程大学
+  province: 陕西
+  city: 西安
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.xpu.edu.cn
+  gradSchoolUrl: https://yjsb.xpu.edu.cn
+  schoolType: 理工
+  labels:
+    - 省重点
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: snut
+  name: 陕西理工大学
+  province: 陕西
+  city: 汉中
+  region: A
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.snut.edu.cn
+  gradSchoolUrl: https://yjs.snut.edu.cn
+  schoolType: 理工
+  labels: []
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
 # --- 甘肃 (4所) ---
@@ -4284,8 +5377,8 @@
     - 省重点
   website: https://www.lut.edu.cn
   gradSchoolUrl: https://ge.lut.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: lzjtu
   name: 兰州交通大学
@@ -4301,8 +5394,8 @@
     - 行业特色
   website: https://www.lzjtu.edu.cn
   gradSchoolUrl: https://www.lzjtu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: nwnu
   name: 西北师范大学
@@ -4318,8 +5411,8 @@
     - 部省共建
   website: https://www.nwnu.edu.cn
   gradSchoolUrl: https://yjsy.nwnu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: xbmu
   name: 西北民族大学
@@ -4334,8 +5427,8 @@
     - 部属
   website: https://www.xbmu.edu.cn
   gradSchoolUrl: https://www.xbmu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
 # --- 青海 (2所) ---
@@ -4352,8 +5445,8 @@
     - 省重点
   website: https://www.qhnu.edu.cn
   gradSchoolUrl: https://www.qhnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: qhmu
   name: 青海民族大学
@@ -4368,8 +5461,8 @@
     - 省重点
   website: https://www.qhmu.edu.cn
   gradSchoolUrl: https://www.qhmu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
 # --- 宁夏 (1所) ---
@@ -4386,11 +5479,11 @@
     - 部属
   website: https://www.nmu.edu.cn
   gradSchoolUrl: https://www.nmu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 
-# --- 新疆 (3所) ---
+# --- 新疆 (4所) ---
 - id: shzu
   name: 石河子大学
   province: 新疆
@@ -4407,8 +5500,8 @@
     - 部省共建
   website: https://www.shzu.edu.cn
   gradSchoolUrl: https://yz.shzu.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: xjnu
   name: 新疆师范大学
@@ -4423,8 +5516,8 @@
     - 省重点
   website: https://www.xjnu.edu.cn
   gradSchoolUrl: https://www.xjnu.edu.cn
-  exam408: false
-  examNote: 院校自命题：数据结构 / 操作系统 / 计算机网络等（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified
 - id: xjau
   name: 新疆农业大学
@@ -4439,6 +5532,22 @@
     - 省重点
   website: https://www.xjau.edu.cn
   gradSchoolUrl: https://yjsc.xjau.edu.cn
-  exam408: true
-  examNote: 统考 408 计算机学科专业基础（参考，以当年招生目录为准）
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
+  examConfidence: unverified
+- id: taru
+  name: 塔里木大学
+  province: 新疆
+  city: 阿拉尔
+  region: B
+  tags: []
+  csRating: null
+  selfLine: false
+  website: https://www.taru.edu.cn
+  gradSchoolUrl: https://yjs.taru.edu.cn
+  schoolType: 综合
+  labels:
+    - 部属
+  exam408: null
+  examNote: 科目未逐一核实，请点击上方研招官网查阅当年硕士招生专业目录
   examConfidence: unverified

@@ -12,7 +12,7 @@ export interface PdfParseOptions {
 }
 
 const CS_LINE_RE =
-  /(0812\d{0,2}|0854\d{0,2}|0835\d{0,2}|0839\d{0,2})?\s*([^\d\n]{0,20}?(?:计算机|软件工程|网络空间安全|人工智能|电子信息)[^\d\n]{0,20})/;
+  /(0812\d{0,2}|0854\d{0,2}|0835\d{0,2}|0839\d{0,2}|0810\d{0,2}|0811\d{0,2})?\s*([^\d\n]{0,20}?(?:计算机|软件工程|网络空间安全|人工智能|大数据|电子信息|通信工程|信息与通信|控制工程|控制科学)[^\d\n]{0,20})/;
 
 export function parseScoreLinesFromText(text: string, opts: PdfParseOptions): ScoreLine[] {
   const fetchedAt = opts.fetchedAt ?? new Date().toISOString();
@@ -45,6 +45,10 @@ export function parseScoreLinesFromText(text: string, opts: PdfParseOptions): Sc
     if (!majorCode) {
       if (/软件/.test(majorName)) majorCode = '083500';
       else if (/网安|网络空间/.test(majorName)) majorCode = '083900';
+      else if (/人工智能/.test(majorName)) majorCode = '085410';
+      else if (/大数据/.test(majorName)) majorCode = '085411';
+      else if (/通信/.test(majorName)) majorCode = '085402';
+      else if (/控制/.test(majorName)) majorCode = '085406';
       else if (/电子信息/.test(majorName)) majorCode = '085404';
       else majorCode = '081200';
     }

@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { SchoolSchema } from '../src/schema.js';
-import { effectiveExamType, pairDegreeLines, schoolLevel } from '../src/schoolUtils.js';
+import {
+  effectiveExamConfidence,
+  effectiveExamType,
+  isCsCoreMajor,
+  pairDegreeLines,
+  schoolLevel,
+} from '../src/schoolUtils.js';
 import type { School, ScoreLine } from '../src/types.js';
 
 function makeSchool(overrides: Partial<School> = {}): School {
@@ -121,5 +127,36 @@ describe('effectiveExamType', () => {
     ).toBe('自命题');
     expect(effectiveExamType(makeSchool({ exam408: null }), [])).toBe('unknown');
     expect(effectiveExamType(makeSchool(), [])).toBe('unknown');
+  });
+
+  it('respects official-manual 408 switchover (e.g. ChangAn Univ / Tsinghua) even when older lines or EE/Control lines are 自命题', () => {
+    const chd = makeSchool({
+      id: 'chd',
+      name: '长安大学',
+      exam408: true,
+      examConfidence: 'official-manual',
+    });
+    const lines = [
+      makeLine({ schoolId: 'chd', year: 2025, majorCode: '081200', examType: '自命题', confidence: 'unverified' }),
+      makeLine({ schoolId: 'chd', year: 2026, majorCode: '085402', majorName: '通信工程', examType: '自命题', confidence: 'unverified' }),
+      makeLine({ schoolId: 'chd', year: 2026, majorCode: '085406', majorName: '控制工程', examType: '自命题', confidence: 'unverified' }),
+      makeLine({ schoolId: 'chd', year: 2026, majorCode: '081200', examType: '408', confidence: 'unverified' }),
+    ];
+    expect(effectiveExamType(chd, lines)).toBe('408');
+    expect(effectiveExamConfidence(chd, lines)).toBe('official-manual');
+  });
+
+  it('does not let EE/Control 自命题 pollute CS exam type for unverified schools', () => {
+    const unverifiedSchool = makeSchool({ exam408: null, examConfidence: 'unverified' });
+    const lines = [
+      makeLine({ year: 2026, majorCode: '081200', examType: 'unknown', confidence: 'unverified' }),
+      makeLine({ year: 2026, majorCode: '085402', majorName: '通信工程', examType: '自命题', confidence: 'unverified' }),
+      makeLine({ year: 2026, majorCode: '085406', majorName: '控制工程', examType: '自命题', confidence: 'unverified' }),
+    ];
+    expect(isCsCoreMajor('085402')).toBe(false);
+    expect(isCsCoreMajor('085406')).toBe(false);
+    expect(isCsCoreMajor('085410')).toBe(true);
+    expect(effectiveExamType(unverifiedSchool, lines)).toBe('unknown');
+    expect(effectiveExamConfidence(unverifiedSchool, lines)).toBe('unverified');
   });
 });

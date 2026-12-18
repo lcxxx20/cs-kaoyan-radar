@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#6d28d9" />
-  <title>计研雷达 - 全国 270 所高校计算机考研分数线与智能择校</title>
+  <title>计研雷达 - 全国 {{SCHOOL_COUNT}} 所高校 8 大热门专业考研分数线与智能择校</title>
   <style>
     :root {
       --bg: #0f1224;
@@ -175,19 +175,19 @@
     <div class="hero">
       <span class="badge">版本 {{VERSION}} · {{UPDATED_DATE}} 更新</span>
       <h1>计研雷达</h1>
-      <div class="tagline">全国公办一本及 985 / 211 / 双一流高校计算机考研复试分数线、学科评估与智能择校工具</div>
+      <div class="tagline">全国 {{SCHOOL_COUNT}} 所公办高校（985/211/双一流及公办本科硕士点）计算机与泛工科 8 大热门专业考研分数线与智能择校工具</div>
 
       <div class="stats">
         <div>
-          <div class="st-num">270所</div>
+          <div class="st-num">{{SCHOOL_COUNT}}所</div>
           <div class="st-lbl">覆盖高校</div>
         </div>
         <div>
-          <div class="st-num">31省市</div>
-          <div class="st-lbl">拼图地图</div>
+          <div class="st-num">8大方向</div>
+          <div class="st-lbl">热门专业榜</div>
         </div>
         <div>
-          <div class="st-num">2180+</div>
+          <div class="st-num">{{SCORE_LINE_COUNT}}+</div>
           <div class="st-lbl">历年分数线</div>
         </div>
       </div>
@@ -213,10 +213,10 @@
     <div class="card">
       <div style="font-size:14px;font-weight:800;margin-bottom:8px;">功能亮点</div>
       <ul class="feat-list">
-        <li>全国 31 省市方块拼图地图，覆盖 270 所公办一本（含 985/211/双一流）高校</li>
-        <li>2021–2026 工学国家线及各校学硕 / 专硕近年复试线、408/自命题科目参考</li>
-        <li>输入初试估分智能划分「冲 / 稳 / 保」梯队，绘制五维分差雷达图</li>
-        <li>最多 4 校历年走势叠加对比、导出长图分享、离线缓存 + CDN 增量更新</li>
+        <li>全国 31 省市方块拼图地图，覆盖 {{SCHOOL_COUNT}} 所公办高校（985/211/双一流、特色一本及公办本科硕士点）</li>
+        <li>8 大热门专业方向榜：计科、计技、人工智能、软件工程、网安、大数据及通信/控制泛工科横向对比</li>
+        <li>全面核实近年改考 408 名校（含长安大学、成电、哈工大、吉大、北航等），未核实院校诚实标「待查目录」</li>
+        <li>输入初试估分按目标专业智能划分「冲 / 稳 / 保」，绘制五维分差雷达图，支持多校对比与离线更新</li>
       </ul>
       <div class="meta">
         APK SHA-256: {{APK_SHA256}}

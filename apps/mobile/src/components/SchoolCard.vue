@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import {
   effectiveExamType,
+  matchMajorCode,
   schoolLevel,
   type School,
   type ScoreLine,
@@ -12,6 +13,7 @@ const props = defineProps<{
   lines: ScoreLine[];
   isFav: boolean;
   inCompare: boolean;
+  preferredMajorCode?: string;
 }>();
 
 const emit = defineEmits<{
@@ -33,12 +35,22 @@ const gradientStyle = computed(() => {
 
 const examLabel = computed(() => {
   const t = effectiveExamType(props.school, props.lines);
-  return t === 'unknown' ? null : t;
+  return t === 'unknown' ? '科目待查目录' : t;
 });
 
 const latestLine = computed(() => {
   if (props.lines.length === 0) return null;
-  return [...props.lines].sort((a, b) => b.year - a.year)[0];
+  let pool = props.lines;
+  if (props.preferredMajorCode && props.preferredMajorCode !== 'ALL') {
+    const matched = props.lines.filter((l) => matchMajorCode(l.majorCode, props.preferredMajorCode!));
+    if (matched.length > 0) pool = matched;
+  }
+  return [...pool].sort((a, b) => {
+    if (b.year !== a.year) return b.year - a.year;
+    if (a.majorCode === '081200' && b.majorCode !== '081200') return -1;
+    if (b.majorCode === '081200' && a.majorCode !== '081200') return 1;
+    return 0;
+  })[0];
 });
 </script>
 
@@ -63,7 +75,7 @@ const latestLine = computed(() => {
 
     <div class="chip-row">
       <span v-for="tag in school.tags" :key="tag" class="chip-on-grad">{{ tag }}</span>
-      <span v-if="school.tags.length === 0" class="chip-on-grad">公办一本</span>
+      <span v-if="school.tags.length === 0" class="chip-on-grad">公办本科</span>
       <span v-for="lbl in (school.labels ?? [])" :key="lbl" class="chip-on-grad">{{ lbl }}</span>
       <span v-if="school.schoolType" class="chip-on-grad">{{ school.schoolType }}</span>
       <span v-if="school.selfLine" class="chip-on-grad">自划线</span>

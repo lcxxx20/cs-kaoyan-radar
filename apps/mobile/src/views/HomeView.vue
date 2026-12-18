@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { summarizeHotMajors } from '@cs-kaoyan-radar/shared';
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { showToast } from 'vant';
@@ -47,6 +48,10 @@ const nationalSeries = computed(() => [
     data: filteredNational.value.map((l) => l.total),
   },
 ]);
+
+const hotMajorCards = computed(() =>
+  summarizeHotMajors(store.schools, store.allSchoolScoreLines)
+);
 
 async function onRefresh() {
   try {
@@ -99,7 +104,12 @@ async function onRefresh() {
         <div class="vibrant-card quick-item g-purple" @click="router.push('/schools')">
           <van-icon name="search" size="22" />
           <div class="q-title">院校库</div>
-          <div class="q-sub">{{ store.schools.length }} 所高校</div>
+          <div class="q-sub">{{ store.schools.length }} 所公办高校</div>
+        </div>
+        <div class="vibrant-card quick-item g-hot" @click="router.push('/majors')">
+          <van-icon name="fire-o" size="22" />
+          <div class="q-title">热门专业榜</div>
+          <div class="q-sub">8 大 IT/泛工科方向</div>
         </div>
         <div class="vibrant-card quick-item g-prov" @click="router.push('/provinces')">
           <van-icon name="location-o" size="22" />
@@ -116,15 +126,34 @@ async function onRefresh() {
           <div class="q-title">多校对比</div>
           <div class="q-sub">已选 {{ store.compareIds.length }}/4</div>
         </div>
-        <div class="vibrant-card quick-item g-orange" @click="router.push('/tiaoji')">
-          <van-icon name="bullhorn-o" size="22" />
-          <div class="q-title">调剂公告</div>
-          <div class="q-sub">{{ store.tiaoji.length }} 条公开动态</div>
-        </div>
         <div class="vibrant-card quick-item g-pink" @click="showContribute = true">
           <van-icon name="edit" size="22" />
-          <div class="q-title">贡献数据</div>
-          <div class="q-sub">纠错 / 补充分数线</div>
+          <div class="q-title">贡献与纠错</div>
+          <div class="q-sub">补分数线 / 报 408 变动</div>
+        </div>
+      </div>
+
+      <!-- Hot Majors Horizontal Strip -->
+      <div class="surface-card majors-strip-card">
+        <div class="section-head" style="margin-bottom: 10px">
+          <div>
+            <div class="section-title">热门专业方向速览</div>
+            <div class="section-sub">计算机细分 + 通信/控制泛工科均分与热度</div>
+          </div>
+          <button class="more-link" @click="router.push('/majors')">全部 8 方向 →</button>
+        </div>
+        <div class="majors-scroll">
+          <div
+            v-for="m in hotMajorCards"
+            :key="m.meta.code"
+            class="major-mini"
+            :style="{ background: m.meta.gradient }"
+            @click="router.push({ path: '/majors', query: { code: m.meta.code } })"
+          >
+            <div class="mm-code">{{ m.meta.code }}</div>
+            <div class="mm-name">{{ m.meta.shortName }}</div>
+            <div class="mm-meta">{{ m.schoolCount }}校 · 均{{ m.avgScore ?? '-' }}分</div>
+          </div>
         </div>
       </div>
 
@@ -324,6 +353,52 @@ async function onRefresh() {
 }
 .g-pink {
   background: var(--grad-tier1);
+}
+.g-hot {
+  background: linear-gradient(135deg, #ec4899 0%, #f97316 100%);
+}
+.majors-strip-card {
+  margin-bottom: 14px;
+}
+.more-link {
+  border: none;
+  background: transparent;
+  color: var(--accent-primary);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.majors-scroll {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+.majors-scroll::-webkit-scrollbar {
+  display: none;
+}
+.major-mini {
+  flex: 0 0 124px;
+  padding: 10px;
+  border-radius: 14px;
+  color: #fff;
+  cursor: pointer;
+}
+.mm-code {
+  font-size: 10px;
+  opacity: 0.88;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+.mm-name {
+  font-size: 14px;
+  font-weight: 800;
+  margin-top: 3px;
+}
+.mm-meta {
+  font-size: 11px;
+  opacity: 0.92;
+  margin-top: 4px;
 }
 .q-title {
   font-size: 15px;

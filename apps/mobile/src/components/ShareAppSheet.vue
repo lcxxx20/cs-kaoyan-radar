@@ -8,6 +8,9 @@ import {
   SHARE_DIRECT_APK_URL,
   SHARE_LANDING_URL,
 } from '@/services/updateService';
+import { useRadarStore } from '@/stores/radar';
+
+const store = useRadarStore();
 
 const props = defineProps<{
   show: boolean;
@@ -61,7 +64,8 @@ function copyDirectApkUrl() {
 }
 
 async function systemShare() {
-  const shareText = `计研雷达 v${APP_VERSION} · 全国 270 所高校计算机考研复试线与智能冲稳保择校（支持安卓下载 & 网页免安装体验）：${SHARE_LANDING_URL}`;
+  const count = store.schools.length || 340;
+  const shareText = `计研雷达 v${APP_VERSION} · 全国 ${count} 所高校 8 大 IT/泛工科热门专业考研复试线与智能冲稳保择校（支持安卓下载 & 网页免安装体验）：${SHARE_LANDING_URL}`;
   try {
     await Share.share({
       title: '计研雷达 - 计算机考研分数线与择校工具',

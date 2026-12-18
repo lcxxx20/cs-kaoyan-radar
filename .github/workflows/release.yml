@@ -97,11 +97,16 @@ jobs:
 
           node -e "
             const fs = require('fs');
+            const manifest = JSON.parse(fs.readFileSync('apps/mobile/public/data-snapshot/manifest.json', 'utf8'));
+            const schoolCount = String(manifest.stats?.schoolCount ?? 340);
+            const scoreCount = String(manifest.stats?.scoreLineCount ?? 9800);
             let html = fs.readFileSync('scripts/landing-page.html', 'utf8');
             html = html.replaceAll('{{VERSION}}', '${TAG}')
                        .replaceAll('{{APK_SIZE_MB}}', '${APK_MB}')
                        .replaceAll('{{APK_SHA256}}', '${APK_HASH}')
-                       .replaceAll('{{UPDATED_DATE}}', '${TODAY}');
+                       .replaceAll('{{UPDATED_DATE}}', '${TODAY}')
+                       .replaceAll('{{SCHOOL_COUNT}}', schoolCount)
+                       .replaceAll('{{SCORE_LINE_COUNT}}', scoreCount);
             fs.writeFileSync('/tmp/gh-pages-dist/index.html', html, 'utf8');
           "
 
@@ -128,14 +133,11 @@ jobs:
             - **下载页 & 免安装网页版**：https://lcxxx20.github.io/cs-kaoyan-radar/
             - **安卓 APK 永久短直链**：https://lcxxx20.github.io/cs-kaoyan-radar/kaoyan.apk
 
-            ### 核心功能
-            - 2021–2026 工学/电子信息国家线及 270 所公办一本（含 985/211/双一流）高校计算机类档案
-            - 省份拼图地图浏览（覆盖全国 31 省市）与院校类型 / 省份 / 学科评估多维筛选
-            - 408 / 自命题科目标识与筛选、学硕 vs 专硕分数线并排对比
-            - 智能「冲 / 稳 / 保」推荐、单科门槛过滤与五维分差雷达图
-            - 搜索历史与热门高关注院校、多校对比（支持生成分享长图）、收藏备注与 CSV 导出
-            - App 内数据纠错与贡献向导（生成 YAML 并预填 GitHub Issue）
-            - 考研倒计时、关键日程本地通知、公开调剂公告聚合
+            ### 核心功能与本次升级亮点
+            - 2021–2026 工学/电子信息国家线及 **340 所公办高校**（985/211/双一流、热门财经/行业一本及公办本科硕士点）完整档案
+            - **全新「热门专业方向榜」**：覆盖计科(`081200`)、计技(`085404`)、人工智能(`085410`)、软件工程(`085405`)、网安(`085412`)、大数据(`085411`)、通信工程(`085402`)与控制工程(`085406`)，支持首页速览、院校库/冲稳保按专业筛选及同校多专业分差横向对比
+            - **408 / 自命题准确性全面根治**：彻底废除未核实院校哈希猜测；逐校核实更新长安大学、电子科大、哈工大、吉大、北航、东南、南航、南邮、合工大、河海、西南交大、清华(2027起)等近年改考 408 高校，未逐一核实院校诚实标注「待查招生目录」并直达研招官网；修复跨专业科目污染与待核实徽章缺失问题
+            - 省份拼图地图（全国 31 省市）、学硕 vs 专硕对比、五维分差雷达图、多校叠加对比长图分享、App 内贡献/纠错向导
             - 离线快照 + jsDelivr CDN 增量同步与 SHA-256 校验、深浅色主题切换、应用内检查更新
 
             请核对 `.sha256` 校验文件以确保安装包完整。

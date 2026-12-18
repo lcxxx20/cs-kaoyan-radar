@@ -1,3 +1,4 @@
+import { matchMajorCode } from './majors.js';
 import type { DegreeType, ExamType, Region, School, SchoolTag, ScoreLine } from './types.js';
 
 export type RecommendTier = 'rush' | 'steady' | 'safe';
@@ -12,6 +13,7 @@ export interface RecommendInput {
   degreeType?: DegreeType | 'ALL';
   tags?: SchoolTag[];
   examType?: ExamType | 'ALL';
+  majorCode?: string | 'ALL';
 }
 
 export interface RecommendItem {
@@ -89,6 +91,9 @@ export function recommendSchools(
   const groups = new Map<string, ScoreLine[]>();
   for (const line of scoreLines) {
     if (line.lineType !== 'retest') continue;
+    if (input.majorCode && input.majorCode !== 'ALL' && !matchMajorCode(line.majorCode, input.majorCode)) {
+      continue;
+    }
     const key = `${line.schoolId}::${line.majorCode}::${line.degreeType}`;
     const arr = groups.get(key) ?? [];
     arr.push(line);
