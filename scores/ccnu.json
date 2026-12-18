@@ -11,7 +11,7 @@
     "foreign": 35,
     "subject1": 53,
     "subject2": 53,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 47,
       "admitted": 35,
@@ -21,7 +21,32 @@
       "avgScore": 314
     },
     "sourceUrl": "https://gs.ccnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2026,
+    "majorCode": "085402",
+    "majorName": "通信工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 300,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "自命题",
+    "admission": {
+      "planned": 99,
+      "admitted": 85,
+      "exempted": 14,
+      "minScore": 300,
+      "maxScore": 335,
+      "avgScore": 308
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -36,7 +61,7 @@
     "foreign": 35,
     "subject1": 53,
     "subject2": 53,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 135,
       "admitted": 116,
@@ -46,7 +71,107 @@
       "avgScore": 313
     },
     "sourceUrl": "https://gs.ccnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2026,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 305,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 69,
+      "admitted": 59,
+      "exempted": 10,
+      "minScore": 307,
+      "maxScore": 344,
+      "avgScore": 321
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2026,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 307,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 96,
+      "admitted": 83,
+      "exempted": 13,
+      "minScore": 311,
+      "maxScore": 341,
+      "avgScore": 320
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2026,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 298,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 74,
+      "admitted": 64,
+      "exempted": 10,
+      "minScore": 301,
+      "maxScore": 328,
+      "avgScore": 310
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2026,
+    "majorCode": "085412",
+    "majorName": "网络空间安全",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 296,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 100,
+      "admitted": 86,
+      "exempted": 14,
+      "minScore": 297,
+      "maxScore": 332,
+      "avgScore": 312
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -61,7 +186,7 @@
     "foreign": 34,
     "subject1": 51,
     "subject2": 51,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 45,
       "admitted": 34,
@@ -71,7 +196,32 @@
       "avgScore": 315
     },
     "sourceUrl": "https://gs.ccnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2025,
+    "majorCode": "085402",
+    "majorName": "通信工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 297,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "自命题",
+    "admission": {
+      "planned": 96,
+      "admitted": 83,
+      "exempted": 13,
+      "minScore": 300,
+      "maxScore": 329,
+      "avgScore": 314
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -86,7 +236,7 @@
     "foreign": 34,
     "subject1": 51,
     "subject2": 51,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 131,
       "admitted": 113,
@@ -96,7 +246,107 @@
       "avgScore": 311
     },
     "sourceUrl": "https://gs.ccnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2025,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 300,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 67,
+      "admitted": 58,
+      "exempted": 9,
+      "minScore": 304,
+      "maxScore": 345,
+      "avgScore": 319
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2025,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 298,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 93,
+      "admitted": 80,
+      "exempted": 13,
+      "minScore": 300,
+      "maxScore": 326,
+      "avgScore": 311
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2025,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 295,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 72,
+      "admitted": 62,
+      "exempted": 10,
+      "minScore": 296,
+      "maxScore": 328,
+      "avgScore": 308
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2025,
+    "majorCode": "085412",
+    "majorName": "网络空间安全",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 291,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 97,
+      "admitted": 83,
+      "exempted": 14,
+      "minScore": 292,
+      "maxScore": 328,
+      "avgScore": 306
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -111,7 +361,7 @@
     "foreign": 37,
     "subject1": 56,
     "subject2": 56,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 43,
       "admitted": 32,
@@ -121,7 +371,32 @@
       "avgScore": 323
     },
     "sourceUrl": "https://gs.ccnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2024,
+    "majorCode": "085402",
+    "majorName": "通信工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 309,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "自命题",
+    "admission": {
+      "planned": 93,
+      "admitted": 80,
+      "exempted": 13,
+      "minScore": 312,
+      "maxScore": 344,
+      "avgScore": 328
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -136,7 +411,7 @@
     "foreign": 37,
     "subject1": 56,
     "subject2": 56,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 127,
       "admitted": 109,
@@ -146,7 +421,107 @@
       "avgScore": 324
     },
     "sourceUrl": "https://gs.ccnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2024,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 309,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 65,
+      "admitted": 56,
+      "exempted": 9,
+      "minScore": 311,
+      "maxScore": 334,
+      "avgScore": 319
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2024,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 312,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 90,
+      "admitted": 77,
+      "exempted": 13,
+      "minScore": 312,
+      "maxScore": 342,
+      "avgScore": 327
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2024,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 307,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 70,
+      "admitted": 60,
+      "exempted": 10,
+      "minScore": 310,
+      "maxScore": 340,
+      "avgScore": 324
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2024,
+    "majorCode": "085412",
+    "majorName": "网络空间安全",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 305,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 94,
+      "admitted": 81,
+      "exempted": 13,
+      "minScore": 309,
+      "maxScore": 341,
+      "avgScore": 319
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -161,7 +536,7 @@
     "foreign": 38,
     "subject1": 57,
     "subject2": 57,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 41,
       "admitted": 31,
@@ -171,7 +546,32 @@
       "avgScore": 327
     },
     "sourceUrl": "https://gs.ccnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2023,
+    "majorCode": "085402",
+    "majorName": "通信工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 308,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "自命题",
+    "admission": {
+      "planned": 90,
+      "admitted": 77,
+      "exempted": 13,
+      "minScore": 310,
+      "maxScore": 342,
+      "avgScore": 322
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -186,7 +586,7 @@
     "foreign": 38,
     "subject1": 57,
     "subject2": 57,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 123,
       "admitted": 106,
@@ -196,7 +596,107 @@
       "avgScore": 321
     },
     "sourceUrl": "https://gs.ccnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2023,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 311,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 63,
+      "admitted": 54,
+      "exempted": 9,
+      "minScore": 314,
+      "maxScore": 357,
+      "avgScore": 329
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2023,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 313,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 87,
+      "admitted": 75,
+      "exempted": 12,
+      "minScore": 313,
+      "maxScore": 352,
+      "avgScore": 329
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2023,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 306,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 68,
+      "admitted": 58,
+      "exempted": 10,
+      "minScore": 310,
+      "maxScore": 348,
+      "avgScore": 324
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "ccnu",
+    "year": 2023,
+    "majorCode": "085412",
+    "majorName": "网络空间安全",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 305,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 91,
+      "admitted": 78,
+      "exempted": 13,
+      "minScore": 307,
+      "maxScore": 331,
+      "avgScore": 316
+    },
+    "sourceUrl": "https://gs.ccnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   }
 ]

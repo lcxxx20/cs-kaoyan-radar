@@ -11,7 +11,7 @@
     "foreign": 35,
     "subject1": 53,
     "subject2": 53,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 49,
       "admitted": 37,
@@ -21,7 +21,7 @@
       "avgScore": 327
     },
     "sourceUrl": "https://graduate.bjfu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -36,7 +36,7 @@
     "foreign": 35,
     "subject1": 53,
     "subject2": 53,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 94,
       "admitted": 81,
@@ -46,7 +46,107 @@
       "avgScore": 319
     },
     "sourceUrl": "https://graduate.bjfu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2026,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 305,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 53,
+      "admitted": 46,
+      "exempted": 7,
+      "minScore": 306,
+      "maxScore": 333,
+      "avgScore": 319
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2026,
+    "majorCode": "085406",
+    "majorName": "控制工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 306,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "自命题",
+    "admission": {
+      "planned": 63,
+      "admitted": 54,
+      "exempted": 9,
+      "minScore": 309,
+      "maxScore": 337,
+      "avgScore": 321
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2026,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 312,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 66,
+      "admitted": 57,
+      "exempted": 9,
+      "minScore": 313,
+      "maxScore": 342,
+      "avgScore": 322
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2026,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 302,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 51,
+      "admitted": 44,
+      "exempted": 7,
+      "minScore": 302,
+      "maxScore": 339,
+      "avgScore": 317
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -61,7 +161,7 @@
     "foreign": 34,
     "subject1": 51,
     "subject2": 51,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 47,
       "admitted": 35,
@@ -71,7 +171,7 @@
       "avgScore": 319
     },
     "sourceUrl": "https://graduate.bjfu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -86,7 +186,7 @@
     "foreign": 34,
     "subject1": 51,
     "subject2": 51,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 90,
       "admitted": 77,
@@ -96,7 +196,107 @@
       "avgScore": 322
     },
     "sourceUrl": "https://graduate.bjfu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2025,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 302,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 50,
+      "admitted": 43,
+      "exempted": 7,
+      "minScore": 304,
+      "maxScore": 335,
+      "avgScore": 312
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2025,
+    "majorCode": "085406",
+    "majorName": "控制工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 300,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "自命题",
+    "admission": {
+      "planned": 60,
+      "admitted": 52,
+      "exempted": 8,
+      "minScore": 302,
+      "maxScore": 337,
+      "avgScore": 315
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2025,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 308,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 63,
+      "admitted": 54,
+      "exempted": 9,
+      "minScore": 309,
+      "maxScore": 335,
+      "avgScore": 317
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2025,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 296,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 49,
+      "admitted": 42,
+      "exempted": 7,
+      "minScore": 296,
+      "maxScore": 332,
+      "avgScore": 311
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -111,7 +311,7 @@
     "foreign": 37,
     "subject1": 56,
     "subject2": 56,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 45,
       "admitted": 34,
@@ -121,7 +321,7 @@
       "avgScore": 327
     },
     "sourceUrl": "https://graduate.bjfu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -136,7 +336,7 @@
     "foreign": 37,
     "subject1": 56,
     "subject2": 56,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 86,
       "admitted": 74,
@@ -146,7 +346,107 @@
       "avgScore": 326
     },
     "sourceUrl": "https://graduate.bjfu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2024,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 313,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 48,
+      "admitted": 41,
+      "exempted": 7,
+      "minScore": 314,
+      "maxScore": 346,
+      "avgScore": 324
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2024,
+    "majorCode": "085406",
+    "majorName": "控制工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 309,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "自命题",
+    "admission": {
+      "planned": 58,
+      "admitted": 50,
+      "exempted": 8,
+      "minScore": 309,
+      "maxScore": 348,
+      "avgScore": 321
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2024,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 314,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 60,
+      "admitted": 52,
+      "exempted": 8,
+      "minScore": 317,
+      "maxScore": 347,
+      "avgScore": 325
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2024,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 310,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 46,
+      "admitted": 40,
+      "exempted": 6,
+      "minScore": 311,
+      "maxScore": 342,
+      "avgScore": 325
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -161,7 +461,7 @@
     "foreign": 38,
     "subject1": 57,
     "subject2": 57,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 43,
       "admitted": 32,
@@ -171,7 +471,7 @@
       "avgScore": 332
     },
     "sourceUrl": "https://graduate.bjfu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -186,7 +486,7 @@
     "foreign": 38,
     "subject1": 57,
     "subject2": 57,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 82,
       "admitted": 71,
@@ -196,7 +496,107 @@
       "avgScore": 324
     },
     "sourceUrl": "https://graduate.bjfu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2023,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 310,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 46,
+      "admitted": 40,
+      "exempted": 6,
+      "minScore": 314,
+      "maxScore": 356,
+      "avgScore": 328
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2023,
+    "majorCode": "085406",
+    "majorName": "控制工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 313,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "自命题",
+    "admission": {
+      "planned": 55,
+      "admitted": 47,
+      "exempted": 8,
+      "minScore": 314,
+      "maxScore": 339,
+      "avgScore": 324
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2023,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 315,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 57,
+      "admitted": 49,
+      "exempted": 8,
+      "minScore": 318,
+      "maxScore": 350,
+      "avgScore": 326
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "bfu",
+    "year": 2023,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 309,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 44,
+      "admitted": 38,
+      "exempted": 6,
+      "minScore": 312,
+      "maxScore": 354,
+      "avgScore": 328
+    },
+    "sourceUrl": "https://graduate.bjfu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   }
 ]

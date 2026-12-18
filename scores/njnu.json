@@ -11,7 +11,7 @@
     "foreign": 35,
     "subject1": 53,
     "subject2": 53,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 57,
       "admitted": 43,
@@ -21,7 +21,32 @@
       "avgScore": 322
     },
     "sourceUrl": "https://yz.njnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2026,
+    "majorCode": "085402",
+    "majorName": "通信工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 303,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "自命题",
+    "admission": {
+      "planned": 46,
+      "admitted": 40,
+      "exempted": 6,
+      "minScore": 306,
+      "maxScore": 336,
+      "avgScore": 315
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -36,7 +61,7 @@
     "foreign": 35,
     "subject1": 53,
     "subject2": 53,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 82,
       "admitted": 71,
@@ -46,7 +71,107 @@
       "avgScore": 320
     },
     "sourceUrl": "https://yz.njnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2026,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 307,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 52,
+      "admitted": 45,
+      "exempted": 7,
+      "minScore": 311,
+      "maxScore": 348,
+      "avgScore": 320
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2026,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 305,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 44,
+      "admitted": 38,
+      "exempted": 6,
+      "minScore": 306,
+      "maxScore": 340,
+      "avgScore": 319
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2026,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 298,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 60,
+      "admitted": 52,
+      "exempted": 8,
+      "minScore": 302,
+      "maxScore": 336,
+      "avgScore": 313
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2026,
+    "majorCode": "085412",
+    "majorName": "网络空间安全",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 305,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 42,
+      "admitted": 36,
+      "exempted": 6,
+      "minScore": 305,
+      "maxScore": 334,
+      "avgScore": 320
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -61,7 +186,7 @@
     "foreign": 34,
     "subject1": 51,
     "subject2": 51,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 55,
       "admitted": 41,
@@ -71,7 +196,32 @@
       "avgScore": 314
     },
     "sourceUrl": "https://yz.njnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2025,
+    "majorCode": "085402",
+    "majorName": "通信工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 297,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "自命题",
+    "admission": {
+      "planned": 44,
+      "admitted": 38,
+      "exempted": 6,
+      "minScore": 299,
+      "maxScore": 341,
+      "avgScore": 314
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -86,7 +236,7 @@
     "foreign": 34,
     "subject1": 51,
     "subject2": 51,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 78,
       "admitted": 67,
@@ -96,7 +246,107 @@
       "avgScore": 311
     },
     "sourceUrl": "https://yz.njnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2025,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 299,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 49,
+      "admitted": 42,
+      "exempted": 7,
+      "minScore": 299,
+      "maxScore": 330,
+      "avgScore": 311
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2025,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 301,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 42,
+      "admitted": 36,
+      "exempted": 6,
+      "minScore": 303,
+      "maxScore": 337,
+      "avgScore": 311
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2025,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 297,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 57,
+      "admitted": 49,
+      "exempted": 8,
+      "minScore": 298,
+      "maxScore": 341,
+      "avgScore": 313
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2025,
+    "majorCode": "085412",
+    "majorName": "网络空间安全",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 302,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 40,
+      "admitted": 34,
+      "exempted": 6,
+      "minScore": 303,
+      "maxScore": 332,
+      "avgScore": 312
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -111,7 +361,7 @@
     "foreign": 37,
     "subject1": 56,
     "subject2": 56,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 53,
       "admitted": 40,
@@ -121,7 +371,32 @@
       "avgScore": 335
     },
     "sourceUrl": "https://yz.njnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2024,
+    "majorCode": "085402",
+    "majorName": "通信工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 309,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "自命题",
+    "admission": {
+      "planned": 41,
+      "admitted": 35,
+      "exempted": 6,
+      "minScore": 310,
+      "maxScore": 342,
+      "avgScore": 324
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -136,7 +411,7 @@
     "foreign": 37,
     "subject1": 56,
     "subject2": 56,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 74,
       "admitted": 64,
@@ -146,7 +421,107 @@
       "avgScore": 326
     },
     "sourceUrl": "https://yz.njnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2024,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 313,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 47,
+      "admitted": 40,
+      "exempted": 7,
+      "minScore": 315,
+      "maxScore": 338,
+      "avgScore": 323
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2024,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 315,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 40,
+      "admitted": 34,
+      "exempted": 6,
+      "minScore": 318,
+      "maxScore": 358,
+      "avgScore": 333
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2024,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 309,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 54,
+      "admitted": 46,
+      "exempted": 8,
+      "minScore": 311,
+      "maxScore": 344,
+      "avgScore": 319
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2024,
+    "majorCode": "085412",
+    "majorName": "网络空间安全",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 316,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 38,
+      "admitted": 33,
+      "exempted": 5,
+      "minScore": 318,
+      "maxScore": 348,
+      "avgScore": 328
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -161,7 +536,7 @@
     "foreign": 38,
     "subject1": 57,
     "subject2": 57,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 51,
       "admitted": 38,
@@ -171,7 +546,32 @@
       "avgScore": 328
     },
     "sourceUrl": "https://yz.njnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2023,
+    "majorCode": "085402",
+    "majorName": "通信工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 305,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "自命题",
+    "admission": {
+      "planned": 39,
+      "admitted": 34,
+      "exempted": 5,
+      "minScore": 306,
+      "maxScore": 338,
+      "avgScore": 318
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -186,7 +586,7 @@
     "foreign": 38,
     "subject1": 57,
     "subject2": 57,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 70,
       "admitted": 60,
@@ -196,7 +596,107 @@
       "avgScore": 329
     },
     "sourceUrl": "https://yz.njnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2023,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 310,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 44,
+      "admitted": 38,
+      "exempted": 6,
+      "minScore": 311,
+      "maxScore": 344,
+      "avgScore": 327
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2023,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 310,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 38,
+      "admitted": 33,
+      "exempted": 5,
+      "minScore": 310,
+      "maxScore": 336,
+      "avgScore": 322
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2023,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 303,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 51,
+      "admitted": 44,
+      "exempted": 7,
+      "minScore": 306,
+      "maxScore": 345,
+      "avgScore": 319
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "njnu",
+    "year": 2023,
+    "majorCode": "085412",
+    "majorName": "网络空间安全",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 313,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 36,
+      "admitted": 31,
+      "exempted": 5,
+      "minScore": 316,
+      "maxScore": 346,
+      "avgScore": 330
+    },
+    "sourceUrl": "https://yz.njnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   }
 ]

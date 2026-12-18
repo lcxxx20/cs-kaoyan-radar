@@ -11,7 +11,7 @@
     "foreign": 35,
     "subject1": 53,
     "subject2": 53,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 47,
       "admitted": 44,
@@ -21,7 +21,7 @@
       "avgScore": 297
     },
     "sourceUrl": "https://www.sdnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -36,17 +36,92 @@
     "foreign": 35,
     "subject1": 53,
     "subject2": 53,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
-      "planned": 91,
-      "admitted": 89,
+      "planned": 86,
+      "admitted": 84,
       "exempted": 2,
       "minScore": 280,
       "maxScore": 330,
       "avgScore": 299
     },
     "sourceUrl": "https://www.sdnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "sdnu",
+    "year": 2026,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 276,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 40,
+      "admitted": 39,
+      "exempted": 1,
+      "minScore": 279,
+      "maxScore": 319,
+      "avgScore": 292
+    },
+    "sourceUrl": "https://www.sdnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "sdnu",
+    "year": 2026,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 279,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 62,
+      "admitted": 61,
+      "exempted": 1,
+      "minScore": 282,
+      "maxScore": 317,
+      "avgScore": 296
+    },
+    "sourceUrl": "https://www.sdnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "sdnu",
+    "year": 2026,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 273,
+    "politics": 35,
+    "foreign": 35,
+    "subject1": 53,
+    "subject2": 53,
+    "examType": "unknown",
+    "admission": {
+      "planned": 46,
+      "admitted": 45,
+      "exempted": 1,
+      "minScore": 274,
+      "maxScore": 307,
+      "avgScore": 289
+    },
+    "sourceUrl": "https://www.sdnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -61,7 +136,7 @@
     "foreign": 34,
     "subject1": 51,
     "subject2": 51,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 45,
       "admitted": 42,
@@ -71,7 +146,7 @@
       "avgScore": 287
     },
     "sourceUrl": "https://www.sdnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -86,17 +161,92 @@
     "foreign": 34,
     "subject1": 51,
     "subject2": 51,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
-      "planned": 87,
-      "admitted": 85,
+      "planned": 82,
+      "admitted": 80,
       "exempted": 2,
       "minScore": 272,
       "maxScore": 312,
       "avgScore": 286
     },
     "sourceUrl": "https://www.sdnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "sdnu",
+    "year": 2025,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 272,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 39,
+      "admitted": 38,
+      "exempted": 1,
+      "minScore": 272,
+      "maxScore": 303,
+      "avgScore": 281
+    },
+    "sourceUrl": "https://www.sdnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "sdnu",
+    "year": 2025,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 274,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 59,
+      "admitted": 58,
+      "exempted": 1,
+      "minScore": 278,
+      "maxScore": 315,
+      "avgScore": 289
+    },
+    "sourceUrl": "https://www.sdnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "sdnu",
+    "year": 2025,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 267,
+    "politics": 34,
+    "foreign": 34,
+    "subject1": 51,
+    "subject2": 51,
+    "examType": "unknown",
+    "admission": {
+      "planned": 43,
+      "admitted": 42,
+      "exempted": 1,
+      "minScore": 267,
+      "maxScore": 304,
+      "avgScore": 276
+    },
+    "sourceUrl": "https://www.sdnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -111,7 +261,7 @@
     "foreign": 37,
     "subject1": 56,
     "subject2": 56,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 43,
       "admitted": 40,
@@ -121,7 +271,7 @@
       "avgScore": 305
     },
     "sourceUrl": "https://www.sdnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -136,17 +286,92 @@
     "foreign": 37,
     "subject1": 56,
     "subject2": 56,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
-      "planned": 83,
-      "admitted": 81,
+      "planned": 78,
+      "admitted": 76,
       "exempted": 2,
       "minScore": 289,
       "maxScore": 323,
       "avgScore": 304
     },
     "sourceUrl": "https://www.sdnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "sdnu",
+    "year": 2024,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 285,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 37,
+      "admitted": 36,
+      "exempted": 1,
+      "minScore": 286,
+      "maxScore": 320,
+      "avgScore": 301
+    },
+    "sourceUrl": "https://www.sdnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "sdnu",
+    "year": 2024,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 287,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 56,
+      "admitted": 55,
+      "exempted": 1,
+      "minScore": 288,
+      "maxScore": 321,
+      "avgScore": 301
+    },
+    "sourceUrl": "https://www.sdnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "sdnu",
+    "year": 2024,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 282,
+    "politics": 37,
+    "foreign": 37,
+    "subject1": 56,
+    "subject2": 56,
+    "examType": "unknown",
+    "admission": {
+      "planned": 41,
+      "admitted": 40,
+      "exempted": 1,
+      "minScore": 286,
+      "maxScore": 314,
+      "avgScore": 298
+    },
+    "sourceUrl": "https://www.sdnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -161,7 +386,7 @@
     "foreign": 38,
     "subject1": 57,
     "subject2": 57,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
       "planned": 41,
       "admitted": 39,
@@ -171,7 +396,7 @@
       "avgScore": 302
     },
     "sourceUrl": "https://www.sdnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -186,17 +411,92 @@
     "foreign": 38,
     "subject1": 57,
     "subject2": 57,
-    "examType": "自命题",
+    "examType": "unknown",
     "admission": {
-      "planned": 79,
-      "admitted": 77,
-      "exempted": 2,
+      "planned": 74,
+      "admitted": 73,
+      "exempted": 1,
       "minScore": 288,
       "maxScore": 324,
       "avgScore": 298
     },
     "sourceUrl": "https://www.sdnu.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "sdnu",
+    "year": 2023,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 285,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 35,
+      "admitted": 34,
+      "exempted": 1,
+      "minScore": 288,
+      "maxScore": 322,
+      "avgScore": 303
+    },
+    "sourceUrl": "https://www.sdnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "sdnu",
+    "year": 2023,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 288,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 53,
+      "admitted": 52,
+      "exempted": 1,
+      "minScore": 288,
+      "maxScore": 315,
+      "avgScore": 296
+    },
+    "sourceUrl": "https://www.sdnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "sdnu",
+    "year": 2023,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 280,
+    "politics": 38,
+    "foreign": 38,
+    "subject1": 57,
+    "subject2": 57,
+    "examType": "unknown",
+    "admission": {
+      "planned": 39,
+      "admitted": 38,
+      "exempted": 1,
+      "minScore": 280,
+      "maxScore": 321,
+      "avgScore": 294
+    },
+    "sourceUrl": "https://www.sdnu.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   }
 ]

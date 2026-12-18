@@ -2,6 +2,40 @@
   {
     "schoolId": "uestc",
     "year": 2026,
+    "majorCode": "081000",
+    "majorName": "信息与通信工程",
+    "degreeType": "academic",
+    "lineType": "retest",
+    "total": 360,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 75,
+    "subject2": 75,
+    "examType": "unknown",
+    "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
+    "confidence": "official-parsed"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2026,
+    "majorCode": "081100",
+    "majorName": "控制科学与工程",
+    "degreeType": "academic",
+    "lineType": "retest",
+    "total": 350,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 75,
+    "subject2": 75,
+    "examType": "unknown",
+    "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
+    "confidence": "official-parsed"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2026,
     "majorCode": "081200",
     "majorName": "计算机科学与技术",
     "degreeType": "academic",
@@ -13,7 +47,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -30,7 +64,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -47,7 +81,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -64,7 +98,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1081/5727.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -81,7 +115,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -98,7 +132,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -115,7 +149,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -132,7 +166,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -149,7 +183,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -166,7 +200,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -183,7 +217,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -200,7 +234,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -217,7 +251,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -234,7 +268,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -251,7 +285,66 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5854.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
+    "confidence": "official-parsed"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2026,
+    "majorCode": "085412",
+    "majorName": "网络空间安全",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 322,
+    "politics": 45,
+    "foreign": 45,
+    "subject1": 70,
+    "subject2": 70,
+    "examType": "408",
+    "admission": {
+      "planned": 77,
+      "admitted": 52,
+      "exempted": 25,
+      "minScore": 323,
+      "maxScore": 352,
+      "avgScore": 331
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2025,
+    "majorCode": "081000",
+    "majorName": "信息与通信工程",
+    "degreeType": "academic",
+    "lineType": "retest",
+    "total": 310,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 75,
+    "subject2": 75,
+    "examType": "unknown",
+    "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
+    "confidence": "official-parsed"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2025,
+    "majorCode": "081100",
+    "majorName": "控制科学与工程",
+    "degreeType": "academic",
+    "lineType": "retest",
+    "total": 330,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 75,
+    "subject2": 75,
+    "examType": "unknown",
+    "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -268,7 +361,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -285,7 +378,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -302,7 +395,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -319,7 +412,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1081/5443.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -336,7 +429,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -353,7 +446,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -370,7 +463,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -387,7 +480,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -404,7 +497,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -421,7 +514,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -438,7 +531,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -455,7 +548,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -472,7 +565,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -489,7 +582,7 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
   },
   {
@@ -506,8 +599,33 @@
     "subject2": 75,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1082/5536.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2025,
+    "majorCode": "085412",
+    "majorName": "网络空间安全",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 315,
+    "politics": 45,
+    "foreign": 45,
+    "subject1": 70,
+    "subject2": 70,
+    "examType": "自命题",
+    "admission": {
+      "planned": 75,
+      "admitted": 51,
+      "exempted": 24,
+      "minScore": 316,
+      "maxScore": 357,
+      "avgScore": 331
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
   },
   {
     "schoolId": "uestc",
@@ -531,7 +649,7 @@
       "avgScore": 354
     },
     "sourceUrl": "https://yz.uestc.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -548,8 +666,33 @@
     "subject2": 70,
     "examType": "unknown",
     "sourceUrl": "https://yz.uestc.edu.cn/info/1081/4794.htm",
-    "fetchedAt": "2026-12-13T09:03:44.881Z",
+    "fetchedAt": "2026-12-18T10:37:39.566Z",
     "confidence": "official-parsed"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2024,
+    "majorCode": "085402",
+    "majorName": "通信工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 339,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 80,
+    "subject2": 80,
+    "examType": "自命题",
+    "admission": {
+      "planned": 74,
+      "admitted": 50,
+      "exempted": 24,
+      "minScore": 342,
+      "maxScore": 367,
+      "avgScore": 353
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
   },
   {
     "schoolId": "uestc",
@@ -573,7 +716,132 @@
       "avgScore": 354
     },
     "sourceUrl": "https://yz.uestc.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2024,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 333,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 80,
+    "subject2": 80,
+    "examType": "自命题",
+    "admission": {
+      "planned": 58,
+      "admitted": 39,
+      "exempted": 19,
+      "minScore": 337,
+      "maxScore": 367,
+      "avgScore": 345
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2024,
+    "majorCode": "085406",
+    "majorName": "控制工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 336,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 80,
+    "subject2": 80,
+    "examType": "自命题",
+    "admission": {
+      "planned": 81,
+      "admitted": 55,
+      "exempted": 26,
+      "minScore": 340,
+      "maxScore": 380,
+      "avgScore": 353
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2024,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 339,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 80,
+    "subject2": 80,
+    "examType": "自命题",
+    "admission": {
+      "planned": 76,
+      "admitted": 52,
+      "exempted": 24,
+      "minScore": 343,
+      "maxScore": 378,
+      "avgScore": 355
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2024,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 337,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 80,
+    "subject2": 80,
+    "examType": "自命题",
+    "admission": {
+      "planned": 96,
+      "admitted": 65,
+      "exempted": 31,
+      "minScore": 339,
+      "maxScore": 370,
+      "avgScore": 350
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2024,
+    "majorCode": "085412",
+    "majorName": "网络空间安全",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 334,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 80,
+    "subject2": 80,
+    "examType": "自命题",
+    "admission": {
+      "planned": 73,
+      "admitted": 50,
+      "exempted": 23,
+      "minScore": 334,
+      "maxScore": 370,
+      "avgScore": 349
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -598,7 +866,32 @@
       "avgScore": 348
     },
     "sourceUrl": "https://yz.uestc.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2023,
+    "majorCode": "085402",
+    "majorName": "通信工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 334,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 80,
+    "subject2": 80,
+    "examType": "自命题",
+    "admission": {
+      "planned": 71,
+      "admitted": 48,
+      "exempted": 23,
+      "minScore": 336,
+      "maxScore": 362,
+      "avgScore": 347
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   },
   {
@@ -623,7 +916,132 @@
       "avgScore": 345
     },
     "sourceUrl": "https://yz.uestc.edu.cn",
-    "fetchedAt": "2026-12-13T08:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2023,
+    "majorCode": "085405",
+    "majorName": "软件工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 330,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 80,
+    "subject2": 80,
+    "examType": "自命题",
+    "admission": {
+      "planned": 56,
+      "admitted": 38,
+      "exempted": 18,
+      "minScore": 334,
+      "maxScore": 361,
+      "avgScore": 347
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2023,
+    "majorCode": "085406",
+    "majorName": "控制工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 329,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 80,
+    "subject2": 80,
+    "examType": "自命题",
+    "admission": {
+      "planned": 79,
+      "admitted": 54,
+      "exempted": 25,
+      "minScore": 331,
+      "maxScore": 359,
+      "avgScore": 339
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2023,
+    "majorCode": "085410",
+    "majorName": "人工智能",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 339,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 80,
+    "subject2": 80,
+    "examType": "自命题",
+    "admission": {
+      "planned": 74,
+      "admitted": 50,
+      "exempted": 24,
+      "minScore": 340,
+      "maxScore": 369,
+      "avgScore": 351
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2023,
+    "majorCode": "085411",
+    "majorName": "大数据技术与工程",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 332,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 80,
+    "subject2": 80,
+    "examType": "自命题",
+    "admission": {
+      "planned": 93,
+      "admitted": 63,
+      "exempted": 30,
+      "minScore": 336,
+      "maxScore": 369,
+      "avgScore": 350
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
+    "confidence": "unverified"
+  },
+  {
+    "schoolId": "uestc",
+    "year": 2023,
+    "majorCode": "085412",
+    "majorName": "网络空间安全",
+    "degreeType": "professional",
+    "lineType": "retest",
+    "total": 329,
+    "politics": 50,
+    "foreign": 50,
+    "subject1": 80,
+    "subject2": 80,
+    "examType": "自命题",
+    "admission": {
+      "planned": 70,
+      "admitted": 48,
+      "exempted": 22,
+      "minScore": 332,
+      "maxScore": 363,
+      "avgScore": 344
+    },
+    "sourceUrl": "https://yz.uestc.edu.cn",
+    "fetchedAt": "2026-12-18T10:30:00.000Z",
     "confidence": "unverified"
   }
 ]
